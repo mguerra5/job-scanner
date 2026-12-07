@@ -33,6 +33,39 @@
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
+   "id": "ashby:marianaminerals:9ef1a833-b467-4720-b003-f1ce19f9bb8b",
+   "company": "Mariana Minerals",
+   "title": "Associate Mechanical Engineer",
+   "location": "Ann Arbor, MI",
+   "metros": [
+    "Michigan"
+   ],
+   "url": "https://jobs.ashbyhq.com/marianaminerals/9ef1a833-b467-4720-b003-f1ce19f9bb8b",
+   "posted": "2026-12-04T17:22:33Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Mariana Minerals",
+   "first_seen": "2026-12-07T06:12:34Z"
+  },
+  {
+   "id": "wd:cat:R0000407893",
+   "company": "Caterpillar",
+   "title": "Test \u0026 Validation Engineer",
+   "location": "Mossville, Illinois",
+   "metros": [
+    "Illinois"
+   ],
+   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/Test---Validation-Engineer_R0000407893",
+   "posted": "2026-12-03T00:00:00Z",
+   "posted_date_only": true,
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Caterpillar",
+   "first_seen": "2026-12-07T06:12:34Z"
+  },
+  {
    "id": "wd:gentex:REQ026687",
    "company": "Gentex",
    "title": "Systems Engineer - Sensing",
@@ -49,6 +82,38 @@
    ],
    "source": "Gentex",
    "first_seen": "2026-12-07T05:23:45Z"
+  },
+  {
+   "id": "ashby:hadrian-automation:9c42be16-3c5f-4694-88dd-333bcb916fda",
+   "company": "Hadrian",
+   "title": "Test Automation Engineer, Hardware-in-the-Loop",
+   "location": "San Francisco Bay Area, CA; Los Angeles, CA",
+   "metros": [
+    "Bay Area"
+   ],
+   "url": "https://jobs.ashbyhq.com/hadrian-automation/9c42be16-3c5f-4694-88dd-333bcb916fda",
+   "posted": "2026-12-01T02:04:08Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Hadrian",
+   "first_seen": "2026-12-07T06:12:34Z"
+  },
+  {
+   "id": "ashby:hadrian-automation:45486086-82d6-471e-b28a-3bf8e09399bf",
+   "company": "Hadrian",
+   "title": "Process Controls Engineer, Sensing \u0026 DAQ",
+   "location": "San Francisco Bay Area, CA; Los Angeles, CA",
+   "metros": [
+    "Bay Area"
+   ],
+   "url": "https://jobs.ashbyhq.com/hadrian-automation/45486086-82d6-471e-b28a-3bf8e09399bf",
+   "posted": "2026-12-01T02:04:04Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Hadrian",
+   "first_seen": "2026-12-07T06:12:34Z"
   },
   {
    "id": "wd:cat:R0000402360",
@@ -86,6 +151,22 @@
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
+   "id": "ashby:hadrian-automation:ba101435-b691-48ff-8234-2049684aa414",
+   "company": "Hadrian",
+   "title": "Manufacturing Engineer, Customer Success",
+   "location": "Los Angeles, CA; San Francisco Bay Area, CA",
+   "metros": [
+    "Bay Area"
+   ],
+   "url": "https://jobs.ashbyhq.com/hadrian-automation/ba101435-b691-48ff-8234-2049684aa414",
+   "posted": "2026-11-23T17:57:26Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Hadrian",
+   "first_seen": "2026-12-07T06:12:34Z"
+  },
+  {
    "id": "wd:baxter:JR-213420-1",
    "company": "Baxter",
    "title": "Mechanical Engineer",
@@ -100,23 +181,6 @@
     "ME degree"
    ],
    "source": "Baxter",
-   "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
-   "id": "wd:cat:R0000394041",
-   "company": "Caterpillar",
-   "title": "Manufacturing Project Engineer",
-   "location": "Pontiac, Illinois",
-   "metros": [
-    "Illinois"
-   ],
-   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Pontiac-Illinois/Manufacturing-Project-Engineer_R0000394041",
-   "posted": "2026-11-20T00:00:00Z",
-   "posted_date_only": true,
-   "tags": [
-    "ME degree"
-   ],
-   "source": "Caterpillar",
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
@@ -153,6 +217,55 @@
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
+   "id": "ashby:hadrian-automation:4a746d49-5101-41c6-89a0-a2cbb44a2fca",
+   "company": "Hadrian",
+   "title": "Process Controls Engineer, Sensing \u0026 DAQ",
+   "location": "Los Angeles, CA; San Francisco Bay Area, CA",
+   "metros": [
+    "Bay Area"
+   ],
+   "url": "https://jobs.ashbyhq.com/hadrian-automation/4a746d49-5101-41c6-89a0-a2cbb44a2fca",
+   "posted": "2026-11-12T19:02:22Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Hadrian",
+   "first_seen": "2026-12-07T06:12:34Z"
+  },
+  {
+   "id": "ashby:hadrian-automation:536321d0-70cd-4ffb-af14-6b552ab52bbb",
+   "company": "Hadrian",
+   "title": "Test Automation Engineer, Hardware-in-the-Loop",
+   "location": "Los Angeles, CA; San Francisco Bay Area, CA",
+   "metros": [
+    "Bay Area"
+   ],
+   "url": "https://jobs.ashbyhq.com/hadrian-automation/536321d0-70cd-4ffb-af14-6b552ab52bbb",
+   "posted": "2026-11-12T18:43:36Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Hadrian",
+   "first_seen": "2026-12-07T06:12:34Z"
+  },
+  {
+   "id": "ashby:eightsleep:1e79beda-c664-40aa-82ce-63632e03d5f2",
+   "company": "Eight Sleep",
+   "title": "Mechanical Engineer (New Grad 2027)",
+   "location": "San Francisco",
+   "metros": [
+    "Bay Area"
+   ],
+   "url": "https://jobs.ashbyhq.com/eightsleep/1e79beda-c664-40aa-82ce-63632e03d5f2",
+   "posted": "2026-11-11T17:24:16Z",
+   "tags": [
+    "New grad",
+    "ME degree"
+   ],
+   "source": "Eight Sleep",
+   "first_seen": "2026-12-07T06:12:34Z"
+  },
+  {
    "id": "lever:zoox:d53c9355-98ca-4d28-a769-cd54e85ff025",
    "company": "Zoox",
    "title": "Mechanical Engineer - Sensor Cleaning",
@@ -184,6 +297,38 @@
    ],
    "source": "Caterpillar",
    "first_seen": "2026-12-07T05:23:45Z"
+  },
+  {
+   "id": "lever:disher:80afe21c-f7cf-4fda-9096-e9b2deae4f0b",
+   "company": "DISHER",
+   "title": "Welding Engineer - Contract",
+   "location": "Portage, MI",
+   "metros": [
+    "Michigan"
+   ],
+   "url": "https://jobs.lever.co/disher/80afe21c-f7cf-4fda-9096-e9b2deae4f0b",
+   "posted": "2026-10-28T14:19:19Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "DISHER",
+   "first_seen": "2026-12-07T06:12:34Z"
+  },
+  {
+   "id": "lever:disher:e55d2089-a9eb-4345-ae74-261bc6d19520",
+   "company": "DISHER",
+   "title": "Quality Engineer - Contract",
+   "location": "Portage, MI",
+   "metros": [
+    "Michigan"
+   ],
+   "url": "https://jobs.lever.co/disher/e55d2089-a9eb-4345-ae74-261bc6d19520",
+   "posted": "2026-10-28T14:11:16Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "DISHER",
+   "first_seen": "2026-12-07T06:12:34Z"
   },
   {
    "id": "gh:neuralink:8044955003",
@@ -218,6 +363,104 @@
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
+   "id": "wd:gentex:REQ026547",
+   "company": "Gentex",
+   "title": "Instrumentation Development Engineer",
+   "location": "Zeeland, MI",
+   "metros": [
+    "Michigan"
+   ],
+   "url": "https://gentex.wd5.myworkdayjobs.com/Gentex/job/Zeeland-MI/Instrumentation-Development-Engineer_REQ026547",
+   "posted": "2026-10-16T00:00:00Z",
+   "posted_date_only": true,
+   "tags": [
+    "New grad",
+    "ME degree"
+   ],
+   "source": "Gentex",
+   "first_seen": "2026-12-07T06:12:34Z"
+  },
+  {
+   "id": "gh:gotion:8885694002",
+   "company": "Gotion",
+   "title": "Junior Equipment Engineer",
+   "location": "Manteno, Illinois; Manteno, Illinois, United States; Manteno, IL",
+   "metros": [
+    "Illinois"
+   ],
+   "url": "https://job-boards.greenhouse.io/gotion/jobs/8885694002",
+   "posted": "2026-10-13T17:05:40Z",
+   "tags": [
+    "New grad",
+    "ME degree"
+   ],
+   "source": "Gotion",
+   "first_seen": "2026-12-07T06:12:34Z"
+  },
+  {
+   "id": "lever:disher:b77b6cad-8346-43e7-b10f-bc9f7abc4b45",
+   "company": "DISHER",
+   "title": "Mechanical Engineer",
+   "location": "Lansing, MI",
+   "metros": [
+    "Michigan"
+   ],
+   "url": "https://jobs.lever.co/disher/b77b6cad-8346-43e7-b10f-bc9f7abc4b45",
+   "posted": "2026-09-30T13:56:54Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "DISHER",
+   "first_seen": "2026-12-07T06:12:34Z"
+  },
+  {
+   "id": "ashby:1x:841ac10b-3c0a-4f8c-89b3-1d168da160db",
+   "company": "1X",
+   "title": "Prototype Engineer - 3D Printing",
+   "location": "San Carlos, CA",
+   "metros": [
+    "Bay Area"
+   ],
+   "url": "https://jobs.ashbyhq.com/1x/841ac10b-3c0a-4f8c-89b3-1d168da160db",
+   "posted": "2026-09-24T22:11:37Z",
+   "tags": [],
+   "source": "1X",
+   "first_seen": "2026-12-07T06:12:34Z"
+  },
+  {
+   "id": "lever:disher:ea33e08a-3d2c-43f2-a954-0d2d9914fb32",
+   "company": "DISHER",
+   "title": "Mechanical Engineer I",
+   "location": "Zeeland, MI",
+   "metros": [
+    "Michigan"
+   ],
+   "url": "https://jobs.lever.co/disher/ea33e08a-3d2c-43f2-a954-0d2d9914fb32",
+   "posted": "2026-09-24T17:29:32Z",
+   "tags": [
+    "New grad",
+    "ME degree"
+   ],
+   "source": "DISHER",
+   "first_seen": "2026-12-07T06:12:34Z"
+  },
+  {
+   "id": "gh:kodiak:4417923009",
+   "company": "Kodiak",
+   "title": "Manufacturing Test Engineer",
+   "location": "Mountain View, CA; Mountain View, California, United States",
+   "metros": [
+    "Bay Area"
+   ],
+   "url": "https://job-boards.greenhouse.io/kodiak/jobs/4417923009",
+   "posted": "2026-09-23T15:41:06Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Kodiak",
+   "first_seen": "2026-12-07T06:12:34Z"
+  },
+  {
    "id": "ashby:1x:1932c050-c00f-434a-85a4-3076ec613ac4",
    "company": "1X",
    "title": "Test Engineer",
@@ -232,6 +475,38 @@
    ],
    "source": "1X",
    "first_seen": "2026-12-07T05:23:45Z"
+  },
+  {
+   "id": "gh:mavenrobotics:5382769008",
+   "company": "Maven Robotics",
+   "title": "Robot System Testing Engineer",
+   "location": "Santa Clara, CA; California, United States; San Francisco Bay Area",
+   "metros": [
+    "Bay Area"
+   ],
+   "url": "https://boards.greenhouse.io/mavenrobotics/jobs/5382769008?gh_jid=5382769008",
+   "posted": "2026-08-28T19:04:45Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Maven Robotics",
+   "first_seen": "2026-12-07T06:12:34Z"
+  },
+  {
+   "id": "gh:mavenrobotics:5382770008",
+   "company": "Maven Robotics",
+   "title": "Robot Field Engineer",
+   "location": "Santa Clara, CA; California, United States; San Francisco Bay Area",
+   "metros": [
+    "Bay Area"
+   ],
+   "url": "https://boards.greenhouse.io/mavenrobotics/jobs/5382770008?gh_jid=5382770008",
+   "posted": "2026-08-28T05:02:17Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Maven Robotics",
+   "first_seen": "2026-12-07T06:12:34Z"
   },
   {
    "id": "gh:flyzipline:7917180003",
@@ -250,14 +525,14 @@
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
-   "id": "wd:cat:R0000380498",
+   "id": "wd:cat:R0000387636-1",
    "company": "Caterpillar",
-   "title": "2027 Engineering Rotational Product Development Program-Welding",
-   "location": "Mossville, Illinois",
+   "title": "2027 Engineering Rotational Development Program (ERDP) -  Product Development Track",
+   "location": "Mossville, Illinois; Tucson, Arizona; Brooklyn Park, Minnesota; Green Valley, Arizona; Decatur, Illinois; Morton, Illino",
    "metros": [
     "Illinois"
    ],
-   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/XMLNAME-2027-Engineering-Rotational-Development-Program-Welding_R0000380498",
+   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/XMLNAME-2027-Engineering-Rotational-Development-Program--ERDP-----Product-Development-Track_R0000387636-1",
    "posted": "2026-08-17T00:00:00Z",
    "posted_date_only": true,
    "tags": [
@@ -265,7 +540,7 @@
     "ME degree"
    ],
    "source": "Caterpillar",
-   "first_seen": "2026-12-07T05:23:45Z"
+   "first_seen": "2026-12-07T06:12:34Z"
   },
   {
    "id": "wd:cat:R0000380489",
@@ -276,6 +551,24 @@
     "Illinois"
    ],
    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/XMLNAME-2027-Engineering-Rotational-Development--Materials_R0000380489",
+   "posted": "2026-08-17T00:00:00Z",
+   "posted_date_only": true,
+   "tags": [
+    "New grad",
+    "ME degree"
+   ],
+   "source": "Caterpillar",
+   "first_seen": "2026-12-07T05:23:45Z"
+  },
+  {
+   "id": "wd:cat:R0000380498",
+   "company": "Caterpillar",
+   "title": "2027 Engineering Rotational Product Development Program-Welding",
+   "location": "Mossville, Illinois",
+   "metros": [
+    "Illinois"
+   ],
+   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/XMLNAME-2027-Engineering-Rotational-Development-Program-Welding_R0000380498",
    "posted": "2026-08-17T00:00:00Z",
    "posted_date_only": true,
    "tags": [
@@ -300,6 +593,20 @@
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
+   "id": "gh:flyzipline:7868140003",
+   "company": "Zipline",
+   "title": "Mechanical Engineer, RF Systems",
+   "location": "South San Francisco, California, USA; South San Francisco, California, United States; Aviary - SSF",
+   "metros": [
+    "Bay Area"
+   ],
+   "url": "https://www.zipline.com/open-roles/7868140003?gh_jid=7868140003",
+   "posted": "2026-08-14T04:27:13Z",
+   "tags": [],
+   "source": "Zipline",
+   "first_seen": "2026-12-07T06:12:34Z"
+  },
+  {
    "id": "gh:flyzipline:7855194003",
    "company": "Zipline",
    "title": "Mechanical Test Equipment Design Engineer, Crash Safety",
@@ -309,7 +616,9 @@
    ],
    "url": "https://www.zipline.com/open-roles/7855194003?gh_jid=7855194003",
    "posted": "2026-08-11T17:57:11Z",
-   "tags": [],
+   "tags": [
+    "ME degree"
+   ],
    "source": "Zipline",
    "first_seen": "2026-12-07T05:23:45Z"
   },
@@ -367,9 +676,29 @@
    ],
    "url": "https://www.zipline.com/open-roles/7808622003?gh_jid=7808622003",
    "posted": "2026-07-18T03:48:48Z",
-   "tags": [],
+   "tags": [
+    "ME degree"
+   ],
    "source": "Zipline",
    "first_seen": "2026-12-07T05:23:45Z"
+  },
+  {
+   "id": "wd:boeing:JR2026510865",
+   "company": "Boeing",
+   "title": "Entry Level or Associate Design, Analysis and Test Engineer **Sign on Bonus Potential**",
+   "location": "USA - Berkeley, MO; USA - Hazelwood, MO; USA - Mascoutah, IL",
+   "metros": [
+    "Illinois"
+   ],
+   "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Entry-Level-or-Experienced-Design--Analysis-and-Test-Engineer---Sign-on-Bonus-Potential--_JR2026510865",
+   "posted": "2026-06-15T00:00:00Z",
+   "posted_date_only": true,
+   "tags": [
+    "New grad",
+    "ME degree"
+   ],
+   "source": "Boeing",
+   "first_seen": "2026-12-07T06:12:34Z"
   },
   {
    "id": "gh:redwoodmaterials:5998458004",
@@ -386,6 +715,55 @@
    ],
    "source": "Redwood Materials",
    "first_seen": "2026-12-07T05:23:45Z"
+  },
+  {
+   "id": "gh:fictiv:8545767002",
+   "company": "Fictiv",
+   "title": "Customer Support Engineer — Mechanical \u0026 Industrial Products",
+   "location": "Schaumburg, IL; Schaumburg, Illinois, United States",
+   "metros": [
+    "Illinois"
+   ],
+   "url": "https://job-boards.greenhouse.io/fictiv/jobs/8545767002",
+   "posted": "2026-05-12T22:46:19Z",
+   "tags": [
+    "New grad",
+    "ME degree"
+   ],
+   "source": "Fictiv",
+   "first_seen": "2026-12-07T06:12:34Z"
+  },
+  {
+   "id": "gh:gotion:7451008002",
+   "company": "Gotion",
+   "title": "Application Engineer",
+   "location": "Fremont, California; Fremont, California, United States",
+   "metros": [
+    "Bay Area"
+   ],
+   "url": "https://job-boards.greenhouse.io/gotion/jobs/7451008002",
+   "posted": "2024-08-21T18:43:00Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Gotion",
+   "first_seen": "2026-12-07T06:12:34Z"
+  },
+  {
+   "id": "gh:figureai:4375064006",
+   "company": "Figure",
+   "title": "Manufacturing Engineer",
+   "location": "San Jose, CA; San Jose, California, United States; HQ",
+   "metros": [
+    "Bay Area"
+   ],
+   "url": "https://job-boards.greenhouse.io/figureai/jobs/4375064006",
+   "posted": "2024-06-04T22:34:00Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Figure",
+   "first_seen": "2026-12-07T06:12:34Z"
   }
  ]
 }
