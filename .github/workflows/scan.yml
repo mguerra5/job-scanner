@@ -2,7 +2,8 @@ name: scan
 
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    # every 15 min off the hour, github drops the most runs at :00
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
 
 permissions:
