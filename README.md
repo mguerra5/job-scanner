@@ -1,6 +1,6 @@
 # job-scanner
 
-Checks company job boards every 15 minutes for new grad mechanical and product design engineering roles in the Bay Area, Illinois and Michigan, pushes new ones to a phone with [ntfy](https://ntfy.sh), and publishes the list to GitHub Pages.
+Checks company job boards every 15 minutes for new grad mechanical and product design engineering roles in 12 US metros (Bay Area, Chicago, Seattle, Los Angeles, San Diego, Boston, New York, Austin, Denver, Portland, Washington DC and Salt Lake City), pushes new ones to a phone with [ntfy](https://ntfy.sh), and publishes the list to GitHub Pages.
 
 **Live list:** https://mguerra5.github.io/job-scanner/
 
@@ -16,7 +16,7 @@ The page lives at `https://<user>.github.io/<repo>/`.
 
 ## How matching works
 
-A job is kept when it is in the Bay Area, Illinois or Michigan and either
+A job is kept when it is in one of the metros in `metros.go` and either
 
 - the title is clearly mechanical (Mechanical, Product Design Engineer, Mechatronics, Electromechanical, Enclosure), or
 - the title is an engineering role and the description asks for a Mechanical Engineering degree.
@@ -26,7 +26,7 @@ It is dropped when
 - the title is senior, staff, lead, manager, experienced, specialist, II+ or "Level 2+", an internship or co-op, a trade role, or ECE / software focused (PCB, layout, electrical, firmware, embedded, RF, ASIC, FPGA, semiconductor, software, data, ML…)
 - any experience requirement in the description starts at 2 or more years. Spelled-out numbers ("Three (3) years"), "2 or more years" and ranges are understood, and ranges starting below 2 ("0-3 years") are kept
 - the description calls the role senior ("As a Senior Mechanical Engineer…") or asks for "extensive", "proven" or "significant" experience or "deep knowledge"
-- the location is a Bay Area city name in another state, such as Berkeley, MO
+- the location is outside every metro. Each metro has core cities, suburbs that only count with the right state (Aurora, IL vs Aurora, CO), and aliases like "Greater Boston"
 
 Filters are the regexes in `filter.go`, with table tests in `filter_test.go` (`go test ./...`).
 

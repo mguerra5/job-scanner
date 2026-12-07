@@ -20,6 +20,7 @@
   h1 { font-size: 22px; margin: 0 0 4px; }
   .meta { color: var(--muted); font-size: 13px; }
   .controls { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 14px; align-items: center; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; width: 100%; }
   .chip { border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 999px;
     padding: 5px 12px; font: inherit; font-size: 13px; cursor: pointer; }
   .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
@@ -44,10 +45,7 @@
   <h1>New grad ME &amp; product design jobs</h1>
   <div class="meta" id="meta">Loading…</div>
   <div class="controls">
-    <button class="chip" data-metro="" aria-pressed="true">All</button>
-    <button class="chip" data-metro="Bay Area" aria-pressed="false">Bay Area</button>
-    <button class="chip" data-metro="Illinois" aria-pressed="false">Illinois</button>
-    <button class="chip" data-metro="Michigan" aria-pressed="false">Michigan</button>
+    <div class="chips" id="chips"></div>
     <input type="search" id="q" placeholder="Search title, company…">
   </div>
   <div id="list"></div>
@@ -99,7 +97,17 @@ function render() {
   }).join("") : '<div class="empty">No matching jobs right now.</div>';
 }
 
-document.querySelectorAll(".chip").forEach(b => b.onclick = () => { metro = b.dataset.metro; store.set("metro", metro); render(); });
+// metros in the scanner's order, only those with jobs get a chip
+const METROS = ["Bay Area", "Chicago", "Seattle", "Los Angeles", "San Diego", "Boston", "New York", "Austin", "Denver", "Portland", "Washington DC", "Salt Lake City"];
+function buildChips() {
+  const counts = {};
+  jobs.forEach(j => j.metros.forEach(m => counts[m] = (counts[m] || 0) + 1));
+  if (metro && !counts[metro]) metro = "";
+  const el = document.getElementById("chips");
+  el.innerHTML = [["", `All ${jobs.length}`], ...METROS.filter(m => counts[m]).map(m => [m, `${m} ${counts[m]}`])]
+    .map(([m, label]) => `<button class="chip" data-metro="${esc(m)}" aria-pressed="false">${esc(label)}</button>`).join("");
+  el.querySelectorAll(".chip").forEach(b => b.onclick = () => { metro = b.dataset.metro; store.set("metro", metro); render(); });
+}
 document.getElementById("q").oninput = render;
 
 Promise.all([
@@ -111,6 +119,7 @@ Promise.all([
   document.getElementById("meta").textContent =
     `${jobs.length} jobs` + (fresh ? ` · ${fresh} new since your last visit` : "") +
     (status ? ` · checked ${ago(status.checked)}` : "");
+  buildChips();
   if (status) document.getElementById("sources").innerHTML = Object.entries(status.sources)
     .sort(([a], [b]) => a.localeCompare(b))
     .map(([n, s]) => s.ok ? `${esc(n)}: ${s.matches}` : `<span class="bad">${esc(n)}: ${esc(s.error)}</span>`).join("<br>");
