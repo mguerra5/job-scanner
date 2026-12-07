@@ -19,7 +19,7 @@ A job is kept when it is in the Bay Area, Illinois or Michigan and either
 - the title is clearly mechanical (Mechanical, Product Design Engineer, Mechatronics, Electromechanical, Enclosure), or
 - the title is an engineering role and the description asks for a Mechanical Engineering degree.
 
-It is dropped when the title is senior / staff / lead / manager / II+, an internship or co-op, or ECE / software focused (PCB, layout, electrical, firmware, embedded, RF, ASIC, FPGA, software, data, ML…), or when the description requires 5+ years of experience. Matching favors recall: roles asking for 3–4 years are kept, notified and tagged `Stretch`, and roles asking for 2 are tagged `2 yrs exp`.
+It is dropped when the title is senior / staff / lead / manager / II+, an internship or co-op, or ECE / software focused (PCB, layout, electrical, firmware, embedded, RF, ASIC, FPGA, software, data, ML…), or when the description asks for 2 or more years of experience (a posting that also accepts 0–1 years, e.g. with a master's, is kept).
 
 Filters are the regexes in `filter.go`, with table tests in `filter_test.go` (`go test ./...`).
 

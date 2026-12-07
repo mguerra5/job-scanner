@@ -107,7 +107,8 @@ func main() {
 		n := 0
 		for _, j := range r.raws {
 			m := metros(j.Locations)
-			tags, ok := j.Tags, true
+			// cached jobs were classified under older rules, so recheck their experience tags
+			tags, ok := j.Tags, !hasYearsTag(j.Tags)
 			if !j.Cached {
 				tags, ok = classify(j.Title, j.Desc)
 			}
@@ -219,6 +220,15 @@ func notify(ctx context.Context, fresh []Job) {
 		}
 		send(j.Title+" @ "+j.Company, body, j.URL)
 	}
+}
+
+func hasYearsTag(tags []string) bool {
+	for _, t := range tags {
+		if strings.Contains(t, "yrs") {
+			return true
+		}
+	}
+	return false
 }
 
 func postedLabel(j Job) string {

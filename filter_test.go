@@ -46,7 +46,10 @@ func TestClassify(t *testing.T) {
 		{"Mechanical Associate Engineer (Spring 2027)", "", false, ""},
 		{"Test Engineer", "BS in Mechanical Engineering or related field", true, "ME degree"},
 		{"Test Engineer", "BS in Electrical Engineering", false, ""},
-		{"Mechanical Engineer", "3+ years of experience", true, "Stretch: 3+ yrs"},
+		{"Mechanical Engineer", "3+ years of experience", false, ""},
+		{"Mechanical Engineer", "2+ years of experience", false, ""},
+		{"Mechanical Engineer", "BS with 2+ years of experience, or MS with 0 years of experience", true, ""},
+		{"Mechanical Engineer", "1+ years of experience", true, ""},
 		{"Mechanical Engineer", "Requires 5‑7 years of mechanical design", false, ""},
 		{"Mechanical Journeyperson (Machine Repair)", "", false, ""},
 	}

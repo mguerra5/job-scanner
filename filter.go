@@ -98,7 +98,7 @@ var (
 		`\bengineer i\b|\b0\s*(?:-|–|to)\s*[12]\s*years|class of 202[67]|graduat\w+ (?:in|by) 202[67]`)
 )
 
-// classify returns tags and whether the role fits, recall first so borderline roles stay in with a tag
+// classify returns tags and whether the role fits, any role asking for 2+ years is out
 func classify(title, desc string) ([]string, bool) {
 	if excludeRe.MatchString(title) || seasonalRe.MatchString(title) {
 		return nil, false
@@ -116,18 +116,12 @@ func classify(title, desc string) ([]string, bool) {
 			}
 		}
 	}
-	if minYears >= 5 {
+	if minYears >= 2 {
 		return nil, false
 	}
 	tags := []string{}
 	if newGradRe.MatchString(title + " " + desc) {
 		tags = append(tags, "New grad")
-	}
-	switch {
-	case minYears >= 3:
-		tags = append(tags, "Stretch: "+strconv.Itoa(minYears)+"+ yrs")
-	case minYears == 2:
-		tags = append(tags, "2 yrs exp")
 	}
 	if meReq {
 		tags = append(tags, "ME degree")

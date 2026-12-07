@@ -34,7 +34,6 @@
   .tags { margin-top: 6px; display: flex; flex-wrap: wrap; gap: 4px; }
   .tag { background: var(--tag); color: var(--tag-text); border-radius: 4px; padding: 1px 7px; font-size: 12px; }
   .tag.new { background: var(--new); color: #fff; }
-  .tag.stretch { outline: 1px solid var(--new); }
   .empty { color: var(--muted); text-align: center; padding: 40px 0; }
   details { margin-top: 28px; font-size: 13px; color: var(--muted); }
   .bad { color: var(--warn); }
@@ -50,7 +49,6 @@
     <button class="chip" data-metro="Illinois" aria-pressed="false">Illinois</button>
     <button class="chip" data-metro="Michigan" aria-pressed="false">Michigan</button>
     <input type="search" id="q" placeholder="Search title, company…">
-    <label><input type="checkbox" id="hide2"> Hide roles asking 2+ yrs</label>
   </div>
   <div id="list"></div>
   <details><summary>Sources</summary><div id="sources"></div></details>
@@ -85,11 +83,9 @@ const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "
 
 function render() {
   const q = document.getElementById("q").value.toLowerCase();
-  const hide2 = document.getElementById("hide2").checked;
   document.querySelectorAll(".chip").forEach(b => b.setAttribute("aria-pressed", b.dataset.metro === metro));
   const shown = jobs.filter(j =>
     (!metro || j.metros.includes(metro)) &&
-    (!hide2 || !j.tags.some(t => t.includes("yrs"))) &&
     (!q || `${j.title} ${j.company} ${j.location}`.toLowerCase().includes(q)));
   document.getElementById("list").innerHTML = shown.length ? shown.map(j => {
     const fresh = lastVisit && j.first_seen > lastVisit;
@@ -97,7 +93,7 @@ function render() {
       <a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>
       <div class="sub">${esc(j.company)} · ${esc(j.location)}</div>
       <div class="sub">Posted ${posted(j)}</div>
-      <div class="tags">${fresh ? '<span class="tag new">New</span>' : ""}${j.tags.map(t => `<span class="tag${t.startsWith("Stretch") ? " stretch" : ""}">${esc(t)}</span>`).join("")}
+      <div class="tags">${fresh ? '<span class="tag new">New</span>' : ""}${j.tags.map(t => `<span class="tag">${esc(t)}</span>`).join("")}
         </div>
     </div>`;
   }).join("") : '<div class="empty">No matching jobs right now.</div>';
@@ -105,7 +101,6 @@ function render() {
 
 document.querySelectorAll(".chip").forEach(b => b.onclick = () => { metro = b.dataset.metro; store.set("metro", metro); render(); });
 document.getElementById("q").oninput = render;
-document.getElementById("hide2").onchange = render;
 
 Promise.all([
   fetch("jobs.json", { cache: "no-store" }).then(r => r.json()),
