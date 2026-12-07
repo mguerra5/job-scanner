@@ -9,7 +9,7 @@
     "Bay Area"
    ],
    "url": "https://lucidmotors.com/careers/search/5254772007?gh_jid=5254772007",
-   "posted": "2026-12-04T15:56:03-05:00",
+   "posted": "2026-12-04T20:56:03Z",
    "tags": [
     "ME degree"
    ],
@@ -25,7 +25,7 @@
     "Bay Area"
    ],
    "url": "https://www.zipline.com/open-roles/8222820003?gh_jid=8222820003",
-   "posted": "2026-12-04T14:43:31-05:00",
+   "posted": "2026-12-04T19:43:31Z",
    "tags": [
     "ME degree"
    ],
@@ -41,12 +41,30 @@
     "Michigan"
    ],
    "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Milford-Michigan-United-States-of-America/Design-Release-Engineer---Vehicle-Interior--Exterior---Chassis-Systems_JR-202624918",
-   "posted": "2026-12-04",
+   "posted": "2026-12-04T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
     "2 yrs exp",
     "ME degree"
    ],
    "source": "General Motors",
+   "first_seen": "2026-12-07T05:23:45Z"
+  },
+  {
+   "id": "wd:boeing:JR2026528220-1",
+   "company": "Boeing",
+   "title": "Experienced Mechanical Design Engineer",
+   "location": "USA - Berkeley, MO",
+   "metros": [
+    "Bay Area"
+   ],
+   "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Experienced-Mechanical-Design-Engineer_JR2026528220-1",
+   "posted": "2026-12-02T00:00:00Z",
+   "posted_date_only": true,
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Boeing",
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
@@ -58,7 +76,8 @@
     "Illinois"
    ],
    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/Design-Engineering-Specialist---Large-IPM-Motors-and-Generators_R0000396737",
-   "posted": "2026-12-02",
+   "posted": "2026-12-02T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
     "ME degree"
    ],
@@ -74,7 +93,8 @@
     "Michigan"
    ],
    "url": "https://gentex.wd5.myworkdayjobs.com/Gentex/job/Zeeland-MI/Systems-Engineer---Sensing_REQ026687",
-   "posted": "2026-12-02",
+   "posted": "2026-12-02T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
     "New grad",
     "ME degree"
@@ -83,17 +103,17 @@
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
-   "id": "wd:generalmotors:JR-202624458",
+   "id": "wd:generalmotors:JR-202624787",
    "company": "General Motors",
-   "title": "System \u0026 Subsystem HIL Simulation Integration Engineer",
-   "location": "Milford, Michigan, United States of America",
+   "title": "Engineering Designer - Transmissions and Drive Units",
+   "location": "Warren, Michigan, United States of America; Pontiac, Michigan, United States of America",
    "metros": [
     "Michigan"
    ],
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Milford-Michigan-United-States-of-America/System---Subsystem-HIL-Simulation-Integration-Engineer_JR-202624458",
-   "posted": "2026-12-02",
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Engineering-Designer---Transmissions-and-Drive-Units_JR-202624787",
+   "posted": "2026-12-02T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
-    "2 yrs exp",
     "ME degree"
    ],
    "source": "General Motors",
@@ -108,7 +128,8 @@
     "Michigan"
    ],
    "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Advanced-Cell-Engineer---Performance_JR-202625028",
-   "posted": "2026-12-02",
+   "posted": "2026-12-02T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
     "ME degree"
    ],
@@ -116,35 +137,21 @@
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
-   "id": "wd:generalmotors:JR-202624787",
+   "id": "wd:generalmotors:JR-202624458",
    "company": "General Motors",
-   "title": "Engineering Designer - Transmissions and Drive Units",
-   "location": "Warren, Michigan, United States of America; Pontiac, Michigan, United States of America",
+   "title": "System \u0026 Subsystem HIL Simulation Integration Engineer",
+   "location": "Milford, Michigan, United States of America",
    "metros": [
     "Michigan"
    ],
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Engineering-Designer---Transmissions-and-Drive-Units_JR-202624787",
-   "posted": "2026-12-02",
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Milford-Michigan-United-States-of-America/System---Subsystem-HIL-Simulation-Integration-Engineer_JR-202624458",
+   "posted": "2026-12-02T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
+    "2 yrs exp",
     "ME degree"
    ],
    "source": "General Motors",
-   "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
-   "id": "wd:boeing:JR2026528220-1",
-   "company": "Boeing",
-   "title": "Experienced Mechanical Design Engineer",
-   "location": "USA - Berkeley, MO",
-   "metros": [
-    "Bay Area"
-   ],
-   "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Experienced-Mechanical-Design-Engineer_JR2026528220-1",
-   "posted": "2026-12-02",
-   "tags": [
-    "ME degree"
-   ],
-   "source": "Boeing",
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
@@ -156,12 +163,44 @@
     "Bay Area"
    ],
    "url": "https://jobs.ashbyhq.com/1x/93ffa012-5a89-4335-9231-77e96e18adfa",
-   "posted": "2026-12-01T17:56:19.819+00:00",
+   "posted": "2026-12-01T17:56:19Z",
    "tags": [
     "2 yrs exp",
     "ME degree"
    ],
    "source": "1X",
+   "first_seen": "2026-12-07T05:23:45Z"
+  },
+  {
+   "id": "wd:boeing:JR2026529742-1",
+   "company": "Boeing",
+   "title": "MP\u0026P Engineer (Mechanical/Structures/Assembly)",
+   "location": "USA - Berkeley, MO",
+   "metros": [
+    "Bay Area"
+   ],
+   "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/MP-P-Engineer--Mechanical-Structures-Assembly-_JR2026529742-1",
+   "posted": "2026-12-01T00:00:00Z",
+   "posted_date_only": true,
+   "tags": [
+    "2 yrs exp"
+   ],
+   "source": "Boeing",
+   "first_seen": "2026-12-07T05:23:45Z"
+  },
+  {
+   "id": "wd:boeing:JR2026519841-1",
+   "company": "Boeing",
+   "title": "MP\u0026P Engineer (Mechanical/Structures/Assembly)",
+   "location": "USA - Berkeley, MO; USA - Hazelwood, MO",
+   "metros": [
+    "Bay Area"
+   ],
+   "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/MP-P-Engineer--Mechanical-Structures-Assembly-_JR2026519841-1",
+   "posted": "2026-12-01T00:00:00Z",
+   "posted_date_only": true,
+   "tags": [],
+   "source": "Boeing",
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
@@ -173,28 +212,12 @@
     "Illinois"
    ],
    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/Control-Systems-Application-Engineer_R0000402360",
-   "posted": "2026-12-01",
+   "posted": "2026-12-01T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
     "ME degree"
    ],
    "source": "Caterpillar",
-   "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
-   "id": "wd:generalmotors:JR-202619158",
-   "company": "General Motors",
-   "title": "Body Welding Execution Engineer",
-   "location": "Warren, Michigan, United States of America",
-   "metros": [
-    "Michigan"
-   ],
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Body-Welding-Execution-Engineer_JR-202619158",
-   "posted": "2026-12-01",
-   "tags": [
-    "Stretch: 3+ yrs",
-    "ME degree"
-   ],
-   "source": "General Motors",
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
@@ -206,7 +229,8 @@
     "Michigan"
    ],
    "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Lansing-Michigan-United-States-of-America/Mechanical-Engineer_JR-202624317",
-   "posted": "2026-12-01",
+   "posted": "2026-12-01T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
     "Stretch: 3+ yrs"
    ],
@@ -222,7 +246,8 @@
     "Michigan"
    ],
    "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/CAE-Engineer_JR-202624931",
-   "posted": "2026-12-01",
+   "posted": "2026-12-01T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
     "ME degree"
    ],
@@ -230,33 +255,21 @@
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
-   "id": "wd:boeing:JR2026519841-1",
-   "company": "Boeing",
-   "title": "MP\u0026P Engineer (Mechanical/Structures/Assembly)",
-   "location": "USA - Berkeley, MO; USA - Hazelwood, MO",
+   "id": "wd:generalmotors:JR-202619158",
+   "company": "General Motors",
+   "title": "Body Welding Execution Engineer",
+   "location": "Warren, Michigan, United States of America",
    "metros": [
-    "Bay Area"
+    "Michigan"
    ],
-   "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/MP-P-Engineer--Mechanical-Structures-Assembly-_JR2026519841-1",
-   "posted": "2026-12-01",
-   "tags": [],
-   "source": "Boeing",
-   "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
-   "id": "wd:boeing:JR2026529742-1",
-   "company": "Boeing",
-   "title": "MP\u0026P Engineer (Mechanical/Structures/Assembly)",
-   "location": "USA - Berkeley, MO",
-   "metros": [
-    "Bay Area"
-   ],
-   "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/MP-P-Engineer--Mechanical-Structures-Assembly-_JR2026529742-1",
-   "posted": "2026-12-01",
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Body-Welding-Execution-Engineer_JR-202619158",
+   "posted": "2026-12-01T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
-    "2 yrs exp"
+    "Stretch: 3+ yrs",
+    "ME degree"
    ],
-   "source": "Boeing",
+   "source": "General Motors",
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
@@ -268,7 +281,7 @@
     "Bay Area"
    ],
    "url": "https://jobs.ashbyhq.com/1x/1fc6f14f-2ecc-4ceb-a988-5d5f7ca041d1",
-   "posted": "2026-11-30T19:35:35.692+00:00",
+   "posted": "2026-11-30T19:35:35Z",
    "tags": [
     "Stretch: 3+ yrs",
     "ME degree"
@@ -285,7 +298,8 @@
     "Michigan"
    ],
    "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Engineering-Design-group---Engine-Team_JR-202622904",
-   "posted": "2026-11-30",
+   "posted": "2026-11-30T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
     "ME degree"
    ],
@@ -301,7 +315,8 @@
     "Bay Area"
    ],
    "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/MP-P-Engineer--Mechanical-Structures-Assembly-_JR2026529834-1",
-   "posted": "2026-11-25",
+   "posted": "2026-11-25T00:00:00Z",
+   "posted_date_only": true,
    "tags": [],
    "source": "Boeing",
    "first_seen": "2026-12-07T05:23:45Z"
@@ -315,7 +330,7 @@
     "Bay Area"
    ],
    "url": "https://jobs.ashbyhq.com/skydio/ba62805c-ebe7-4b99-85af-f58c807b4dd1",
-   "posted": "2026-11-24T07:50:59.808+00:00",
+   "posted": "2026-11-24T07:50:59Z",
    "tags": [
     "New grad",
     "ME degree",
@@ -333,7 +348,7 @@
     "Bay Area"
    ],
    "url": "https://jobs.ashbyhq.com/1x/0eb854f8-97f7-43a0-8818-f138178586f8",
-   "posted": "2026-11-23T19:57:33.013+00:00",
+   "posted": "2026-11-23T19:57:33Z",
    "tags": [
     "2 yrs exp",
     "ME degree"
@@ -350,8 +365,27 @@
     "Illinois"
    ],
    "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Round-Lake-Illinois/Mechanical-Engineer_JR-213420-1",
-   "posted": "2026-11-23",
+   "posted": "2026-11-23T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
+    "ME degree"
+   ],
+   "source": "Baxter",
+   "first_seen": "2026-12-07T05:23:45Z"
+  },
+  {
+   "id": "wd:baxter:JR-205940-1",
+   "company": "Baxter",
+   "title": "Global Facilities \u0026 Critical Systems Engineer",
+   "location": "Deerfield, Illinois",
+   "metros": [
+    "Illinois"
+   ],
+   "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Deerfield-Illinois/Engineering-Specialist--Facilities-and-Critical-Systems_JR-205940-1",
+   "posted": "2026-11-20T00:00:00Z",
+   "posted_date_only": true,
+   "tags": [
+    "Stretch: 3+ yrs",
     "ME degree"
    ],
    "source": "Baxter",
@@ -366,7 +400,8 @@
     "Illinois"
    ],
    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Pontiac-Illinois/Manufacturing-Project-Engineer_R0000394041",
-   "posted": "2026-11-20",
+   "posted": "2026-11-20T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
     "ME degree"
    ],
@@ -374,20 +409,17 @@
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
-   "id": "wd:baxter:JR-205940-1",
-   "company": "Baxter",
-   "title": "Global Facilities \u0026 Critical Systems Engineer",
-   "location": "Deerfield, Illinois",
+   "id": "gh:flyzipline:8209557003",
+   "company": "Zipline",
+   "title": "Mechanical Test Engineer, Ground Systems",
+   "location": "South San Francisco, California, USA; South San Francisco, California, United States; Aviary - SSF",
    "metros": [
-    "Illinois"
+    "Bay Area"
    ],
-   "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Deerfield-Illinois/Engineering-Specialist--Facilities-and-Critical-Systems_JR-205940-1",
-   "posted": "2026-11-20",
-   "tags": [
-    "Stretch: 3+ yrs",
-    "ME degree"
-   ],
-   "source": "Baxter",
+   "url": "https://www.zipline.com/open-roles/8209557003?gh_jid=8209557003",
+   "posted": "2026-11-19T19:21:19Z",
+   "tags": [],
+   "source": "Zipline",
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
@@ -399,7 +431,7 @@
     "Bay Area"
    ],
    "url": "https://jobs.ashbyhq.com/1x/8f3df9dd-fe29-4eb7-9aa0-8d1e9ccb5aad",
-   "posted": "2026-11-19T18:30:08.065+00:00",
+   "posted": "2026-11-19T18:30:08Z",
    "tags": [
     "Stretch: 3+ yrs",
     "ME degree"
@@ -416,26 +448,12 @@
     "Bay Area"
    ],
    "url": "https://jobs.ashbyhq.com/1x/ad316a76-6d96-40fb-8b3f-47a44aada5c2",
-   "posted": "2026-11-19T18:18:29.170+00:00",
+   "posted": "2026-11-19T18:18:29Z",
    "tags": [
     "Stretch: 3+ yrs",
     "ME degree"
    ],
    "source": "1X",
-   "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
-   "id": "gh:flyzipline:8209557003",
-   "company": "Zipline",
-   "title": "Mechanical Test Engineer, Ground Systems",
-   "location": "South San Francisco, California, USA; South San Francisco, California, United States; Aviary - SSF",
-   "metros": [
-    "Bay Area"
-   ],
-   "url": "https://www.zipline.com/open-roles/8209557003?gh_jid=8209557003",
-   "posted": "2026-11-19T14:21:19-05:00",
-   "tags": [],
-   "source": "Zipline",
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
@@ -447,7 +465,7 @@
     "Bay Area"
    ],
    "url": "https://boards.greenhouse.io/neuralink/jobs/8208457003?gh_jid=8208457003",
-   "posted": "2026-11-18T12:49:17-05:00",
+   "posted": "2026-11-18T17:49:17Z",
    "tags": [
     "Stretch: 3+ yrs",
     "ME degree"
@@ -464,27 +482,11 @@
     "Bay Area"
    ],
    "url": "https://jobs.ashbyhq.com/1x/3398e992-b02a-4d39-aabe-f4ac2bb6591d",
-   "posted": "2026-11-18T00:20:52.401+00:00",
+   "posted": "2026-11-18T00:20:52Z",
    "tags": [
     "ME degree"
    ],
    "source": "1X",
-   "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
-   "id": "wd:generalmotors:JR-202614031",
-   "company": "General Motors",
-   "title": "Casting Process Engineer – Development Program",
-   "location": "Saginaw, Michigan, United States of America; Defiance, Ohio, United States of America; Bedford, Indiana, United States o",
-   "metros": [
-    "Michigan"
-   ],
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Saginaw-Michigan-United-States-of-America/Casting-Process-Engineer---Development-Program_JR-202614031",
-   "posted": "2026-11-17",
-   "tags": [
-    "ME degree"
-   ],
-   "source": "General Motors",
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
@@ -496,12 +498,29 @@
     "Michigan"
    ],
    "url": "https://lucidmotors.com/careers/search/5286304007?gh_jid=5286304007",
-   "posted": "2026-11-16T19:51:44-05:00",
+   "posted": "2026-11-17T00:51:44Z",
    "tags": [
     "2 yrs exp",
     "ME degree"
    ],
    "source": "Lucid",
+   "first_seen": "2026-12-07T05:23:45Z"
+  },
+  {
+   "id": "wd:generalmotors:JR-202614031",
+   "company": "General Motors",
+   "title": "Casting Process Engineer – Development Program",
+   "location": "Saginaw, Michigan, United States of America; Defiance, Ohio, United States of America; Bedford, Indiana, United States o",
+   "metros": [
+    "Michigan"
+   ],
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Saginaw-Michigan-United-States-of-America/Casting-Process-Engineer---Development-Program_JR-202614031",
+   "posted": "2026-11-17T00:00:00Z",
+   "posted_date_only": true,
+   "tags": [
+    "ME degree"
+   ],
+   "source": "General Motors",
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
@@ -513,28 +532,12 @@
     "Bay Area"
    ],
    "url": "https://boards.greenhouse.io/neuralink/jobs/8205723003?gh_jid=8205723003",
-   "posted": "2026-11-16T14:33:16-05:00",
+   "posted": "2026-11-16T19:33:16Z",
    "tags": [
     "2 yrs exp",
     "ME degree"
    ],
    "source": "Neuralink",
-   "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
-   "id": "wd:generalmotors:JR-202623214-1",
-   "company": "General Motors",
-   "title": "Press/ Automation Engineer",
-   "location": "Warren, Michigan, United States of America",
-   "metros": [
-    "Michigan"
-   ],
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Press--Automation-Engineer_JR-202623214-1",
-   "posted": "2026-11-13",
-   "tags": [
-    "ME degree"
-   ],
-   "source": "General Motors",
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
@@ -546,7 +549,8 @@
     "Michigan"
    ],
    "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/CAE-Body-Structure-Engineer_JR-202623182",
-   "posted": "2026-11-13",
+   "posted": "2026-11-13T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
     "ME degree"
    ],
@@ -562,7 +566,25 @@
     "Michigan"
    ],
    "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Design-Release-Engineer_JR-202623154",
-   "posted": "2026-11-13",
+   "posted": "2026-11-13T00:00:00Z",
+   "posted_date_only": true,
+   "tags": [
+    "ME degree"
+   ],
+   "source": "General Motors",
+   "first_seen": "2026-12-07T05:23:45Z"
+  },
+  {
+   "id": "wd:generalmotors:JR-202623214-1",
+   "company": "General Motors",
+   "title": "Press/ Automation Engineer",
+   "location": "Warren, Michigan, United States of America",
+   "metros": [
+    "Michigan"
+   ],
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Press--Automation-Engineer_JR-202623214-1",
+   "posted": "2026-11-13T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
     "ME degree"
    ],
@@ -594,7 +616,8 @@
     "Illinois"
    ],
    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Peoria-Illinois/MWL-Validation-Engineer_R0000398335",
-   "posted": "2026-11-11",
+   "posted": "2026-11-11T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
     "ME degree"
    ],
@@ -610,7 +633,7 @@
     "Bay Area"
    ],
    "url": "https://job-boards.greenhouse.io/astranis/jobs/4728675006",
-   "posted": "2026-11-10T14:42:06-05:00",
+   "posted": "2026-11-10T19:42:06Z",
    "tags": [
     "2 yrs exp",
     "ME degree"
@@ -627,7 +650,8 @@
     "Michigan"
    ],
    "url": "https://gentex.wd5.myworkdayjobs.com/Gentex/job/Zeeland-MI/Customer-Quality-Engineer_REQ027028-1",
-   "posted": "2026-11-05",
+   "posted": "2026-11-05T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
     "Stretch: 3+ yrs",
     "ME degree"
@@ -644,7 +668,8 @@
     "Michigan"
    ],
    "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Pontiac-Michigan-United-States-of-America/Virtual-Propulsion-Engineer-3D-Combustion--Airflow--Exhaust_JR-202609497",
-   "posted": "2026-11-05",
+   "posted": "2026-11-05T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
     "Stretch: 3+ yrs",
     "ME degree"
@@ -661,7 +686,7 @@
     "Bay Area"
    ],
    "url": "https://lucidmotors.com/careers/search/5277815007?gh_jid=5277815007",
-   "posted": "2026-11-04T16:45:44-05:00",
+   "posted": "2026-11-04T21:45:44Z",
    "tags": [
     "Stretch: 3+ yrs",
     "ME degree"
@@ -678,7 +703,7 @@
     "Bay Area"
    ],
    "url": "https://www.zipline.com/open-roles/8040747003?gh_jid=8040747003",
-   "posted": "2026-10-29T21:28:00-04:00",
+   "posted": "2026-10-30T01:28:00Z",
    "tags": [
     "2 yrs exp",
     "ME degree"
@@ -695,7 +720,7 @@
     "Bay Area"
    ],
    "url": "https://www.zipline.com/open-roles/8040746003?gh_jid=8040746003",
-   "posted": "2026-10-29T21:24:26-04:00",
+   "posted": "2026-10-30T01:24:26Z",
    "tags": [
     "2 yrs exp",
     "ME degree"
@@ -712,7 +737,7 @@
     "Bay Area"
    ],
    "url": "https://www.zipline.com/open-roles/8040744003?gh_jid=8040744003",
-   "posted": "2026-10-29T21:22:42-04:00",
+   "posted": "2026-10-30T01:22:42Z",
    "tags": [
     "2 yrs exp",
     "ME degree"
@@ -729,7 +754,7 @@
     "Bay Area"
    ],
    "url": "https://www.zipline.com/open-roles/8040740003?gh_jid=8040740003",
-   "posted": "2026-10-29T21:14:29-04:00",
+   "posted": "2026-10-30T01:14:29Z",
    "tags": [
     "2 yrs exp",
     "ME degree"
@@ -746,7 +771,7 @@
     "Bay Area"
    ],
    "url": "https://www.zipline.com/open-roles/8040738003?gh_jid=8040738003",
-   "posted": "2026-10-29T21:11:03-04:00",
+   "posted": "2026-10-30T01:11:03Z",
    "tags": [
     "2 yrs exp"
    ],
@@ -762,7 +787,7 @@
     "Bay Area"
    ],
    "url": "https://www.zipline.com/open-roles/8040734003?gh_jid=8040734003",
-   "posted": "2026-10-29T21:02:32-04:00",
+   "posted": "2026-10-30T01:02:32Z",
    "tags": [
     "2 yrs exp"
    ],
@@ -778,7 +803,7 @@
     "Bay Area"
    ],
    "url": "https://www.zipline.com/open-roles/8040727003?gh_jid=8040727003",
-   "posted": "2026-10-29T20:31:17-04:00",
+   "posted": "2026-10-30T00:31:17Z",
    "tags": [
     "Stretch: 3+ yrs",
     "ME degree"
@@ -795,7 +820,7 @@
     "Bay Area"
    ],
    "url": "https://www.zipline.com/open-roles/8040723003?gh_jid=8040723003",
-   "posted": "2026-10-29T20:27:37-04:00",
+   "posted": "2026-10-30T00:27:37Z",
    "tags": [
     "Stretch: 3+ yrs",
     "ME degree"
@@ -812,7 +837,7 @@
     "Bay Area"
    ],
    "url": "https://www.zipline.com/open-roles/8040720003?gh_jid=8040720003",
-   "posted": "2026-10-29T20:18:40-04:00",
+   "posted": "2026-10-30T00:18:40Z",
    "tags": [
     "2 yrs exp",
     "ME degree"
@@ -846,7 +871,7 @@
     "Bay Area"
    ],
    "url": "https://jobs.ashbyhq.com/1x/73739950-4a8b-49b5-9f9f-3ccc17882098",
-   "posted": "2026-10-28T01:39:11.136+00:00",
+   "posted": "2026-10-28T01:39:11Z",
    "tags": [
     "Product design"
    ],
@@ -862,7 +887,8 @@
     "Illinois"
    ],
    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/Test-and-Validation-Engineer_R0000402463",
-   "posted": "2026-10-27",
+   "posted": "2026-10-27T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
     "2 yrs exp",
     "ME degree"
@@ -879,7 +905,7 @@
     "Bay Area"
    ],
    "url": "https://boards.greenhouse.io/neuralink/jobs/8044955003?gh_jid=8044955003",
-   "posted": "2026-10-26T14:29:11-04:00",
+   "posted": "2026-10-26T18:29:11Z",
    "tags": [],
    "source": "Neuralink",
    "first_seen": "2026-12-07T05:23:45Z"
@@ -893,7 +919,8 @@
     "Illinois"
    ],
    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Illinois---Abbott-Park/Mechanical-Reliability-Engineer_31165284-1",
-   "posted": "2026-10-26",
+   "posted": "2026-10-26T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
     "Stretch: 3+ yrs"
    ],
@@ -909,7 +936,8 @@
     "Illinois"
    ],
    "url": "https://medline.wd5.myworkdayjobs.com/Medline/job/Mundelein-Illinois/Controls-Engineer_R2619494",
-   "posted": "2026-10-23",
+   "posted": "2026-10-23T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
     "2 yrs exp",
     "ME degree"
@@ -926,7 +954,8 @@
     "Michigan"
    ],
    "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Portage-Michigan/Design-Engineer--R-D---Mechanical_R575897",
-   "posted": "2026-10-21",
+   "posted": "2026-10-21T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
     "New grad",
     "ME degree"
@@ -943,7 +972,8 @@
     "Michigan"
    ],
    "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Manufacturing-Engineer---Fluid-Power-Engineer_JR-202621803-1",
-   "posted": "2026-10-21",
+   "posted": "2026-10-21T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
     "2 yrs exp",
     "ME degree"
@@ -960,7 +990,7 @@
     "Bay Area"
    ],
    "url": "https://jobs.ashbyhq.com/skydio/31884513-c028-4ea2-ad65-d3f948a32afa",
-   "posted": "2026-10-15T16:05:58.430+00:00",
+   "posted": "2026-10-15T16:05:58Z",
    "tags": [
     "Stretch: 3+ yrs",
     "ME degree",
@@ -978,7 +1008,8 @@
     "Michigan"
    ],
    "url": "https://gentex.wd5.myworkdayjobs.com/Gentex/job/Zeeland-MI/Production-Quality-Engineer_REQ026896",
-   "posted": "2026-10-14",
+   "posted": "2026-10-14T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
     "ME degree"
    ],
@@ -995,7 +1026,7 @@
     "Michigan"
    ],
    "url": "https://lucidmotors.com/careers/search/5093940007?gh_jid=5093940007",
-   "posted": "2026-10-12T12:55:18-04:00",
+   "posted": "2026-10-12T16:55:18Z",
    "tags": [
     "ME degree"
    ],
@@ -1027,7 +1058,7 @@
     "Bay Area"
    ],
    "url": "https://job-boards.greenhouse.io/astranis/jobs/4663009006",
-   "posted": "2026-10-02T16:55:14-04:00",
+   "posted": "2026-10-02T20:55:14Z",
    "tags": [
     "Stretch: 3+ yrs"
    ],
@@ -1043,7 +1074,8 @@
     "Michigan"
    ],
    "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Design-Release-Engineer---External-Microphone-Systems--Super-Cruise_JR-202620557",
-   "posted": "2026-09-25",
+   "posted": "2026-09-25T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
     "2 yrs exp",
     "ME degree"
@@ -1060,7 +1092,8 @@
     "Michigan"
    ],
    "url": "https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Applications-Engineer--Mechanical--PEM-_R2026-3643",
-   "posted": "2026-09-24",
+   "posted": "2026-09-24T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
     "Stretch: 4+ yrs",
     "ME degree"
@@ -1077,7 +1110,7 @@
     "Michigan"
    ],
    "url": "https://lucidmotors.com/careers/search/5213741007?gh_jid=5213741007",
-   "posted": "2026-09-11T12:13:36-04:00",
+   "posted": "2026-09-11T16:13:36Z",
    "tags": [
     "2 yrs exp",
     "ME degree"
@@ -1111,7 +1144,7 @@
     "Bay Area"
    ],
    "url": "https://nuro.ai/careersitem?gh_jid=8187498",
-   "posted": "2026-09-09T13:18:41-04:00",
+   "posted": "2026-09-09T17:18:41Z",
    "tags": [
     "2 yrs exp"
    ],
@@ -1127,7 +1160,7 @@
     "Bay Area"
    ],
    "url": "https://www.zipline.com/open-roles/7986086003?gh_jid=7986086003",
-   "posted": "2026-09-03T23:08:16-04:00",
+   "posted": "2026-09-04T03:08:16Z",
    "tags": [
     "ME degree"
    ],
@@ -1143,7 +1176,7 @@
     "Bay Area"
    ],
    "url": "https://jobs.ashbyhq.com/1x/1932c050-c00f-434a-85a4-3076ec613ac4",
-   "posted": "2026-09-02T21:47:14.157+00:00",
+   "posted": "2026-09-02T21:47:14Z",
    "tags": [
     "ME degree"
    ],
@@ -1159,7 +1192,7 @@
     "Bay Area"
    ],
    "url": "https://www.zipline.com/open-roles/7917180003?gh_jid=7917180003",
-   "posted": "2026-08-20T11:44:51-04:00",
+   "posted": "2026-08-20T15:44:51Z",
    "tags": [
     "ME degree"
    ],
@@ -1175,29 +1208,12 @@
     "Bay Area"
    ],
    "url": "https://www.zipline.com/open-roles/7887075003?gh_jid=7887075003",
-   "posted": "2026-08-17T16:11:51-04:00",
+   "posted": "2026-08-17T20:11:51Z",
    "tags": [
     "Stretch: 3+ yrs",
     "ME degree"
    ],
    "source": "Zipline",
-   "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
-   "id": "wd:cat:R0000380489",
-   "company": "Caterpillar",
-   "title": "2027 Engineering Rotational Product Development - Materials",
-   "location": "Mossville, Illinois",
-   "metros": [
-    "Illinois"
-   ],
-   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/XMLNAME-2027-Engineering-Rotational-Development--Materials_R0000380489",
-   "posted": "2026-08-17",
-   "tags": [
-    "New grad",
-    "ME degree"
-   ],
-   "source": "Caterpillar",
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
@@ -1209,7 +1225,26 @@
     "Illinois"
    ],
    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/XMLNAME-2027-Engineering-Rotational-Development-Program-Welding_R0000380498",
-   "posted": "2026-08-17",
+   "posted": "2026-08-17T00:00:00Z",
+   "posted_date_only": true,
+   "tags": [
+    "New grad",
+    "ME degree"
+   ],
+   "source": "Caterpillar",
+   "first_seen": "2026-12-07T05:23:45Z"
+  },
+  {
+   "id": "wd:cat:R0000380489",
+   "company": "Caterpillar",
+   "title": "2027 Engineering Rotational Product Development - Materials",
+   "location": "Mossville, Illinois",
+   "metros": [
+    "Illinois"
+   ],
+   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/XMLNAME-2027-Engineering-Rotational-Development--Materials_R0000380489",
+   "posted": "2026-08-17T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
     "New grad",
     "ME degree"
@@ -1226,7 +1261,7 @@
     "Bay Area"
    ],
    "url": "https://www.zipline.com/open-roles/7868268003?gh_jid=7868268003",
-   "posted": "2026-08-14T01:04:34-04:00",
+   "posted": "2026-08-14T05:04:34Z",
    "tags": [],
    "source": "Zipline",
    "first_seen": "2026-12-07T05:23:45Z"
@@ -1240,7 +1275,7 @@
     "Bay Area"
    ],
    "url": "https://www.zipline.com/open-roles/7868241003?gh_jid=7868241003",
-   "posted": "2026-08-14T00:54:52-04:00",
+   "posted": "2026-08-14T04:54:52Z",
    "tags": [],
    "source": "Zipline",
    "first_seen": "2026-12-07T05:23:45Z"
@@ -1254,7 +1289,7 @@
     "Bay Area"
    ],
    "url": "https://www.zipline.com/open-roles/7864748003?gh_jid=7864748003",
-   "posted": "2026-08-13T10:53:00-04:00",
+   "posted": "2026-08-13T14:53:00Z",
    "tags": [
     "Stretch: 4+ yrs",
     "ME degree"
@@ -1271,7 +1306,7 @@
     "Bay Area"
    ],
    "url": "https://www.zipline.com/open-roles/7855194003?gh_jid=7855194003",
-   "posted": "2026-08-11T13:57:11-04:00",
+   "posted": "2026-08-11T17:57:11Z",
    "tags": [],
    "source": "Zipline",
    "first_seen": "2026-12-07T05:23:45Z"
@@ -1285,7 +1320,7 @@
     "Bay Area"
    ],
    "url": "https://www.zipline.com/open-roles/7849130003?gh_jid=7849130003",
-   "posted": "2026-08-10T12:29:28-04:00",
+   "posted": "2026-08-10T16:29:28Z",
    "tags": [],
    "source": "Zipline",
    "first_seen": "2026-12-07T05:23:45Z"
@@ -1299,7 +1334,7 @@
     "Bay Area"
    ],
    "url": "https://www.zipline.com/open-roles/7849112003?gh_jid=7849112003",
-   "posted": "2026-08-10T12:20:32-04:00",
+   "posted": "2026-08-10T16:20:32Z",
    "tags": [],
    "source": "Zipline",
    "first_seen": "2026-12-07T05:23:45Z"
@@ -1313,7 +1348,7 @@
     "Bay Area"
    ],
    "url": "https://www.zipline.com/open-roles/7817824003?gh_jid=7817824003",
-   "posted": "2026-07-27T16:01:30-04:00",
+   "posted": "2026-07-27T20:01:30Z",
    "tags": [
     "ME degree"
    ],
@@ -1329,7 +1364,7 @@
     "Bay Area"
    ],
    "url": "https://www.zipline.com/open-roles/7811811003?gh_jid=7811811003",
-   "posted": "2026-07-21T13:49:56-04:00",
+   "posted": "2026-07-21T17:49:56Z",
    "tags": [
     "ME degree"
    ],
@@ -1345,7 +1380,7 @@
     "Bay Area"
    ],
    "url": "https://www.zipline.com/open-roles/7810502003?gh_jid=7810502003",
-   "posted": "2026-07-21T11:32:37-04:00",
+   "posted": "2026-07-21T15:32:37Z",
    "tags": [],
    "source": "Zipline",
    "first_seen": "2026-12-07T05:23:45Z"
@@ -1359,7 +1394,7 @@
     "Bay Area"
    ],
    "url": "https://www.zipline.com/open-roles/7808622003?gh_jid=7808622003",
-   "posted": "2026-07-17T23:48:48-04:00",
+   "posted": "2026-07-18T03:48:48Z",
    "tags": [],
    "source": "Zipline",
    "first_seen": "2026-12-07T05:23:45Z"
@@ -1373,7 +1408,7 @@
     "Bay Area"
    ],
    "url": "https://www.zipline.com/open-roles/7804736003?gh_jid=7804736003",
-   "posted": "2026-07-15T11:15:58-04:00",
+   "posted": "2026-07-15T15:15:58Z",
    "tags": [
     "Stretch: 3+ yrs",
     "ME degree"
@@ -1390,7 +1425,7 @@
     "Bay Area"
    ],
    "url": "https://jobs.ashbyhq.com/1x/d6c59043-7a78-48ba-8f35-6d47b987a871",
-   "posted": "2026-06-30T20:46:15.356+00:00",
+   "posted": "2026-06-30T20:46:15Z",
    "tags": [
     "2 yrs exp",
     "ME degree"
@@ -1407,7 +1442,7 @@
     "Bay Area"
    ],
    "url": "https://boards.greenhouse.io/neuralink/jobs/7780708003?gh_jid=7780708003",
-   "posted": "2026-06-22T20:27:53-04:00",
+   "posted": "2026-06-23T00:27:53Z",
    "tags": [
     "Stretch: 3+ yrs"
    ],
@@ -1423,7 +1458,7 @@
     "Bay Area"
    ],
    "url": "https://boards.greenhouse.io/neuralink/jobs/7751605003?gh_jid=7751605003",
-   "posted": "2026-05-28T16:51:00-04:00",
+   "posted": "2026-05-28T20:51:00Z",
    "tags": [
     "Stretch: 3+ yrs"
    ],
@@ -1439,7 +1474,7 @@
     "Bay Area"
    ],
    "url": "https://boards.greenhouse.io/redwoodmaterials/jobs/5998458004?gh_jid=5998458004",
-   "posted": "2026-05-18T19:07:22-04:00",
+   "posted": "2026-05-18T23:07:22Z",
    "tags": [
     "ME degree"
    ],
@@ -1455,7 +1490,7 @@
     "Bay Area"
    ],
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4679601006",
-   "posted": "2026-05-06T14:49:42-04:00",
+   "posted": "2026-05-06T18:49:42Z",
    "tags": [
     "2 yrs exp",
     "ME degree"
@@ -1472,7 +1507,7 @@
     "Bay Area"
    ],
    "url": "https://boards.greenhouse.io/neuralink/jobs/7689641003?gh_jid=7689641003",
-   "posted": "2026-04-03T17:10:52-04:00",
+   "posted": "2026-04-03T21:10:52Z",
    "tags": [
     "Stretch: 3+ yrs",
     "ME degree"
@@ -1489,7 +1524,7 @@
     "Bay Area"
    ],
    "url": "https://boards.greenhouse.io/redwoodmaterials/jobs/5835808004?gh_jid=5835808004",
-   "posted": "2026-03-26T11:34:54-04:00",
+   "posted": "2026-03-26T15:34:54Z",
    "tags": [
     "ME degree"
    ],
@@ -1505,7 +1540,7 @@
     "Bay Area"
    ],
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4596418006",
-   "posted": "2025-08-25T18:26:27-04:00",
+   "posted": "2025-08-25T22:26:27Z",
    "tags": [
     "Stretch: 3+ yrs"
    ],
@@ -1538,7 +1573,7 @@
     "Bay Area"
    ],
    "url": "https://boards.greenhouse.io/neuralink/jobs/6587719003?gh_jid=6587719003",
-   "posted": "2025-05-23T16:47:40-04:00",
+   "posted": "2025-05-23T20:47:40Z",
    "tags": [
     "Stretch: 3+ yrs",
     "ME degree"
@@ -1555,7 +1590,7 @@
     "Bay Area"
    ],
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4410831006",
-   "posted": "2024-10-14T18:29:55-04:00",
+   "posted": "2024-10-14T22:29:55Z",
    "tags": [
     "Stretch: 3+ yrs"
    ],
@@ -1571,7 +1606,7 @@
     "Bay Area"
    ],
    "url": "https://job-boards.greenhouse.io/astranis/jobs/4350927006",
-   "posted": "2024-03-22T13:10:23-04:00",
+   "posted": "2024-03-22T17:10:23Z",
    "tags": [
     "2 yrs exp",
     "ME degree"
@@ -1588,7 +1623,7 @@
     "Bay Area"
    ],
    "url": "https://job-boards.greenhouse.io/astranis/jobs/4006967006",
-   "posted": "2023-01-20T20:43:30-05:00",
+   "posted": "2023-01-21T01:43:30Z",
    "tags": [
     "2 yrs exp",
     "ME degree"
@@ -1605,7 +1640,7 @@
     "Bay Area"
    ],
    "url": "https://job-boards.greenhouse.io/astranis/jobs/4006970006",
-   "posted": "2023-01-20T20:43:16-05:00",
+   "posted": "2023-01-21T01:43:16Z",
    "tags": [
     "2 yrs exp",
     "ME degree"
