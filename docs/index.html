@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ME Job Scanner</title>
+<style>
+  :root {
+    --bg: #f7f7f5; --card: #fff; --text: #1c1c1a; --muted: #6b6b66; --line: #e4e4df;
+    --accent: #2f6fdb; --new: #d9480f; --tag: #eef1f6; --tag-text: #3a4252; --warn: #b42318;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #151514; --card: #1e1e1c; --text: #ececea; --muted: #9a9a94; --line: #2e2e2b;
+      --accent: #7aa7ff; --new: #ff8a4c; --tag: #2a2e36; --tag-text: #c9d1e0; --warn: #ff7b72; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 15px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 820px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  .meta { color: var(--muted); font-size: 13px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 14px; align-items: center; }
+  .chip { border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 999px;
+    padding: 5px 12px; font: inherit; font-size: 13px; cursor: pointer; }
+  .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+  input[type=search] { flex: 1 1 200px; min-width: 0; padding: 6px 10px; border: 1px solid var(--line);
+    border-radius: 8px; background: var(--card); color: var(--text); font: inherit; }
+  label { font-size: 13px; color: var(--muted); display: flex; gap: 5px; align-items: center; }
+  .job { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin-bottom: 8px; }
+  .job.fresh { border-left: 3px solid var(--new); }
+  .job a { color: var(--text); font-weight: 600; text-decoration: none; }
+  .job a:hover { color: var(--accent); }
+  .sub { color: var(--muted); font-size: 13px; margin-top: 2px; }
+  .tags { margin-top: 6px; display: flex; flex-wrap: wrap; gap: 4px; }
+  .tag { background: var(--tag); color: var(--tag-text); border-radius: 4px; padding: 1px 7px; font-size: 12px; }
+  .tag.new { background: var(--new); color: #fff; }
+  .tag.stretch { outline: 1px solid var(--new); }
+  .empty { color: var(--muted); text-align: center; padding: 40px 0; }
+  details { margin-top: 28px; font-size: 13px; color: var(--muted); }
+  .bad { color: var(--warn); }
+</style>
+</head>
+<body>
+<main>
+  <h1>New grad ME &amp; product design jobs</h1>
+  <div class="meta" id="meta">Loading…</div>
+  <div class="controls">
+    <button class="chip" data-metro="" aria-pressed="true">All</button>
+    <button class="chip" data-metro="Bay Area" aria-pressed="false">Bay Area</button>
+    <button class="chip" data-metro="Illinois" aria-pressed="false">Illinois</button>
+    <button class="chip" data-metro="Michigan" aria-pressed="false">Michigan</button>
+    <input type="search" id="q" placeholder="Search title, company…">
+    <label><input type="checkbox" id="hide2"> Hide roles asking 2+ yrs</label>
+  </div>
+  <div id="list"></div>
+  <details><summary>Sources</summary><div id="sources"></div></details>
+</main>
+<script>
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch {} },
+};
+const lastVisit = store.get("lastVisit");
+store.set("lastVisit", new Date().toISOString());
+let jobs = [], metro = store.get("metro") || "";
+
+function ago(iso) {
+  if (!iso) return "";
+  const m = (Date.now() - new Date(iso)) / 60000;
+  if (m < 60) return `${Math.max(1, Math.round(m))}m ago`;
+  if (m < 1440) return `${Math.round(m / 60)}h ago`;
+  return `${Math.round(m / 1440)}d ago`;
+}
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+function render() {
+  const q = document.getElementById("q").value.toLowerCase();
+  const hide2 = document.getElementById("hide2").checked;
+  document.querySelectorAll(".chip").forEach(b => b.setAttribute("aria-pressed", b.dataset.metro === metro));
+  const shown = jobs.filter(j =>
+    (!metro || j.metros.includes(metro)) &&
+    (!hide2 || !j.tags.some(t => t.includes("yrs"))) &&
+    (!q || `${j.title} ${j.company} ${j.location}`.toLowerCase().includes(q)));
+  document.getElementById("list").innerHTML = shown.length ? shown.map(j => {
+    const fresh = lastVisit && j.first_seen > lastVisit;
+    return `<div class="job${fresh ? " fresh" : ""}">
+      <a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>
+      <div class="sub">${esc(j.company)} · ${esc(j.location)}</div>
+      <div class="tags">${fresh ? '<span class="tag new">New</span>' : ""}${j.tags.map(t => `<span class="tag${t.startsWith("Stretch") ? " stretch" : ""}">${esc(t)}</span>`).join("")}
+        <span class="tag">found ${ago(j.first_seen)}</span>${j.source === "Adzuna" ? '<span class="tag">via Adzuna</span>' : ""}</div>
+    </div>`;
+  }).join("") : '<div class="empty">No matching jobs right now.</div>';
+}
+
+document.querySelectorAll(".chip").forEach(b => b.onclick = () => { metro = b.dataset.metro; store.set("metro", metro); render(); });
+document.getElementById("q").oninput = render;
+document.getElementById("hide2").onchange = render;
+
+Promise.all([
+  fetch("jobs.json", { cache: "no-store" }).then(r => r.json()),
+  fetch("status.json", { cache: "no-store" }).then(r => r.json()).catch(() => null),
+]).then(([data, status]) => {
+  jobs = data.jobs;
+  const fresh = lastVisit ? jobs.filter(j => j.first_seen > lastVisit).length : 0;
+  document.getElementById("meta").textContent =
+    `${jobs.length} jobs` + (fresh ? ` · ${fresh} new since your last visit` : "") +
+    (status ? ` · checked ${ago(status.checked)}` : "");
+  if (status) document.getElementById("sources").innerHTML = Object.entries(status.sources)
+    .sort(([a], [b]) => a.localeCompare(b))
+    .map(([n, s]) => s.ok ? `${esc(n)}: ${s.matches}` : `<span class="bad">${esc(n)}: ${esc(s.error)}</span>`).join("<br>");
+  render();
+}).catch(() => { document.getElementById("meta").textContent = "Couldn't load jobs."; });
+</script>
+</body>
+</html>
