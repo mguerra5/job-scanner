@@ -1,6 +1,23 @@
 {
  "jobs": [
   {
+   "id": "wd:generalmotors:JR-202622914",
+   "company": "General Motors",
+   "title": "Manufacturing Engineer - Assembly Group",
+   "location": "Wyoming, Michigan, United States of America",
+   "metros": [
+    "Michigan"
+   ],
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Wyoming-Michigan-United-States-of-America/Manufacturing-Engineer---Assembly-Group_JR-202622914",
+   "posted": "2026-12-07T15:42:41Z",
+   "posted_date_only": true,
+   "tags": [
+    "ME degree"
+   ],
+   "source": "General Motors",
+   "first_seen": "2026-12-07T15:42:41Z"
+  },
+  {
    "id": "gh:lucidmotors:5254772007",
    "company": "Lucid",
    "title": "Homologation Engineer - Passive Safety",
@@ -58,7 +75,6 @@
    ],
    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/Test---Validation-Engineer_R0000407893",
    "posted": "2026-12-03T00:00:00Z",
-   "posted_date_only": true,
    "tags": [
     "ME degree"
    ],
@@ -75,7 +91,6 @@
    ],
    "url": "https://gentex.wd5.myworkdayjobs.com/Gentex/job/Zeeland-MI/Systems-Engineer---Sensing_REQ026687",
    "posted": "2026-12-02T00:00:00Z",
-   "posted_date_only": true,
    "tags": [
     "New grad",
     "ME degree"
@@ -125,7 +140,6 @@
    ],
    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/Control-Systems-Application-Engineer_R0000402360",
    "posted": "2026-12-01T00:00:00Z",
-   "posted_date_only": true,
    "tags": [
     "ME degree"
    ],
@@ -176,7 +190,6 @@
    ],
    "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Round-Lake-Illinois/Mechanical-Engineer_JR-213420-1",
    "posted": "2026-11-23T00:00:00Z",
-   "posted_date_only": true,
    "tags": [
     "ME degree"
    ],
@@ -209,7 +222,6 @@
    ],
    "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Saginaw-Michigan-United-States-of-America/Casting-Process-Engineer---Development-Program_JR-202614031",
    "posted": "2026-11-17T00:00:00Z",
-   "posted_date_only": true,
    "tags": [
     "ME degree"
    ],
@@ -291,7 +303,6 @@
    ],
    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Peoria-Illinois/MWL-Validation-Engineer_R0000398335",
    "posted": "2026-11-11T00:00:00Z",
-   "posted_date_only": true,
    "tags": [
     "ME degree"
    ],
@@ -354,7 +365,6 @@
    ],
    "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Portage-Michigan/Design-Engineer--R-D---Mechanical_R575897",
    "posted": "2026-10-21T00:00:00Z",
-   "posted_date_only": true,
    "tags": [
     "New grad",
     "ME degree"
@@ -372,7 +382,6 @@
    ],
    "url": "https://gentex.wd5.myworkdayjobs.com/Gentex/job/Zeeland-MI/Instrumentation-Development-Engineer_REQ026547",
    "posted": "2026-10-16T00:00:00Z",
-   "posted_date_only": true,
    "tags": [
     "New grad",
     "ME degree"
@@ -534,31 +543,12 @@
    ],
    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/XMLNAME-2027-Engineering-Rotational-Development-Program--ERDP-----Product-Development-Track_R0000387636-1",
    "posted": "2026-08-17T00:00:00Z",
-   "posted_date_only": true,
    "tags": [
     "New grad",
     "ME degree"
    ],
    "source": "Caterpillar",
    "first_seen": "2026-12-07T06:12:34Z"
-  },
-  {
-   "id": "wd:cat:R0000380489",
-   "company": "Caterpillar",
-   "title": "2027 Engineering Rotational Product Development - Materials",
-   "location": "Mossville, Illinois",
-   "metros": [
-    "Illinois"
-   ],
-   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/XMLNAME-2027-Engineering-Rotational-Development--Materials_R0000380489",
-   "posted": "2026-08-17T00:00:00Z",
-   "posted_date_only": true,
-   "tags": [
-    "New grad",
-    "ME degree"
-   ],
-   "source": "Caterpillar",
-   "first_seen": "2026-12-07T05:23:45Z"
   },
   {
    "id": "wd:cat:R0000380498",
@@ -570,7 +560,23 @@
    ],
    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/XMLNAME-2027-Engineering-Rotational-Development-Program-Welding_R0000380498",
    "posted": "2026-08-17T00:00:00Z",
-   "posted_date_only": true,
+   "tags": [
+    "New grad",
+    "ME degree"
+   ],
+   "source": "Caterpillar",
+   "first_seen": "2026-12-07T05:23:45Z"
+  },
+  {
+   "id": "wd:cat:R0000380489",
+   "company": "Caterpillar",
+   "title": "2027 Engineering Rotational Product Development - Materials",
+   "location": "Mossville, Illinois",
+   "metros": [
+    "Illinois"
+   ],
+   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/XMLNAME-2027-Engineering-Rotational-Development--Materials_R0000380489",
+   "posted": "2026-08-17T00:00:00Z",
    "tags": [
     "New grad",
     "ME degree"
@@ -692,7 +698,6 @@
    ],
    "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Entry-Level-or-Experienced-Design--Analysis-and-Test-Engineer---Sign-on-Bonus-Potential--_JR2026510865",
    "posted": "2026-06-15T00:00:00Z",
-   "posted_date_only": true,
    "tags": [
     "New grad",
     "ME degree"
