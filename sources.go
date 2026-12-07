@@ -5,7 +5,6 @@ import (
 	"fmt"
 	"html"
 	"net/url"
-	"os"
 	"regexp"
 	"strings"
 	"sync"
@@ -23,10 +22,10 @@ type Source struct {
 
 // raw is a posting before filtering, tags is set when it comes from cache already classified
 type raw struct {
-	ID, Title, Company, URL, Posted, Desc string
-	Locations                             []string
-	Tags                                  []string
-	Cached                                bool
+	ID, Title, URL, Posted, Desc string
+	Locations                    []string
+	Tags                         []string
+	Cached                       bool
 }
 
 type fetchCtx struct {
@@ -46,8 +45,6 @@ func fetchSource(ctx context.Context, s Source, fc fetchCtx) ([]raw, error) {
 		return workday(ctx, s, fc)
 	case "icims":
 		return icims(ctx, s, fc)
-	case "adzuna":
-		return adzuna(ctx)
 	}
 	return nil, fmt.Errorf("unknown ats %q", s.ATS)
 }
@@ -337,68 +334,5 @@ func icims(ctx context.Context, s Source, fc fetchCtx) ([]raw, error) {
 		}(id, c)
 	}
 	wg.Wait()
-	return out, nil
-}
-
-func adzuna(ctx context.Context) ([]raw, error) {
-	appID, key := os.Getenv("ADZUNA_APP_ID"), os.Getenv("ADZUNA_APP_KEY")
-	if appID == "" || key == "" {
-		return nil, fmt.Errorf("ADZUNA_APP_ID / ADZUNA_APP_KEY not set")
-	}
-	type result struct {
-		ID          string `json:"id"`
-		Title       string `json:"title"`
-		RedirectURL string `json:"redirect_url"`
-		Created     string `json:"created"`
-		Description string `json:"description"`
-		Company     struct {
-			DisplayName string `json:"display_name"`
-		} `json:"company"`
-		Location struct {
-			DisplayName string   `json:"display_name"`
-			Area        []string `json:"area"`
-		} `json:"location"`
-	}
-	var (
-		mu       sync.Mutex
-		wg       sync.WaitGroup
-		out      []raw
-		firstErr error
-	)
-	for _, where := range [][2]string{{"Illinois", ""}, {"Michigan", ""}, {"San Francisco, California", "80"}} {
-		for _, title := range []string{"mechanical", "product design"} {
-			wg.Add(1)
-			go func(where [2]string, title string) {
-				defer wg.Done()
-				q := url.Values{"app_id": {appID}, "app_key": {key}, "results_per_page": {"50"}, "title_only": {title},
-					"where": {where[0]}, "max_days_old": {"3"}, "sort_by": {"date"}}
-				if where[1] != "" {
-					q.Set("distance", where[1])
-				}
-				var d struct{ Results []result }
-				err := getJSON(ctx, "https://api.adzuna.com/v1/api/jobs/us/search/1?"+q.Encode(), &d)
-				mu.Lock()
-				defer mu.Unlock()
-				if err != nil {
-					if firstErr == nil {
-						firstErr = err
-					}
-					return
-				}
-				for _, j := range d.Results {
-					locs := []string{j.Location.DisplayName}
-					if n := len(j.Location.Area); n > 0 {
-						locs = append(locs, strings.Join(j.Location.Area, ", "))
-					}
-					out = append(out, raw{ID: "adzuna:" + j.ID, Title: html.UnescapeString(j.Title), Company: j.Company.DisplayName,
-						Locations: locs, URL: j.RedirectURL, Posted: j.Created, Desc: plain(j.Description)})
-				}
-			}(where, title)
-		}
-	}
-	wg.Wait()
-	if len(out) == 0 && firstErr != nil {
-		return nil, firstErr
-	}
 	return out, nil
 }

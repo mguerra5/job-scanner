@@ -71,6 +71,16 @@ function ago(iso) {
   if (m < 1440) return `${Math.round(m / 60)}h ago`;
   return `${Math.round(m / 1440)}d ago`;
 }
+function posted(j) {
+  if (!j.posted) return "date unknown";
+  const d = new Date(j.posted);
+  if (j.posted_date_only) {
+    const day = d.toLocaleDateString(undefined, { month: "short", day: "numeric", timeZone: "UTC" });
+    const days = Math.round((Date.now() - d) / 86400000);
+    return days < 1 ? `today (${day})` : `${day} · ${days}d ago`;
+  }
+  return `${d.toLocaleString(undefined, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })} · ${ago(j.posted)}`;
+}
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
 function render() {
@@ -86,8 +96,9 @@ function render() {
     return `<div class="job${fresh ? " fresh" : ""}">
       <a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>
       <div class="sub">${esc(j.company)} · ${esc(j.location)}</div>
+      <div class="sub">Posted ${posted(j)}</div>
       <div class="tags">${fresh ? '<span class="tag new">New</span>' : ""}${j.tags.map(t => `<span class="tag${t.startsWith("Stretch") ? " stretch" : ""}">${esc(t)}</span>`).join("")}
-        <span class="tag">found ${ago(j.first_seen)}</span>${j.source === "Adzuna" ? '<span class="tag">via Adzuna</span>' : ""}</div>
+        </div>
     </div>`;
   }).join("") : '<div class="empty">No matching jobs right now.</div>';
 }
@@ -100,7 +111,7 @@ Promise.all([
   fetch("jobs.json", { cache: "no-store" }).then(r => r.json()),
   fetch("status.json", { cache: "no-store" }).then(r => r.json()).catch(() => null),
 ]).then(([data, status]) => {
-  jobs = data.jobs;
+  jobs = data.jobs.sort((a, b) => (b.posted || "").localeCompare(a.posted || "") || b.first_seen.localeCompare(a.first_seen));
   const fresh = lastVisit ? jobs.filter(j => j.first_seen > lastVisit).length : 0;
   document.getElementById("meta").textContent =
     `${jobs.length} jobs` + (fresh ? ` · ${fresh} new since your last visit` : "") +

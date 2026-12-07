@@ -60,7 +60,6 @@ var hostRules = []struct {
 }{
 	{"myworkdayjobs.com", 3, 300 * time.Millisecond},
 	{"icims.com", 2, 500 * time.Millisecond},
-	{"api.adzuna.com", 1, time.Second},
 	{"ntfy.sh", 1, 500 * time.Millisecond},
 }
 

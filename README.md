@@ -7,12 +7,8 @@ Checks company job boards every 15 minutes for new grad mechanical and product d
 1. Push this repo to a **public** GitHub repo.
 2. **Settings → Pages → Source:** GitHub Actions.
 3. **Notifications:** install the ntfy app (iOS / Android) and subscribe to a hard-to-guess topic, e.g. `me-jobs-<random-string>`. Anyone who knows the topic can read it, so treat it like a password.
-4. **Adzuna:** register at <https://developer.adzuna.com> to get an app ID and key.
-5. **Settings → Secrets and variables → Actions**, add:
-   - `NTFY_TOPIC`
-   - `ADZUNA_APP_ID`
-   - `ADZUNA_APP_KEY`
-6. **Actions → scan → Run workflow.** The first run records existing jobs without notifying. After that it runs every 15 minutes.
+4. **Settings → Secrets and variables → Actions**, add `NTFY_TOPIC`.
+5. **Actions → scan → Run workflow.** The first run records existing jobs without notifying. After that it runs every 15 minutes.
 
 The page lives at `https://<user>.github.io/<repo>/`.
 
@@ -27,9 +23,13 @@ It is dropped when the title is senior / staff / lead / manager / II+, an intern
 
 Filters are the regexes in `filter.go`, with table tests in `filter_test.go` (`go test ./...`).
 
+## Posting dates
+
+Jobs are sorted newest posting first. Greenhouse, Lever, Ashby and iCIMS give a full timestamp. Workday only gives the day, so when a Workday job is first seen on its posting day, the time it was first seen (within about 15 minutes of posting) is used instead. All dates are stored in UTC.
+
 ## Rate limits
 
-Every HTTP call runs in its own goroutine, but each host goes through a limiter in `fetch.go`. All Workday tenants share one limiter (3 in flight, 300ms between starts) because they sit behind the same edge; iCIMS, Adzuna and ntfy are throttled too. 429 and 5xx responses are retried with backoff, honoring `Retry-After`. A source that still fails keeps its last known jobs and shows its error at the bottom of the page.
+Every HTTP call runs in its own goroutine, but each host goes through a limiter in `fetch.go`. All Workday tenants share one limiter (3 in flight, 300ms between starts) because they sit behind the same edge; iCIMS and ntfy are throttled too. 429 and 5xx responses are retried with backoff, honoring `Retry-After`. A source that still fails keeps its last known jobs and shows its error at the bottom of the page.
 
 ## Adding companies
 

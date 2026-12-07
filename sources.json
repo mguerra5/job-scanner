@@ -34,6 +34,5 @@
  {"name": "Stryker", "ats": "workday", "host": "stryker.wd1.myworkdayjobs.com", "tenant": "stryker", "site": "StrykerCareers"},
  {"name": "MillerKnoll", "ats": "workday", "host": "millerknoll.wd1.myworkdayjobs.com", "tenant": "millerknoll", "site": "MillerKnoll"},
  {"name": "Gentex", "ats": "workday", "host": "gentex.wd5.myworkdayjobs.com", "tenant": "gentex", "site": "Gentex"},
- {"name": "Shure", "ats": "icims", "host": "careers-shure.icims.com"},
- {"name": "Adzuna", "ats": "adzuna"}
+ {"name": "Shure", "ats": "icims", "host": "careers-shure.icims.com"}
 ]

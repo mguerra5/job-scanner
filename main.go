@@ -9,7 +9,6 @@ import (
 	"log"
 	"os"
 	"path/filepath"
-	"regexp"
 	"sort"
 	"strings"
 	"sync"
@@ -30,7 +29,8 @@ type Job struct {
 	Location  string   `json:"location"`
 	Metros    []string `json:"metros"`
 	URL       string   `json:"url"`
-	Posted    string   `json:"posted,omitempty"`
+	Posted    string   `json:"posted"`
+	DateOnly  bool     `json:"posted_date_only,omitempty"`
 	Tags      []string `json:"tags"`
 	Source    string   `json:"source"`
 	FirstSeen string   `json:"first_seen"`
@@ -39,7 +39,6 @@ type Job struct {
 type State struct {
 	Seen     []string `json:"seen"`
 	Rejected []string `json:"rejected"`
-	AdzunaAt int64    `json:"adzuna_at"`
 }
 
 type SourceStatus struct {
@@ -65,7 +64,6 @@ func main() {
 	}
 	rejected := toSet(state.Rejected)
 	seen := toSet(state.Seen)
-	adzunaDue := now.Unix()-state.AdzunaAt >= 29*60
 
 	ctx, cancel := context.WithTimeout(context.Background(), 8*time.Minute)
 	defer cancel()
@@ -79,9 +77,6 @@ func main() {
 	var wg sync.WaitGroup
 	fc := fetchCtx{known: known, rejected: rejected}
 	for _, s := range sources {
-		if s.ATS == "adzuna" && !adzunaDue {
-			continue
-		}
 		wg.Add(1)
 		go func(s Source) {
 			defer wg.Done()
@@ -102,9 +97,6 @@ func main() {
 	}
 	for r := range results {
 		name := r.src.Name
-		if r.src.ATS == "adzuna" {
-			name = "Adzuna"
-		}
 		if r.err != nil {
 			// keep last known jobs so a flaky source doesn't drop listings
 			keepOld(name)
@@ -125,23 +117,14 @@ func main() {
 				}
 				continue
 			}
-			company := j.Company
-			if company == "" {
-				company = r.src.Name
-			}
-			jobs = append(jobs, Job{ID: j.ID, Company: company, Title: strings.TrimSpace(j.Title),
-				Location: joinLocations(j.Locations), Metros: m, URL: j.URL, Posted: j.Posted,
+			posted, dateOnly := normalizeDate(j.Posted)
+			jobs = append(jobs, Job{ID: j.ID, Company: r.src.Name, Title: strings.TrimSpace(j.Title),
+				Location: joinLocations(j.Locations), Metros: m, URL: j.URL, Posted: posted, DateOnly: dateOnly,
 				Tags: tags, Source: name})
 			n++
 		}
 		status[name] = SourceStatus{OK: true, Matches: n}
 	}
-	if !adzunaDue {
-		keepOld("Adzuna")
-	} else if status["Adzuna"].OK {
-		state.AdzunaAt = now.Unix()
-	}
-
 	jobs = dedupe(jobs)
 	var fresh []Job
 	for i := range jobs {
@@ -150,16 +133,21 @@ func main() {
 		} else {
 			jobs[i].FirstSeen = now.Format(time.RFC3339)
 		}
+		// no date, or only a day that matches our first sighting, first sighting is the closer estimate
+		if jobs[i].Posted == "" || (jobs[i].DateOnly && jobs[i].Posted[:10] == jobs[i].FirstSeen[:10]) {
+			jobs[i].Posted = jobs[i].FirstSeen
+		}
 		if !seen[jobs[i].ID] {
 			seen[jobs[i].ID] = true
 			fresh = append(fresh, jobs[i])
 		}
 	}
+	// newest posting first, all dates are utc rfc3339 so strings compare in time order
 	sort.SliceStable(jobs, func(a, b int) bool {
-		if jobs[a].FirstSeen != jobs[b].FirstSeen {
-			return jobs[a].FirstSeen > jobs[b].FirstSeen
+		if jobs[a].Posted != jobs[b].Posted {
+			return jobs[a].Posted > jobs[b].Posted
 		}
-		return jobs[a].Posted > jobs[b].Posted
+		return jobs[a].FirstSeen > jobs[b].FirstSeen
 	})
 
 	if firstRun {
@@ -175,28 +163,29 @@ func main() {
 	must(writeJSON(statusFile, map[string]any{"checked": now.Format(time.RFC3339), "sources": status}))
 }
 
-var normRe = regexp.MustCompile(`[^a-z0-9]`)
-
-func norm(s string) string { return normRe.ReplaceAllString(strings.ToLower(s), "") }
-
-// dedupe drops repeated ids and adzuna copies of jobs a direct feed already has
 func dedupe(jobs []Job) []Job {
-	direct := map[string]bool{}
-	for _, j := range jobs {
-		if j.Source != "Adzuna" {
-			direct[norm(j.Company)+"|"+norm(j.Title)] = true
-		}
-	}
 	ids := map[string]bool{}
 	var out []Job
 	for _, j := range jobs {
-		if ids[j.ID] || (j.Source == "Adzuna" && direct[norm(j.Company)+"|"+norm(j.Title)]) {
-			continue
+		if !ids[j.ID] {
+			ids[j.ID] = true
+			out = append(out, j)
 		}
-		ids[j.ID] = true
-		out = append(out, j)
 	}
 	return out
+}
+
+var dateLayouts = []string{time.RFC3339Nano, "2006-01-02T15:04:05.999999999Z0700", "2006-01-02T15:04:05", "2006-01-02"}
+
+// normalizeDate turns any source date into utc rfc3339, dateOnly marks sources that only give a day
+func normalizeDate(s string) (string, bool) {
+	s = strings.TrimSpace(s)
+	for _, layout := range dateLayouts {
+		if t, err := time.Parse(layout, s); err == nil {
+			return t.UTC().Format(time.RFC3339), layout == "2006-01-02"
+		}
+	}
+	return "", false
 }
 
 func notify(ctx context.Context, fresh []Job) {
@@ -224,8 +213,23 @@ func notify(ctx context.Context, fresh []Job) {
 		return
 	}
 	for _, j := range fresh {
-		send(j.Title+" @ "+j.Company, j.Location+"\n"+strings.Join(j.Tags, " · "), j.URL)
+		body := j.Location + "\nPosted " + postedLabel(j)
+		if len(j.Tags) > 0 {
+			body += "\n" + strings.Join(j.Tags, " · ")
+		}
+		send(j.Title+" @ "+j.Company, body, j.URL)
 	}
+}
+
+func postedLabel(j Job) string {
+	t, err := time.Parse(time.RFC3339, j.Posted)
+	if err != nil {
+		return "unknown"
+	}
+	if j.DateOnly {
+		return t.Format("Jan 2")
+	}
+	return t.In(time.FixedZone("CT", -6*3600)).Format("Jan 2, 3:04 PM") + " CT"
 }
 
 func joinLocations(locs []string) string {
