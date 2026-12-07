@@ -1,23 +1,6 @@
 {
  "jobs": [
   {
-   "id": "wd:generalmotors:JR-202622914",
-   "company": "General Motors",
-   "title": "Manufacturing Engineer - Assembly Group",
-   "location": "Wyoming, Michigan, United States of America",
-   "metros": [
-    "Michigan"
-   ],
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Wyoming-Michigan-United-States-of-America/Manufacturing-Engineer---Assembly-Group_JR-202622914",
-   "posted": "2026-12-07T15:42:41Z",
-   "posted_date_only": true,
-   "tags": [
-    "ME degree"
-   ],
-   "source": "General Motors",
-   "first_seen": "2026-12-07T15:42:41Z"
-  },
-  {
    "id": "gh:lucidmotors:5254772007",
    "company": "Lucid",
    "title": "Homologation Engineer - Passive Safety",
@@ -50,53 +33,165 @@
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
-   "id": "ashby:marianaminerals:9ef1a833-b467-4720-b003-f1ce19f9bb8b",
-   "company": "Mariana Minerals",
-   "title": "Associate Mechanical Engineer",
-   "location": "Ann Arbor, MI",
+   "id": "gh:andurilindustries:5300947007",
+   "company": "Anduril",
+   "title": "System Diagnostic Engineer",
+   "location": "Waltham, Massachusetts, United States; Waltham, MA (WMA-01)",
    "metros": [
-    "Michigan"
+    "Boston"
    ],
-   "url": "https://jobs.ashbyhq.com/marianaminerals/9ef1a833-b467-4720-b003-f1ce19f9bb8b",
-   "posted": "2026-12-04T17:22:33Z",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5300947007?gh_jid=5300947007",
+   "posted": "2026-12-03T20:19:11Z",
    "tags": [
     "ME degree"
    ],
-   "source": "Mariana Minerals",
-   "first_seen": "2026-12-07T06:12:34Z"
+   "source": "Anduril",
+   "first_seen": "2026-12-07T16:22:18Z"
   },
   {
-   "id": "wd:cat:R0000407893",
-   "company": "Caterpillar",
-   "title": "Test \u0026 Validation Engineer",
-   "location": "Mossville, Illinois",
+   "id": "wd:boeing:JR2026530498-1",
+   "company": "Boeing",
+   "title": "Associate Instrumentation Engineer",
+   "location": "USA - Seattle, WA",
    "metros": [
-    "Illinois"
+    "Seattle"
    ],
-   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/Test---Validation-Engineer_R0000407893",
-   "posted": "2026-12-03T00:00:00Z",
-   "tags": [
-    "ME degree"
-   ],
-   "source": "Caterpillar",
-   "first_seen": "2026-12-07T06:12:34Z"
-  },
-  {
-   "id": "wd:gentex:REQ026687",
-   "company": "Gentex",
-   "title": "Systems Engineer - Sensing",
-   "location": "Zeeland, MI",
-   "metros": [
-    "Michigan"
-   ],
-   "url": "https://gentex.wd5.myworkdayjobs.com/Gentex/job/Zeeland-MI/Systems-Engineer---Sensing_REQ026687",
+   "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Seattle-WA/Associate-Instrumentation-Engineer_JR2026530498-1",
    "posted": "2026-12-02T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
-    "New grad",
     "ME degree"
    ],
-   "source": "Gentex",
-   "first_seen": "2026-12-07T05:23:45Z"
+   "source": "Boeing",
+   "first_seen": "2026-12-07T16:22:18Z"
+  },
+  {
+   "id": "gh:andurilindustries:5308840007",
+   "company": "Anduril",
+   "title": "Mechanisms Engineer, Aircraft",
+   "location": "Costa Mesa, California, United States; Costa Mesa, CA (OC-00)",
+   "metros": [
+    "Los Angeles"
+   ],
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5308840007?gh_jid=5308840007",
+   "posted": "2026-12-01T17:51:05Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Anduril",
+   "first_seen": "2026-12-07T16:22:18Z"
+  },
+  {
+   "id": "gh:andurilindustries:5308863007",
+   "company": "Anduril",
+   "title": "Systems Integration Engineer, Missiles",
+   "location": "Costa Mesa, California, United States; Costa Mesa, CA (OC-00)",
+   "metros": [
+    "Los Angeles"
+   ],
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5308863007?gh_jid=5308863007",
+   "posted": "2026-12-01T17:50:01Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Anduril",
+   "first_seen": "2026-12-07T16:22:18Z"
+  },
+  {
+   "id": "gh:andurilindustries:5308811007",
+   "company": "Anduril",
+   "title": "Mechanisms Engineer, Missiles",
+   "location": "Costa Mesa, California, United States; Costa Mesa, CA (OC-00)",
+   "metros": [
+    "Los Angeles"
+   ],
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5308811007?gh_jid=5308811007",
+   "posted": "2026-12-01T17:47:47Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Anduril",
+   "first_seen": "2026-12-07T16:22:18Z"
+  },
+  {
+   "id": "gh:andurilindustries:5308927007",
+   "company": "Anduril",
+   "title": "Mass Properties Engineer, Missiles",
+   "location": "Costa Mesa, California, United States; Costa Mesa, CA (OC-00)",
+   "metros": [
+    "Los Angeles"
+   ],
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5308927007?gh_jid=5308927007",
+   "posted": "2026-12-01T17:46:15Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Anduril",
+   "first_seen": "2026-12-07T16:22:18Z"
+  },
+  {
+   "id": "gh:andurilindustries:5308936007",
+   "company": "Anduril",
+   "title": "Mass Properties Engineer, Aircraft",
+   "location": "Costa Mesa, California, United States; Costa Mesa, CA (OC-00)",
+   "metros": [
+    "Los Angeles"
+   ],
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5308936007?gh_jid=5308936007",
+   "posted": "2026-12-01T17:45:24Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Anduril",
+   "first_seen": "2026-12-07T16:22:18Z"
+  },
+  {
+   "id": "gh:andurilindustries:5311791007",
+   "company": "Anduril",
+   "title": "Fuel Systems Engineer, Missiles",
+   "location": "Costa Mesa, California, United States; Costa Mesa, CA (OC-00)",
+   "metros": [
+    "Los Angeles"
+   ],
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311791007?gh_jid=5311791007",
+   "posted": "2026-12-01T17:44:28Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Anduril",
+   "first_seen": "2026-12-07T16:22:18Z"
+  },
+  {
+   "id": "gh:andurilindustries:5311800007",
+   "company": "Anduril",
+   "title": "Fuel Systems Engineer, Aircraft",
+   "location": "Costa Mesa, California, United States; Costa Mesa, CA (OC-00)",
+   "metros": [
+    "Los Angeles"
+   ],
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311800007?gh_jid=5311800007",
+   "posted": "2026-12-01T17:43:32Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Anduril",
+   "first_seen": "2026-12-07T16:22:18Z"
+  },
+  {
+   "id": "gh:andurilindustries:5311770007",
+   "company": "Anduril",
+   "title": "Actuation and Fluid Power Systems Engineer, Aircraft",
+   "location": "Costa Mesa, California, United States; Costa Mesa, CA (OC-00)",
+   "metros": [
+    "Los Angeles"
+   ],
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311770007?gh_jid=5311770007",
+   "posted": "2026-12-01T17:42:32Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Anduril",
+   "first_seen": "2026-12-07T16:22:18Z"
   },
   {
    "id": "ashby:hadrian-automation:9c42be16-3c5f-4694-88dd-333bcb916fda",
@@ -104,7 +199,8 @@
    "title": "Test Automation Engineer, Hardware-in-the-Loop",
    "location": "San Francisco Bay Area, CA; Los Angeles, CA",
    "metros": [
-    "Bay Area"
+    "Bay Area",
+    "Los Angeles"
    ],
    "url": "https://jobs.ashbyhq.com/hadrian-automation/9c42be16-3c5f-4694-88dd-333bcb916fda",
    "posted": "2026-12-01T02:04:08Z",
@@ -120,7 +216,8 @@
    "title": "Process Controls Engineer, Sensing \u0026 DAQ",
    "location": "San Francisco Bay Area, CA; Los Angeles, CA",
    "metros": [
-    "Bay Area"
+    "Bay Area",
+    "Los Angeles"
    ],
    "url": "https://jobs.ashbyhq.com/hadrian-automation/45486086-82d6-471e-b28a-3bf8e09399bf",
    "posted": "2026-12-01T02:04:04Z",
@@ -131,20 +228,22 @@
    "first_seen": "2026-12-07T06:12:34Z"
   },
   {
-   "id": "wd:cat:R0000402360",
-   "company": "Caterpillar",
-   "title": "Control Systems Application Engineer",
-   "location": "Mossville, Illinois",
+   "id": "wd:boeing:JR2026527322-1",
+   "company": "Boeing",
+   "title": "Spacecraft Thermal Engineer (Early Career) - Millennium Space Systems",
+   "location": "USA - El Segundo, CA",
    "metros": [
-    "Illinois"
+    "Los Angeles"
    ],
-   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/Control-Systems-Application-Engineer_R0000402360",
-   "posted": "2026-12-01T00:00:00Z",
+   "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---El-Segundo-CA/Spacecraft-Thermal-Engineer--Early-Career----Millennium-Space-Systems_JR2026527322-1",
+   "posted": "2026-11-30T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
+    "New grad",
     "ME degree"
    ],
-   "source": "Caterpillar",
-   "first_seen": "2026-12-07T05:23:45Z"
+   "source": "Boeing",
+   "first_seen": "2026-12-07T16:22:18Z"
   },
   {
    "id": "ashby:skydio:ba62805c-ebe7-4b99-85af-f58c807b4dd1",
@@ -170,7 +269,8 @@
    "title": "Manufacturing Engineer, Customer Success",
    "location": "Los Angeles, CA; San Francisco Bay Area, CA",
    "metros": [
-    "Bay Area"
+    "Bay Area",
+    "Los Angeles"
    ],
    "url": "https://jobs.ashbyhq.com/hadrian-automation/ba101435-b691-48ff-8234-2049684aa414",
    "posted": "2026-11-23T17:57:26Z",
@@ -186,15 +286,50 @@
    "title": "Mechanical Engineer",
    "location": "Round Lake, Illinois",
    "metros": [
-    "Illinois"
+    "Chicago"
    ],
    "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Round-Lake-Illinois/Mechanical-Engineer_JR-213420-1",
    "posted": "2026-11-23T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
     "ME degree"
    ],
    "source": "Baxter",
    "first_seen": "2026-12-07T05:23:45Z"
+  },
+  {
+   "id": "gh:andurilindustries:5303553007",
+   "company": "Anduril",
+   "title": "Radar Systems Engineer, Early Career",
+   "location": "Costa Mesa, California, United States; Costa Mesa, CA (OC-00)",
+   "metros": [
+    "Los Angeles"
+   ],
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5303553007?gh_jid=5303553007",
+   "posted": "2026-11-20T16:43:30Z",
+   "tags": [
+    "New grad",
+    "ME degree"
+   ],
+   "source": "Anduril",
+   "first_seen": "2026-12-07T16:22:18Z"
+  },
+  {
+   "id": "gh:andurilindustries:5303479007",
+   "company": "Anduril",
+   "title": "Mission Systems Engineer, Early Career",
+   "location": "Costa Mesa, California, United States; Costa Mesa, CA (OC-00)",
+   "metros": [
+    "Los Angeles"
+   ],
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5303479007?gh_jid=5303479007",
+   "posted": "2026-11-20T16:40:06Z",
+   "tags": [
+    "New grad",
+    "ME degree"
+   ],
+   "source": "Anduril",
+   "first_seen": "2026-12-07T16:22:18Z"
   },
   {
    "id": "ashby:1x:3398e992-b02a-4d39-aabe-f4ac2bb6591d",
@@ -213,20 +348,18 @@
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
-   "id": "wd:generalmotors:JR-202614031",
-   "company": "General Motors",
-   "title": "Casting Process Engineer – Development Program",
-   "location": "Saginaw, Michigan, United States of America; Defiance, Ohio, United States of America; Bedford, Indiana, United States o",
+   "id": "gh:andurilindustries:5209455007",
+   "company": "Anduril",
+   "title": "Mechanical Engineer",
+   "location": "Costa Mesa, California, United States; Costa Mesa, CA (OC-00)",
    "metros": [
-    "Michigan"
+    "Los Angeles"
    ],
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Saginaw-Michigan-United-States-of-America/Casting-Process-Engineer---Development-Program_JR-202614031",
-   "posted": "2026-11-17T00:00:00Z",
-   "tags": [
-    "ME degree"
-   ],
-   "source": "General Motors",
-   "first_seen": "2026-12-07T05:23:45Z"
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5209455007?gh_jid=5209455007",
+   "posted": "2026-11-17T09:35:21Z",
+   "tags": [],
+   "source": "Anduril",
+   "first_seen": "2026-12-07T16:22:18Z"
   },
   {
    "id": "ashby:hadrian-automation:4a746d49-5101-41c6-89a0-a2cbb44a2fca",
@@ -234,7 +367,8 @@
    "title": "Process Controls Engineer, Sensing \u0026 DAQ",
    "location": "Los Angeles, CA; San Francisco Bay Area, CA",
    "metros": [
-    "Bay Area"
+    "Bay Area",
+    "Los Angeles"
    ],
    "url": "https://jobs.ashbyhq.com/hadrian-automation/4a746d49-5101-41c6-89a0-a2cbb44a2fca",
    "posted": "2026-11-12T19:02:22Z",
@@ -250,7 +384,8 @@
    "title": "Test Automation Engineer, Hardware-in-the-Loop",
    "location": "Los Angeles, CA; San Francisco Bay Area, CA",
    "metros": [
-    "Bay Area"
+    "Bay Area",
+    "Los Angeles"
    ],
    "url": "https://jobs.ashbyhq.com/hadrian-automation/536321d0-70cd-4ffb-af14-6b552ab52bbb",
    "posted": "2026-11-12T18:43:36Z",
@@ -294,52 +429,53 @@
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
-   "id": "wd:cat:R0000398335",
-   "company": "Caterpillar",
-   "title": "MWL Validation Engineer",
-   "location": "Peoria, Illinois",
+   "id": "gh:neuralink:8196930003",
+   "company": "Neuralink",
+   "title": "Mechanical Design Engineer",
+   "location": "Austin, Texas, United States; Austin - ATX1",
    "metros": [
-    "Illinois"
+    "Austin"
    ],
-   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Peoria-Illinois/MWL-Validation-Engineer_R0000398335",
-   "posted": "2026-11-11T00:00:00Z",
-   "tags": [
-    "ME degree"
-   ],
-   "source": "Caterpillar",
-   "first_seen": "2026-12-07T05:23:45Z"
+   "url": "https://boards.greenhouse.io/neuralink/jobs/8196930003?gh_jid=8196930003",
+   "posted": "2026-11-05T19:23:13Z",
+   "tags": [],
+   "source": "Neuralink",
+   "first_seen": "2026-12-07T16:22:18Z"
   },
   {
-   "id": "lever:disher:80afe21c-f7cf-4fda-9096-e9b2deae4f0b",
-   "company": "DISHER",
-   "title": "Welding Engineer - Contract",
-   "location": "Portage, MI",
+   "id": "wd:abbott:31166246-1",
+   "company": "Abbott",
+   "title": "Test Systems Development Engineer I",
+   "location": "United States - Massachusetts - Burlington",
    "metros": [
-    "Michigan"
+    "Boston"
    ],
-   "url": "https://jobs.lever.co/disher/80afe21c-f7cf-4fda-9096-e9b2deae4f0b",
-   "posted": "2026-10-28T14:19:19Z",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Massachusetts---Burlington/Test-Systems-Development-Engineer-I_31166246-1",
+   "posted": "2026-11-05T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
+    "New grad",
     "ME degree"
    ],
-   "source": "DISHER",
-   "first_seen": "2026-12-07T06:12:34Z"
+   "source": "Abbott",
+   "first_seen": "2026-12-07T16:22:18Z"
   },
   {
-   "id": "lever:disher:e55d2089-a9eb-4345-ae74-261bc6d19520",
-   "company": "DISHER",
-   "title": "Quality Engineer - Contract",
-   "location": "Portage, MI",
+   "id": "gh:andurilindustries:5270855007",
+   "company": "Anduril",
+   "title": "2027 New Grad GNC Engineer",
+   "location": "Costa Mesa, California, United States; Santa Ana, California, United States; Santa Ana, CA (OC-22)",
    "metros": [
-    "Michigan"
+    "Los Angeles"
    ],
-   "url": "https://jobs.lever.co/disher/e55d2089-a9eb-4345-ae74-261bc6d19520",
-   "posted": "2026-10-28T14:11:16Z",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5270855007?gh_jid=5270855007",
+   "posted": "2026-10-28T21:47:56Z",
    "tags": [
+    "New grad",
     "ME degree"
    ],
-   "source": "DISHER",
-   "first_seen": "2026-12-07T06:12:34Z"
+   "source": "Anduril",
+   "first_seen": "2026-12-07T16:22:18Z"
   },
   {
    "id": "gh:neuralink:8044955003",
@@ -347,7 +483,8 @@
    "title": "Infrastructure Engineer, Mechanical Tooling",
    "location": "Austin, Texas, United States; South San Francisco, California, United States; Austin, Texas, United States; Austin - HA;",
    "metros": [
-    "Bay Area"
+    "Bay Area",
+    "Austin"
    ],
    "url": "https://boards.greenhouse.io/neuralink/jobs/8044955003?gh_jid=8044955003",
    "posted": "2026-10-26T18:29:11Z",
@@ -356,71 +493,118 @@
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
-   "id": "wd:stryker:R575897",
-   "company": "Stryker",
-   "title": "Design Engineer, R\u0026D - Mechanical",
-   "location": "Portage, Michigan",
+   "id": "gh:andurilindustries:5269789007",
+   "company": "Anduril",
+   "title": "2027 New Grad Low Observables Engineer",
+   "location": "Costa Mesa, California, United States; Costa Mesa, CA (OC-00)",
    "metros": [
-    "Michigan"
+    "Los Angeles"
    ],
-   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Portage-Michigan/Design-Engineer--R-D---Mechanical_R575897",
-   "posted": "2026-10-21T00:00:00Z",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5269789007?gh_jid=5269789007",
+   "posted": "2026-10-23T20:22:29Z",
    "tags": [
     "New grad",
     "ME degree"
    ],
-   "source": "Stryker",
-   "first_seen": "2026-12-07T05:23:45Z"
+   "source": "Anduril",
+   "first_seen": "2026-12-07T16:22:18Z"
   },
   {
-   "id": "wd:gentex:REQ026547",
-   "company": "Gentex",
-   "title": "Instrumentation Development Engineer",
-   "location": "Zeeland, MI",
+   "id": "wd:abbott:31157272-1",
+   "company": "Abbott",
+   "title": "Mechanical Engineer I",
+   "location": "United States - California - Sylmar",
    "metros": [
-    "Michigan"
+    "Los Angeles"
    ],
-   "url": "https://gentex.wd5.myworkdayjobs.com/Gentex/job/Zeeland-MI/Instrumentation-Development-Engineer_REQ026547",
-   "posted": "2026-10-16T00:00:00Z",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---California---Sylmar/Mechanical-Engineer-II_31157272-1",
+   "posted": "2026-10-22T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
-    "New grad",
-    "ME degree"
+    "New grad"
    ],
-   "source": "Gentex",
-   "first_seen": "2026-12-07T06:12:34Z"
+   "source": "Abbott",
+   "first_seen": "2026-12-07T16:22:18Z"
   },
   {
-   "id": "gh:gotion:8885694002",
-   "company": "Gotion",
-   "title": "Junior Equipment Engineer",
-   "location": "Manteno, Illinois; Manteno, Illinois, United States; Manteno, IL",
+   "id": "gh:andurilindustries:5236381007",
+   "company": "Anduril",
+   "title": "Mechanical Launch Integration Engineer, Space",
+   "location": "Costa Mesa, California, United States; Santa Ana, California, United States; Santa Ana, CA (OC-22)",
    "metros": [
-    "Illinois"
+    "Los Angeles"
    ],
-   "url": "https://job-boards.greenhouse.io/gotion/jobs/8885694002",
-   "posted": "2026-10-13T17:05:40Z",
-   "tags": [
-    "New grad",
-    "ME degree"
-   ],
-   "source": "Gotion",
-   "first_seen": "2026-12-07T06:12:34Z"
-  },
-  {
-   "id": "lever:disher:b77b6cad-8346-43e7-b10f-bc9f7abc4b45",
-   "company": "DISHER",
-   "title": "Mechanical Engineer",
-   "location": "Lansing, MI",
-   "metros": [
-    "Michigan"
-   ],
-   "url": "https://jobs.lever.co/disher/b77b6cad-8346-43e7-b10f-bc9f7abc4b45",
-   "posted": "2026-09-30T13:56:54Z",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236381007?gh_jid=5236381007",
+   "posted": "2026-10-14T18:08:35Z",
    "tags": [
     "ME degree"
    ],
-   "source": "DISHER",
-   "first_seen": "2026-12-07T06:12:34Z"
+   "source": "Anduril",
+   "first_seen": "2026-12-07T16:22:18Z"
+  },
+  {
+   "id": "gh:formlabs:8249899",
+   "company": "Formlabs",
+   "title": "Manufacturing Engineer",
+   "location": "Somerville, MA; Somerville, MA, United States; Somerville, Massachusetts",
+   "metros": [
+    "Boston"
+   ],
+   "url": "https://careers.formlabs.com/job/8249899/apply/?gh_jid=8249899",
+   "posted": "2026-10-02T22:09:11Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Formlabs",
+   "first_seen": "2026-12-07T16:22:18Z"
+  },
+  {
+   "id": "gh:andurilindustries:5253602007",
+   "company": "Anduril",
+   "title": "Thermal Engineer, Environmental Control Systems",
+   "location": "Costa Mesa, California, United States; Costa Mesa, CA (OC-00)",
+   "metros": [
+    "Los Angeles"
+   ],
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5253602007?gh_jid=5253602007",
+   "posted": "2026-09-30T21:50:08Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Anduril",
+   "first_seen": "2026-12-07T16:22:18Z"
+  },
+  {
+   "id": "gh:andurilindustries:5155891007",
+   "company": "Anduril",
+   "title": "Product Sourcing Engineer, Dive-XL",
+   "location": "Costa Mesa, California, United States; Costa Mesa, CA (OC-00)",
+   "metros": [
+    "Los Angeles"
+   ],
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5155891007?gh_jid=5155891007",
+   "posted": "2026-09-30T00:19:32Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Anduril",
+   "first_seen": "2026-12-07T16:22:18Z"
+  },
+  {
+   "id": "gh:formlabs:8241493",
+   "company": "Formlabs",
+   "title": "Mechanical Engineer - Entry Level",
+   "location": "Boston, MA; Somerville, MA, United States; Somerville, Massachusetts",
+   "metros": [
+    "Boston"
+   ],
+   "url": "https://careers.formlabs.com/job/8241493/apply/?gh_jid=8241493",
+   "posted": "2026-09-29T21:48:01Z",
+   "tags": [
+    "New grad"
+   ],
+   "source": "Formlabs",
+   "first_seen": "2026-12-07T16:22:18Z"
   },
   {
    "id": "ashby:1x:841ac10b-3c0a-4f8c-89b3-1d168da160db",
@@ -434,23 +618,6 @@
    "posted": "2026-09-24T22:11:37Z",
    "tags": [],
    "source": "1X",
-   "first_seen": "2026-12-07T06:12:34Z"
-  },
-  {
-   "id": "lever:disher:ea33e08a-3d2c-43f2-a954-0d2d9914fb32",
-   "company": "DISHER",
-   "title": "Mechanical Engineer I",
-   "location": "Zeeland, MI",
-   "metros": [
-    "Michigan"
-   ],
-   "url": "https://jobs.lever.co/disher/ea33e08a-3d2c-43f2-a954-0d2d9914fb32",
-   "posted": "2026-09-24T17:29:32Z",
-   "tags": [
-    "New grad",
-    "ME degree"
-   ],
-   "source": "DISHER",
    "first_seen": "2026-12-07T06:12:34Z"
   },
   {
@@ -468,6 +635,22 @@
    ],
    "source": "Kodiak",
    "first_seen": "2026-12-07T06:12:34Z"
+  },
+  {
+   "id": "gh:andurilindustries:5239028007",
+   "company": "Anduril",
+   "title": "Automation Engineer, General",
+   "location": "Costa Mesa, California, United States; Costa Mesa, CA (OC-00)",
+   "metros": [
+    "Los Angeles"
+   ],
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5239028007?gh_jid=5239028007",
+   "posted": "2026-09-15T18:20:29Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Anduril",
+   "first_seen": "2026-12-07T16:22:18Z"
   },
   {
    "id": "ashby:1x:1932c050-c00f-434a-85a4-3076ec613ac4",
@@ -518,6 +701,38 @@
    "first_seen": "2026-12-07T06:12:34Z"
   },
   {
+   "id": "gh:andurilindustries:5219476007",
+   "company": "Anduril",
+   "title": "Thermal Engineer, Hypersonic Air Vehicles",
+   "location": "Costa Mesa, California, United States; Costa Mesa, CA (OC-00)",
+   "metros": [
+    "Los Angeles"
+   ],
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5219476007?gh_jid=5219476007",
+   "posted": "2026-08-22T20:34:26Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Anduril",
+   "first_seen": "2026-12-07T16:22:18Z"
+  },
+  {
+   "id": "gh:andurilindustries:5218901007",
+   "company": "Anduril",
+   "title": "Thermal Design Engineer",
+   "location": "Costa Mesa, California, United States; Costa Mesa, CA (OC-00)",
+   "metros": [
+    "Los Angeles"
+   ],
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5218901007?gh_jid=5218901007",
+   "posted": "2026-08-21T19:19:35Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Anduril",
+   "first_seen": "2026-12-07T16:22:18Z"
+  },
+  {
    "id": "gh:flyzipline:7917180003",
    "company": "Zipline",
    "title": "Supplier Industrialization Engineer - Wire Harnessing",
@@ -531,57 +746,6 @@
     "ME degree"
    ],
    "source": "Zipline",
-   "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
-   "id": "wd:cat:R0000387636-1",
-   "company": "Caterpillar",
-   "title": "2027 Engineering Rotational Development Program (ERDP) -  Product Development Track",
-   "location": "Mossville, Illinois; Tucson, Arizona; Brooklyn Park, Minnesota; Green Valley, Arizona; Decatur, Illinois; Morton, Illino",
-   "metros": [
-    "Illinois"
-   ],
-   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/XMLNAME-2027-Engineering-Rotational-Development-Program--ERDP-----Product-Development-Track_R0000387636-1",
-   "posted": "2026-08-17T00:00:00Z",
-   "tags": [
-    "New grad",
-    "ME degree"
-   ],
-   "source": "Caterpillar",
-   "first_seen": "2026-12-07T06:12:34Z"
-  },
-  {
-   "id": "wd:cat:R0000380498",
-   "company": "Caterpillar",
-   "title": "2027 Engineering Rotational Product Development Program-Welding",
-   "location": "Mossville, Illinois",
-   "metros": [
-    "Illinois"
-   ],
-   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/XMLNAME-2027-Engineering-Rotational-Development-Program-Welding_R0000380498",
-   "posted": "2026-08-17T00:00:00Z",
-   "tags": [
-    "New grad",
-    "ME degree"
-   ],
-   "source": "Caterpillar",
-   "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
-   "id": "wd:cat:R0000380489",
-   "company": "Caterpillar",
-   "title": "2027 Engineering Rotational Product Development - Materials",
-   "location": "Mossville, Illinois",
-   "metros": [
-    "Illinois"
-   ],
-   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/XMLNAME-2027-Engineering-Rotational-Development--Materials_R0000380489",
-   "posted": "2026-08-17T00:00:00Z",
-   "tags": [
-    "New grad",
-    "ME degree"
-   ],
-   "source": "Caterpillar",
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
@@ -689,21 +853,25 @@
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
-   "id": "wd:boeing:JR2026510865",
-   "company": "Boeing",
-   "title": "Entry Level or Associate Design, Analysis and Test Engineer **Sign on Bonus Potential**",
-   "location": "USA - Berkeley, MO; USA - Hazelwood, MO; USA - Mascoutah, IL",
+   "id": "gh:andurilindustries:5136984007",
+   "company": "Anduril",
+   "title": "2027 Early Career Mechanical Engineer",
+   "location": "Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Spr",
    "metros": [
-    "Illinois"
+    "Seattle",
+    "Los Angeles",
+    "Boston",
+    "Denver",
+    "Washington DC"
    ],
-   "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Entry-Level-or-Experienced-Design--Analysis-and-Test-Engineer---Sign-on-Bonus-Potential--_JR2026510865",
-   "posted": "2026-06-15T00:00:00Z",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5136984007?gh_jid=5136984007",
+   "posted": "2026-06-11T17:26:52Z",
    "tags": [
     "New grad",
     "ME degree"
    ],
-   "source": "Boeing",
-   "first_seen": "2026-12-07T06:12:34Z"
+   "source": "Anduril",
+   "first_seen": "2026-12-07T16:22:18Z"
   },
   {
    "id": "gh:redwoodmaterials:5998458004",
@@ -722,12 +890,32 @@
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
+   "id": "gh:andurilindustries:5136970007",
+   "company": "Anduril",
+   "title": "2027 Early Career Manufacturing Engineer",
+   "location": "Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Spr",
+   "metros": [
+    "Seattle",
+    "Los Angeles",
+    "Boston",
+    "Denver"
+   ],
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5136970007?gh_jid=5136970007",
+   "posted": "2026-05-13T18:47:56Z",
+   "tags": [
+    "New grad",
+    "ME degree"
+   ],
+   "source": "Anduril",
+   "first_seen": "2026-12-07T16:22:18Z"
+  },
+  {
    "id": "gh:fictiv:8545767002",
    "company": "Fictiv",
    "title": "Customer Support Engineer — Mechanical \u0026 Industrial Products",
    "location": "Schaumburg, IL; Schaumburg, Illinois, United States",
    "metros": [
-    "Illinois"
+    "Chicago"
    ],
    "url": "https://job-boards.greenhouse.io/fictiv/jobs/8545767002",
    "posted": "2026-05-12T22:46:19Z",
@@ -737,6 +925,22 @@
    ],
    "source": "Fictiv",
    "first_seen": "2026-12-07T06:12:34Z"
+  },
+  {
+   "id": "gh:andurilindustries:4777691007",
+   "company": "Anduril",
+   "title": "Technical Operations Engineer, Maneuver Dominance",
+   "location": "Costa Mesa, California, United States; Costa Mesa, CA (OC-00)",
+   "metros": [
+    "Los Angeles"
+   ],
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/4777691007?gh_jid=4777691007",
+   "posted": "2025-07-01T13:58:05Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Anduril",
+   "first_seen": "2026-12-07T16:22:18Z"
   },
   {
    "id": "gh:gotion:7451008002",
