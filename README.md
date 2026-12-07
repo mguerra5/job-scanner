@@ -2,6 +2,8 @@
 
 Checks company job boards every 15 minutes for new grad mechanical and product design engineering roles in the Bay Area, Illinois and Michigan, pushes new ones to a phone with [ntfy](https://ntfy.sh), and publishes the list to GitHub Pages.
 
+**Live list:** https://mguerra5.github.io/job-scanner/
+
 ## Setup
 
 1. Push this repo to a **public** GitHub repo.
