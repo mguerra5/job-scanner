@@ -33,54 +33,6 @@
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
-   "id": "wd:generalmotors:JR-202624787",
-   "company": "General Motors",
-   "title": "Engineering Designer - Transmissions and Drive Units",
-   "location": "Warren, Michigan, United States of America; Pontiac, Michigan, United States of America",
-   "metros": [
-    "Michigan"
-   ],
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Engineering-Designer---Transmissions-and-Drive-Units_JR-202624787",
-   "posted": "2026-12-02T00:00:00Z",
-   "tags": [
-    "ME degree"
-   ],
-   "source": "General Motors",
-   "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
-   "id": "wd:generalmotors:JR-202625028",
-   "company": "General Motors",
-   "title": "Advanced Cell Engineer - Performance",
-   "location": "Warren, Michigan, United States of America",
-   "metros": [
-    "Michigan"
-   ],
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Advanced-Cell-Engineer---Performance_JR-202625028",
-   "posted": "2026-12-02T00:00:00Z",
-   "tags": [
-    "ME degree"
-   ],
-   "source": "General Motors",
-   "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
-   "id": "wd:boeing:JR2026528220-1",
-   "company": "Boeing",
-   "title": "Experienced Mechanical Design Engineer",
-   "location": "USA - Berkeley, MO",
-   "metros": [
-    "Bay Area"
-   ],
-   "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Experienced-Mechanical-Design-Engineer_JR2026528220-1",
-   "posted": "2026-12-02T00:00:00Z",
-   "tags": [
-    "ME degree"
-   ],
-   "source": "Boeing",
-   "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
    "id": "wd:gentex:REQ026687",
    "company": "Gentex",
    "title": "Systems Engineer - Sensing",
@@ -90,57 +42,12 @@
    ],
    "url": "https://gentex.wd5.myworkdayjobs.com/Gentex/job/Zeeland-MI/Systems-Engineer---Sensing_REQ026687",
    "posted": "2026-12-02T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
     "New grad",
     "ME degree"
    ],
    "source": "Gentex",
-   "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
-   "id": "wd:cat:R0000396737",
-   "company": "Caterpillar",
-   "title": "Design Engineering Specialist - Large Advanced Technology Motors and Generators",
-   "location": "Mossville, Illinois; US - IN - Noblesville",
-   "metros": [
-    "Illinois"
-   ],
-   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/Design-Engineering-Specialist---Large-IPM-Motors-and-Generators_R0000396737",
-   "posted": "2026-12-02T00:00:00Z",
-   "tags": [
-    "ME degree"
-   ],
-   "source": "Caterpillar",
-   "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
-   "id": "wd:generalmotors:JR-202624931",
-   "company": "General Motors",
-   "title": "CAE Engineer",
-   "location": "Warren, Michigan, United States of America",
-   "metros": [
-    "Michigan"
-   ],
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/CAE-Engineer_JR-202624931",
-   "posted": "2026-12-01T00:00:00Z",
-   "tags": [
-    "ME degree"
-   ],
-   "source": "General Motors",
-   "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
-   "id": "wd:boeing:JR2026519841-1",
-   "company": "Boeing",
-   "title": "MP\u0026P Engineer (Mechanical/Structures/Assembly)",
-   "location": "USA - Berkeley, MO; USA - Hazelwood, MO",
-   "metros": [
-    "Bay Area"
-   ],
-   "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/MP-P-Engineer--Mechanical-Structures-Assembly-_JR2026519841-1",
-   "posted": "2026-12-01T00:00:00Z",
-   "tags": [],
-   "source": "Boeing",
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
@@ -153,40 +60,11 @@
    ],
    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/Control-Systems-Application-Engineer_R0000402360",
    "posted": "2026-12-01T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
     "ME degree"
    ],
    "source": "Caterpillar",
-   "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
-   "id": "wd:generalmotors:JR-202622904",
-   "company": "General Motors",
-   "title": "Engineering Design group - Engine Team",
-   "location": "Warren, Michigan, United States of America",
-   "metros": [
-    "Michigan"
-   ],
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Engineering-Design-group---Engine-Team_JR-202622904",
-   "posted": "2026-11-30T00:00:00Z",
-   "tags": [
-    "ME degree"
-   ],
-   "source": "General Motors",
-   "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
-   "id": "wd:boeing:JR2026529834-1",
-   "company": "Boeing",
-   "title": "MP\u0026P Engineer (Mechanical/Structures/Assembly)",
-   "location": "USA - Berkeley, MO",
-   "metros": [
-    "Bay Area"
-   ],
-   "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/MP-P-Engineer--Mechanical-Structures-Assembly-_JR2026529834-1",
-   "posted": "2026-11-25T00:00:00Z",
-   "tags": [],
-   "source": "Boeing",
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
@@ -217,6 +95,7 @@
    ],
    "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Round-Lake-Illinois/Mechanical-Engineer_JR-213420-1",
    "posted": "2026-11-23T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
     "ME degree"
    ],
@@ -233,24 +112,11 @@
    ],
    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Pontiac-Illinois/Manufacturing-Project-Engineer_R0000394041",
    "posted": "2026-11-20T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
     "ME degree"
    ],
    "source": "Caterpillar",
-   "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
-   "id": "gh:flyzipline:8209557003",
-   "company": "Zipline",
-   "title": "Mechanical Test Engineer, Ground Systems",
-   "location": "South San Francisco, California, USA; South San Francisco, California, United States; Aviary - SSF",
-   "metros": [
-    "Bay Area"
-   ],
-   "url": "https://www.zipline.com/open-roles/8209557003?gh_jid=8209557003",
-   "posted": "2026-11-19T19:21:19Z",
-   "tags": [],
-   "source": "Zipline",
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
@@ -279,54 +145,7 @@
    ],
    "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Saginaw-Michigan-United-States-of-America/Casting-Process-Engineer---Development-Program_JR-202614031",
    "posted": "2026-11-17T00:00:00Z",
-   "tags": [
-    "ME degree"
-   ],
-   "source": "General Motors",
-   "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
-   "id": "wd:generalmotors:JR-202623154",
-   "company": "General Motors",
-   "title": "Design Release Engineer",
-   "location": "Warren, Michigan, United States of America",
-   "metros": [
-    "Michigan"
-   ],
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Design-Release-Engineer_JR-202623154",
-   "posted": "2026-11-13T00:00:00Z",
-   "tags": [
-    "ME degree"
-   ],
-   "source": "General Motors",
-   "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
-   "id": "wd:generalmotors:JR-202623182",
-   "company": "General Motors",
-   "title": "CAE Body Structure Engineer",
-   "location": "Warren, Michigan, United States of America",
-   "metros": [
-    "Michigan"
-   ],
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/CAE-Body-Structure-Engineer_JR-202623182",
-   "posted": "2026-11-13T00:00:00Z",
-   "tags": [
-    "ME degree"
-   ],
-   "source": "General Motors",
-   "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
-   "id": "wd:generalmotors:JR-202623214-1",
-   "company": "General Motors",
-   "title": "Press/ Automation Engineer",
-   "location": "Warren, Michigan, United States of America",
-   "metros": [
-    "Michigan"
-   ],
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Press--Automation-Engineer_JR-202623214-1",
-   "posted": "2026-11-13T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
     "ME degree"
    ],
@@ -359,26 +178,11 @@
    ],
    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Peoria-Illinois/MWL-Validation-Engineer_R0000398335",
    "posted": "2026-11-11T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
     "ME degree"
    ],
    "source": "Caterpillar",
-   "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
-   "id": "ashby:1x:73739950-4a8b-49b5-9f9f-3ccc17882098",
-   "company": "1X",
-   "title": "Softgoods Product Design Engineer",
-   "location": "San Carlos, CA",
-   "metros": [
-    "Bay Area"
-   ],
-   "url": "https://jobs.ashbyhq.com/1x/73739950-4a8b-49b5-9f9f-3ccc17882098",
-   "posted": "2026-10-28T01:39:11Z",
-   "tags": [
-    "Product design"
-   ],
-   "source": "1X",
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
@@ -405,76 +209,12 @@
    ],
    "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Portage-Michigan/Design-Engineer--R-D---Mechanical_R575897",
    "posted": "2026-10-21T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
     "New grad",
     "ME degree"
    ],
    "source": "Stryker",
-   "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
-   "id": "wd:gentex:REQ026896",
-   "company": "Gentex",
-   "title": "Production Quality Engineer",
-   "location": "Zeeland, MI",
-   "metros": [
-    "Michigan"
-   ],
-   "url": "https://gentex.wd5.myworkdayjobs.com/Gentex/job/Zeeland-MI/Production-Quality-Engineer_REQ026896",
-   "posted": "2026-10-14T00:00:00Z",
-   "tags": [
-    "ME degree"
-   ],
-   "source": "Gentex",
-   "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
-   "id": "gh:lucidmotors:5093940007",
-   "company": "Lucid",
-   "title": "ADAS/AD Simulation Engineer - Tools",
-   "location": "Southfield, MI; Newark, CA",
-   "metros": [
-    "Bay Area",
-    "Michigan"
-   ],
-   "url": "https://lucidmotors.com/careers/search/5093940007?gh_jid=5093940007",
-   "posted": "2026-10-12T16:55:18Z",
-   "tags": [
-    "ME degree"
-   ],
-   "source": "Lucid",
-   "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
-   "id": "lever:zoox:5569d46e-0af8-4f07-93ea-b635c7403f7d",
-   "company": "Zoox",
-   "title": "CAE Engineer - Safety occupant",
-   "location": "Foster City, CA",
-   "metros": [
-    "Bay Area"
-   ],
-   "url": "https://jobs.lever.co/zoox/5569d46e-0af8-4f07-93ea-b635c7403f7d",
-   "posted": "2026-10-06T17:44:27Z",
-   "tags": [
-    "ME degree"
-   ],
-   "source": "Zoox",
-   "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
-   "id": "gh:flyzipline:7986086003",
-   "company": "Zipline",
-   "title": "Mechanical Design Engineer - Towers",
-   "location": "South San Francisco, California, USA; South San Francisco, California, United States; Aviary - SSF",
-   "metros": [
-    "Bay Area"
-   ],
-   "url": "https://www.zipline.com/open-roles/7986086003?gh_jid=7986086003",
-   "posted": "2026-09-04T03:08:16Z",
-   "tags": [
-    "ME degree"
-   ],
-   "source": "Zipline",
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
@@ -510,23 +250,6 @@
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
-   "id": "wd:cat:R0000380489",
-   "company": "Caterpillar",
-   "title": "2027 Engineering Rotational Product Development - Materials",
-   "location": "Mossville, Illinois",
-   "metros": [
-    "Illinois"
-   ],
-   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/XMLNAME-2027-Engineering-Rotational-Development--Materials_R0000380489",
-   "posted": "2026-08-17T00:00:00Z",
-   "tags": [
-    "New grad",
-    "ME degree"
-   ],
-   "source": "Caterpillar",
-   "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
    "id": "wd:cat:R0000380498",
    "company": "Caterpillar",
    "title": "2027 Engineering Rotational Product Development Program-Welding",
@@ -536,6 +259,25 @@
    ],
    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/XMLNAME-2027-Engineering-Rotational-Development-Program-Welding_R0000380498",
    "posted": "2026-08-17T00:00:00Z",
+   "posted_date_only": true,
+   "tags": [
+    "New grad",
+    "ME degree"
+   ],
+   "source": "Caterpillar",
+   "first_seen": "2026-12-07T05:23:45Z"
+  },
+  {
+   "id": "wd:cat:R0000380489",
+   "company": "Caterpillar",
+   "title": "2027 Engineering Rotational Product Development - Materials",
+   "location": "Mossville, Illinois",
+   "metros": [
+    "Illinois"
+   ],
+   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/XMLNAME-2027-Engineering-Rotational-Development--Materials_R0000380489",
+   "posted": "2026-08-17T00:00:00Z",
+   "posted_date_only": true,
    "tags": [
     "New grad",
     "ME degree"
@@ -558,20 +300,6 @@
    "first_seen": "2026-12-07T05:23:45Z"
   },
   {
-   "id": "gh:flyzipline:7868241003",
-   "company": "Zipline",
-   "title": "Mechanical Test Engineer, Avionics",
-   "location": "South San Francisco, California, USA; South San Francisco, California, United States; Aviary - SSF",
-   "metros": [
-    "Bay Area"
-   ],
-   "url": "https://www.zipline.com/open-roles/7868241003?gh_jid=7868241003",
-   "posted": "2026-08-14T04:54:52Z",
-   "tags": [],
-   "source": "Zipline",
-   "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
    "id": "gh:flyzipline:7855194003",
    "company": "Zipline",
    "title": "Mechanical Test Equipment Design Engineer, Crash Safety",
@@ -581,20 +309,6 @@
    ],
    "url": "https://www.zipline.com/open-roles/7855194003?gh_jid=7855194003",
    "posted": "2026-08-11T17:57:11Z",
-   "tags": [],
-   "source": "Zipline",
-   "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
-   "id": "gh:flyzipline:7849130003",
-   "company": "Zipline",
-   "title": "Mechanical Test Engineer, Dropbox",
-   "location": "South San Francisco, California, USA; South San Francisco, California, United States; Aviary - SSF",
-   "metros": [
-    "Bay Area"
-   ],
-   "url": "https://www.zipline.com/open-roles/7849130003?gh_jid=7849130003",
-   "posted": "2026-08-10T16:29:28Z",
    "tags": [],
    "source": "Zipline",
    "first_seen": "2026-12-07T05:23:45Z"
@@ -623,22 +337,6 @@
    ],
    "url": "https://www.zipline.com/open-roles/7817824003?gh_jid=7817824003",
    "posted": "2026-07-27T20:01:30Z",
-   "tags": [
-    "ME degree"
-   ],
-   "source": "Zipline",
-   "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
-   "id": "gh:flyzipline:7811811003",
-   "company": "Zipline",
-   "title": "Hardware Reliability Engineer",
-   "location": "South San Francisco, California, USA; South San Francisco, California, United States; Aviary - SSF",
-   "metros": [
-    "Bay Area"
-   ],
-   "url": "https://www.zipline.com/open-roles/7811811003?gh_jid=7811811003",
-   "posted": "2026-07-21T17:49:56Z",
    "tags": [
     "ME degree"
    ],
@@ -683,22 +381,6 @@
    ],
    "url": "https://boards.greenhouse.io/redwoodmaterials/jobs/5998458004?gh_jid=5998458004",
    "posted": "2026-05-18T23:07:22Z",
-   "tags": [
-    "ME degree"
-   ],
-   "source": "Redwood Materials",
-   "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
-   "id": "gh:redwoodmaterials:5835808004",
-   "company": "Redwood Materials",
-   "title": "Mechanical Design Engineer, Energy Storage",
-   "location": "San Francisco, California, United States; San Francisco, CA",
-   "metros": [
-    "Bay Area"
-   ],
-   "url": "https://boards.greenhouse.io/redwoodmaterials/jobs/5835808004?gh_jid=5835808004",
-   "posted": "2026-03-26T15:34:54Z",
    "tags": [
     "ME degree"
    ],
