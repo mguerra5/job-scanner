@@ -64,7 +64,7 @@ func main() {
 		known[j.ID] = j
 	}
 	// bump filterVersion whenever classify or metros change so cached decisions get redone
-	const filterVersion = 3
+	const filterVersion = 6
 	rejected := toSet(state.Rejected)
 	cached := known
 	if state.FilterVersion != filterVersion {
@@ -161,8 +161,15 @@ func main() {
 	if firstRun {
 		log.Printf("%d matching jobs, first run so %d recorded without notifying", len(jobs), len(fresh))
 	} else {
-		log.Printf("%d matching jobs, %d new", len(jobs), len(fresh))
-		notify(ctx, fresh)
+		// older postings that only now match, from a new source or filter change, go on the page without a ping
+		var recent []Job
+		for _, j := range fresh {
+			if p, err := time.Parse(time.RFC3339, j.Posted); err == nil && now.Sub(p) <= 7*24*time.Hour {
+				recent = append(recent, j)
+			}
+		}
+		log.Printf("%d matching jobs, %d new, %d posted in the last week", len(jobs), len(fresh), len(recent))
+		notify(ctx, recent)
 	}
 
 	state.Seen, state.Rejected = fromSet(seen), fromSet(rejected)

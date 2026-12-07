@@ -86,15 +86,23 @@ func metros(locations []string) []string {
 
 var (
 	strongTitleRe = regexp.MustCompile(`(?i)mechanical|product design engineer|mechatronic|electro-?mechanical|enclosure`)
-	weakTitleRe   = regexp.MustCompile(`(?i)\bengineer`)
-	excludeRe     = regexp.MustCompile(`(?i)\b(senior|sr\.?|staff|principal|lead|manager|director|head|vp|chief|architect|` +
-		`dir|ii|iii|iv|2|3|4|experienced|specialist|expert|level [2-9]|intern|internship|co-?op|technician|journeyperson|mechanic|apprentice|repair|fellow|support|sales|` +
-		`pcba?|layout|electrical|electronics?|firmware|embedded|rf|asic|fpga|analog|silicon|semiconductor|` +
+	// mechanical disciplines that count as a fit but don't override the other-field exclusions
+	familyTitleRe = regexp.MustCompile(`(?i)\b(thermal|structures|mechanisms?|cae|prototype|fixtures?)\b`)
+	// titles that say the role is entry level, multi-level postings like "Entry Level or Associate" list years only for the higher level
+	entryTitleRe = regexp.MustCompile(`(?i)entry[- ]level|new grad|new college grad|early career|university grad|recent grad|` +
+		`rotational|development program|\bengineer i\b|\b20(26|27)\b`)
+	weakTitleRe = regexp.MustCompile(`(?i)\bengineer`)
+	// seniority, internships and trades are never a fit
+	levelRe = regexp.MustCompile(`(?i)\b(senior|sr\.?|staff|principal|lead|manager|director|dir|head|vp|chief|architect|` +
+		`ii|iii|iv|2|3|4|experienced|specialist|expert|level [2-9]|intern|internship|co-?op|technician|journeyperson|mechanic|apprentice|repair|fellow|sales)\b`)
+	// other fields, ignored when the title is clearly mechanical like "Mechanical Engineer, RF Systems"
+	fieldRe = regexp.MustCompile(`(?i)\b(support|pcba?|layout|electrical|electronics?|firmware|embedded|rf|asic|fpga|analog|silicon|semiconductor|` +
 		`power electronics|signal integrity|software|data|machine learning|ml|ai|perception|` +
 		`autonomy|web|frontend|backend|full[- ]?stack|security|network|cloud|devops|sre)\b`)
 	seasonalRe = regexp.MustCompile(`(?i)(winter|spring|summer|fall)\s*'?(20)?\d\d`)
-	meReqRe    = regexp.MustCompile(`(?i)(degree|b\.?s\.?|bachelor'?s?|m\.?s\.?|master'?s?)[^.\n]{0,100}mechanical engineering` +
-		`|mechanical engineering[^.\n]{0,50}(degree|or related|or equivalent|or similar)|\bbsme\b`)
+	// a degree sentence that names mechanical, e.g. "BS in Mechanical, Aerospace or related engineering"
+	meReqRe = regexp.MustCompile(`(?i)\b(degree|b\.?s\.?c?|bachelor'?s?|m\.?s\.?|master'?s?|engineering discipline)\b[^.\n]{0,150}\bmechanical\b` +
+		`|\bmechanical\b[^.\n]{0,60}\b(degree|or related|or equivalent|or similar|field|discipline)\b|\bbsme\b`)
 	// every pattern captures the lowest years a requirement accepts, "n-year" adjectives like "two-year program" are skipped
 	yearsRe = regexp.MustCompile(`(\d{1,2})\s*\+\s*years?` +
 		`|(\d{1,2})\s*(?:-|–|‑|to)\s*\d{1,2}\s*\+?\s*years?` +
@@ -117,15 +125,15 @@ var (
 
 // classify returns tags and whether the role fits, any role asking for 2+ years is out
 func classify(title, desc string) ([]string, bool) {
-	if excludeRe.MatchString(title) || seasonalRe.MatchString(title) {
+	if titleExcluded(title) || seasonalRe.MatchString(title) {
 		return nil, false
 	}
-	strong := strongTitleRe.MatchString(title)
+	strong := strongTitleRe.MatchString(title) || (familyTitleRe.MatchString(title) && weakTitleRe.MatchString(title))
 	meReq := meReqRe.MatchString(desc)
 	if !strong && !(weakTitleRe.MatchString(title) && meReq) {
 		return nil, false
 	}
-	if requiredYears(desc) >= 2 || seniorRoleRe.MatchString(desc) || seniorSignalRe.MatchString(desc) {
+	if !entryTitleRe.MatchString(title) && (requiredYears(desc) >= 2 || seniorRoleRe.MatchString(desc) || seniorSignalRe.MatchString(desc)) {
 		return nil, false
 	}
 	tags := []string{}
@@ -139,6 +147,10 @@ func classify(title, desc string) ([]string, bool) {
 		tags = append(tags, "Product design")
 	}
 	return tags, true
+}
+
+func titleExcluded(title string) bool {
+	return levelRe.MatchString(title) || (fieldRe.MatchString(title) && !strongTitleRe.MatchString(title))
 }
 
 var numberWords = map[string]string{"one": "1", "two": "2", "three": "3", "four": "4", "five": "5",

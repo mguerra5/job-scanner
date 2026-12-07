@@ -130,7 +130,7 @@ func ashby(ctx context.Context, s Source) ([]raw, error) {
 			IsListed           *bool                       `json:"isListed"`
 		} `json:"jobs"`
 	}
-	if err := getJSON(ctx, "https://api.ashbyhq.com/posting-api/job-board/"+s.Slug, &d); err != nil {
+	if err := getJSON(ctx, "https://api.ashbyhq.com/posting-api/job-board/"+url.PathEscape(s.Slug), &d); err != nil {
 		return nil, err
 	}
 	var out []raw
@@ -214,7 +214,7 @@ func workday(ctx context.Context, s Source, fc fetchCtx) ([]raw, error) {
 	for path, p := range postings {
 		id := fmt.Sprintf("wd:%s:%s", s.Tenant, path[strings.LastIndex(path, "_")+1:])
 		loc := p.LocationsText
-		if fc.rejected[id] || excludeRe.MatchString(p.Title) || (!strings.Contains(loc, "Locations") && len(metros([]string{loc})) == 0) {
+		if fc.rejected[id] || titleExcluded(p.Title) || (!strings.Contains(loc, "Locations") && len(metros([]string{loc})) == 0) {
 			continue
 		}
 		if k, ok := fc.known[id]; ok {
@@ -305,7 +305,7 @@ func icims(ctx context.Context, s Source, fc fetchCtx) ([]raw, error) {
 	var out []raw
 	for jid, c := range cards {
 		id := "icims:" + s.Host + ":" + jid
-		if fc.rejected[id] || excludeRe.MatchString(c[1]) || len(metros([]string{c[2]})) == 0 {
+		if fc.rejected[id] || titleExcluded(c[1]) || len(metros([]string{c[2]})) == 0 {
 			continue
 		}
 		if k, ok := fc.known[id]; ok {
