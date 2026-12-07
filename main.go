@@ -37,8 +37,9 @@ type Job struct {
 }
 
 type State struct {
-	Seen     []string `json:"seen"`
-	Rejected []string `json:"rejected"`
+	Seen          []string `json:"seen"`
+	Rejected      []string `json:"rejected"`
+	FilterVersion int      `json:"filter_version"`
 }
 
 type SourceStatus struct {
@@ -62,7 +63,14 @@ func main() {
 	for _, j := range old.Jobs {
 		known[j.ID] = j
 	}
+	// bump filterVersion whenever classify or metros change so cached decisions get redone
+	const filterVersion = 3
 	rejected := toSet(state.Rejected)
+	cached := known
+	if state.FilterVersion != filterVersion {
+		rejected, cached = map[string]bool{}, map[string]Job{}
+		state.FilterVersion = filterVersion
+	}
 	seen := toSet(state.Seen)
 
 	ctx, cancel := context.WithTimeout(context.Background(), 8*time.Minute)
@@ -75,7 +83,7 @@ func main() {
 	}
 	results := make(chan result)
 	var wg sync.WaitGroup
-	fc := fetchCtx{known: known, rejected: rejected}
+	fc := fetchCtx{known: cached, rejected: rejected}
 	for _, s := range sources {
 		wg.Add(1)
 		go func(s Source) {
@@ -107,8 +115,7 @@ func main() {
 		n := 0
 		for _, j := range r.raws {
 			m := metros(j.Locations)
-			// cached jobs were classified under older rules, so recheck their experience tags
-			tags, ok := j.Tags, !hasYearsTag(j.Tags)
+			tags, ok := j.Tags, true
 			if !j.Cached {
 				tags, ok = classify(j.Title, j.Desc)
 			}
@@ -220,15 +227,6 @@ func notify(ctx context.Context, fresh []Job) {
 		}
 		send(j.Title+" @ "+j.Company, body, j.URL)
 	}
-}
-
-func hasYearsTag(tags []string) bool {
-	for _, t := range tags {
-		if strings.Contains(t, "yrs") {
-			return true
-		}
-	}
-	return false
 }
 
 func postedLabel(j Job) string {

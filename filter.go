@@ -33,10 +33,14 @@ func wordsRe(list []string) *regexp.Regexp {
 }
 
 var (
-	bayRe     = wordsRe(bayCities)
-	ilCityRe  = wordsRe(ilCities)
-	miCityRe  = wordsRe(miCities)
-	notCARe   = regexp.MustCompile(`\b(costa rica|philippines|texas|tx|ireland|australia|virginia|va|mexico)\b`)
+	bayRe    = wordsRe(bayCities)
+	ilCityRe = wordsRe(ilCities)
+	miCityRe = wordsRe(miCities)
+	notCARe  = regexp.MustCompile(`\b(costa rica|philippines|ireland|australia|mexico)\b`)
+	caRe     = regexp.MustCompile(`(,|-)\s*ca\b|\bcalifornia\b`)
+	// another state after a comma or dash, e.g. "Berkeley, MO", means the city name is a coincidence
+	otherStateRe = regexp.MustCompile(`(,|-)\s*(al|ak|az|ar|co|ct|de|fl|ga|hi|id|in|ia|ks|ky|la|me|md|ma|mn|ms|mo|mt|ne|nv|nh|nj|nm|ny|nc|nd|oh|ok|or|pa|ri|sc|sd|tn|tx|ut|vt|va|wa|wv|wi|wy)\b` +
+		`|\b(alabama|alaska|arizona|arkansas|colorado|connecticut|delaware|florida|georgia|hawaii|idaho|indiana|iowa|kansas|kentucky|louisiana|maine|maryland|massachusetts|minnesota|mississippi|missouri|montana|nebraska|nevada|new hampshire|new jersey|new mexico|new york|north carolina|north dakota|ohio|oklahoma|oregon|pennsylvania|rhode island|south carolina|south dakota|tennessee|texas|utah|vermont|virginia|washington|west virginia|wisconsin|wyoming)\b`)
 	foreignRe = regexp.MustCompile(`\b(israel|tel aviv|haifa|herzliya|jerusalem|italy|italia|milan|milano|india|china|germany|brazil|canada|mexico)\b`)
 	// icims style "IN-Telangana-Hyderabad", a non US country code first
 	countryPrefixRe = regexp.MustCompile(`^([a-z]{2})-`)
@@ -49,7 +53,7 @@ func metros(locations []string) []string {
 		if l == "" {
 			continue
 		}
-		if bayRe.MatchString(l) && !notCARe.MatchString(l) {
+		if bayRe.MatchString(l) && !notCARe.MatchString(l) && (caRe.MatchString(l) || !otherStateRe.MatchString(l)) {
 			found["Bay Area"] = true
 		}
 		if foreignRe.MatchString(l) {
@@ -84,16 +88,29 @@ var (
 	strongTitleRe = regexp.MustCompile(`(?i)mechanical|product design engineer|mechatronic|electro-?mechanical|enclosure`)
 	weakTitleRe   = regexp.MustCompile(`(?i)\bengineer`)
 	excludeRe     = regexp.MustCompile(`(?i)\b(senior|sr\.?|staff|principal|lead|manager|director|head|vp|chief|architect|` +
-		`dir|ii|iii|iv|2|3|4|intern|internship|co-?op|technician|journeyperson|mechanic|apprentice|repair|fellow|support|sales|` +
+		`dir|ii|iii|iv|2|3|4|experienced|specialist|expert|level [2-9]|intern|internship|co-?op|technician|journeyperson|mechanic|apprentice|repair|fellow|support|sales|` +
 		`pcba?|layout|electrical|electronics?|firmware|embedded|rf|asic|fpga|analog|silicon|semiconductor|` +
 		`power electronics|signal integrity|software|data|machine learning|ml|ai|perception|` +
 		`autonomy|web|frontend|backend|full[- ]?stack|security|network|cloud|devops|sre)\b`)
 	seasonalRe = regexp.MustCompile(`(?i)(winter|spring|summer|fall)\s*'?(20)?\d\d`)
 	meReqRe    = regexp.MustCompile(`(?i)(degree|b\.?s\.?|bachelor'?s?|m\.?s\.?|master'?s?)[^.\n]{0,100}mechanical engineering` +
 		`|mechanical engineering[^.\n]{0,50}(degree|or related|or equivalent|or similar)|\bbsme\b`)
-	yearsRe = regexp.MustCompile(`(?i)(\d{1,2})\s*(?:\+|(?:-|–|‑|to)\s*\d{1,2}\s*\+?)\s*years?` +
-		`|(?:minimum|at least)\s+(?:of\s+)?(\d{1,2})\s+years?` +
-		`|(\d{1,2})\s+years?\s+(?:of\s+)?[^.\n]{0,40}experience`)
+	// every pattern captures the lowest years a requirement accepts, "n-year" adjectives like "two-year program" are skipped
+	yearsRe = regexp.MustCompile(`(\d{1,2})\s*\+\s*years?` +
+		`|(\d{1,2})\s*(?:-|–|‑|to)\s*\d{1,2}\s*\+?\s*years?` +
+		`|(\d{1,2})\s+or\s+more\s+years?` +
+		`|(\d{1,2})\s+years?\s+or\s+more` +
+		`|(?:minimum|at least|min\.?)\s+(?:of\s+)?(\d{1,2})\s+years?` +
+		`|(\d{1,2})\s+years?\W{0,2}\s+(?:of\s+)?[^.\n]{0,60}?experience`)
+	numberWordRe = regexp.MustCompile(`\b(one|two|three|four|five|six|seven|eight|nine|ten)\b`)
+	parenNumRe   = regexp.MustCompile(`(\d{1,2})\s*\(\d{1,2}\)`)
+	// the posting describing its own role as senior, "learn from senior engineers" stays fine
+	seniorRoleRe = regexp.MustCompile(`(?i:\b(?:as an?|seeking an?|looking for an?|hiring an?|join us as an?)\s+(?:senior|sr\.?|staff|principal|lead)\b)` +
+		`|(?:^|[.\n]\s*)The\s+(?:Senior|Sr\.?|Staff|Principal|Lead)(?:\s+[\w&/-]+){0,4}\s+(?:Engineer|Designer|Scientist)\b` +
+		`|\bSenior(?: [A-Z][\w&/-]*| and| of)+ (?:Engineer|Designer|Scientist)\b`)
+	// wording that asks the candidate for seniority, company blurbs like "our team's deep expertise" don't count
+	seniorSignalRe = regexp.MustCompile(`(?i)\b(extensive|significant|substantial|proven|seasoned)\s+(hands-on\s+|industry\s+|professional\s+)?(experience|track record)` +
+		`|\bdeep\s+(hands-on\s+)?knowledge\b|\bdemonstrated (track record|history)`)
 	newGradRe = regexp.MustCompile(`(?i)new grad|new college grad|university grad|recent grad|early career|entry[- ]level|` +
 		`\bengineer i\b|\b0\s*(?:-|–|to)\s*[12]\s*years|class of 202[67]|graduat\w+ (?:in|by) 202[67]`)
 )
@@ -108,15 +125,7 @@ func classify(title, desc string) ([]string, bool) {
 	if !strong && !(weakTitleRe.MatchString(title) && meReq) {
 		return nil, false
 	}
-	minYears := -1
-	for _, m := range yearsRe.FindAllStringSubmatch(desc, -1) {
-		for _, g := range m[1:] {
-			if n, err := strconv.Atoi(g); err == nil && (minYears < 0 || n < minYears) {
-				minYears = n
-			}
-		}
-	}
-	if minYears >= 2 {
+	if requiredYears(desc) >= 2 || seniorRoleRe.MatchString(desc) || seniorSignalRe.MatchString(desc) {
 		return nil, false
 	}
 	tags := []string{}
@@ -130,6 +139,24 @@ func classify(title, desc string) ([]string, bool) {
 		tags = append(tags, "Product design")
 	}
 	return tags, true
+}
+
+var numberWords = map[string]string{"one": "1", "two": "2", "three": "3", "four": "4", "five": "5",
+	"six": "6", "seven": "7", "eight": "8", "nine": "9", "ten": "10"}
+
+// requiredYears returns the highest minimum across all experience requirements, -1 if none
+func requiredYears(desc string) int {
+	d := numberWordRe.ReplaceAllStringFunc(strings.ToLower(desc), func(w string) string { return numberWords[w] })
+	d = parenNumRe.ReplaceAllString(d, "$1")
+	most := -1
+	for _, m := range yearsRe.FindAllStringSubmatch(d, -1) {
+		for _, g := range m[1:] {
+			if n, err := strconv.Atoi(g); err == nil && n > most {
+				most = n
+			}
+		}
+	}
+	return most
 }
 
 var (

@@ -23,6 +23,9 @@ func TestMetros(t *testing.T) {
 		{"Milano MI, Italy", nil},
 		{"Brazil", nil},
 		{"Austin, TX", nil},
+		{"USA - Berkeley, MO", nil},
+		{"Berkeley, CA", []string{"Bay Area"}},
+		{"Fremont, California, United States", []string{"Bay Area"}},
 		{"San Jose, Costa Rica", nil},
 	}
 	for _, c := range cases {
@@ -48,10 +51,26 @@ func TestClassify(t *testing.T) {
 		{"Test Engineer", "BS in Electrical Engineering", false, ""},
 		{"Mechanical Engineer", "3+ years of experience", false, ""},
 		{"Mechanical Engineer", "2+ years of experience", false, ""},
-		{"Mechanical Engineer", "BS with 2+ years of experience, or MS with 0 years of experience", true, ""},
 		{"Mechanical Engineer", "1+ years of experience", true, ""},
 		{"Mechanical Engineer", "Requires 5‑7 years of mechanical design", false, ""},
 		{"Mechanical Journeyperson (Machine Repair)", "", false, ""},
+		{"Experienced Mechanical Design Engineer", "", false, ""},
+		{"CAE Engineer", "BS in Mechanical Engineering and Three (3) years of experience as a CAE Engineer", false, ""},
+		{"Mechanical Engineer", "Two to five years of experience in CAD", false, ""},
+		{"MP&P Engineer (Mechanical)", "1+ years of aerospace experience. Typically 2 or more years' related work experience", false, ""},
+		{"Mechanical Engineer", "3+ years of experience in automotive, or MS with 1+ years of experience", false, ""},
+		{"Mechanical Design Engineer", "As a Senior Mechanical Design Engineer, you will own designs", false, ""},
+		{"Mechanical Engineer", "You will learn from senior engineers on the team", true, ""},
+		{"Entry Level Mechanical Engineer", "", true, ""},
+		{"CAE Engineer", "Masters degree in mechanical engineering. Extensive experience in occupant safety CAE", false, ""},
+		{"Softgoods Product Design Engineer", "Softgoods design expertise, deep hands-on knowledge of textiles", false, ""},
+		{"Product Design Engineer (Early Career)", "The Skydio team combines deep expertise in AI. 0-3 years of experience", true, ""},
+		{"Failure Analysis Engineer", "Suited to an early-career engineer who wants to develop deeper expertise. BS in Mechanical Engineering", true, ""},
+		{"Mechanical Engineer", "Present results to the senior leadership team", true, ""},
+		{"Mechanical Test Engineer", "The Senior Mechanical Test Engineer leads verification", false, ""},
+		{"Product Design Engineer (Early Career)", "0-3 years of hands-on product experience", true, ""},
+		{"Design Engineer, R&D - Mechanical", "BS in Mechanical Engineering, 0-2 Years of experience", true, ""},
+		{"Casting Process Engineer", "BS in Mechanical Engineering. A structured two-year rotational experience", true, ""},
 	}
 	for _, c := range cases {
 		tags, ok := classify(c.title, c.desc)
