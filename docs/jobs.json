@@ -1,6 +1,38 @@
 {
  "jobs": [
   {
+   "id": "gh:andurilindustries:5318932007",
+   "company": "Anduril",
+   "title": "Mechanical Engineer, Missiles",
+   "location": "Costa Mesa, California, United States; Costa Mesa, CA (OC-00)",
+   "metros": [
+    "Los Angeles"
+   ],
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318932007?gh_jid=5318932007",
+   "posted": "2026-12-07T19:55:26Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Anduril",
+   "first_seen": "2026-12-08T04:39:52Z"
+  },
+  {
+   "id": "gh:andurilindustries:5318908007",
+   "company": "Anduril",
+   "title": "Mechanical Engineer, Aircraft",
+   "location": "Costa Mesa, California, United States; Costa Mesa, CA (OC-00)",
+   "metros": [
+    "Los Angeles"
+   ],
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318908007?gh_jid=5318908007",
+   "posted": "2026-12-07T19:26:17Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Anduril",
+   "first_seen": "2026-12-08T04:39:52Z"
+  },
+  {
    "id": "gh:lucidmotors:5254772007",
    "company": "Lucid",
    "title": "Homologation Engineer - Passive Safety",
@@ -58,7 +90,6 @@
    ],
    "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Seattle-WA/Associate-Instrumentation-Engineer_JR2026530498-1",
    "posted": "2026-12-02T00:00:00Z",
-   "posted_date_only": true,
    "tags": [
     "ME degree"
    ],
@@ -96,6 +127,22 @@
    ],
    "source": "Anduril",
    "first_seen": "2026-12-07T16:22:18Z"
+  },
+  {
+   "id": "gh:andurilindustries:5308871007",
+   "company": "Anduril",
+   "title": "Systems Integration Engineer, Aircraft",
+   "location": "Costa Mesa, California, United States; Costa Mesa, CA (OC-00)",
+   "metros": [
+    "Los Angeles"
+   ],
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5308871007?gh_jid=5308871007",
+   "posted": "2026-12-01T17:48:59Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Anduril",
+   "first_seen": "2026-12-08T04:39:52Z"
   },
   {
    "id": "gh:andurilindustries:5308811007",
@@ -237,7 +284,6 @@
    ],
    "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---El-Segundo-CA/Spacecraft-Thermal-Engineer--Early-Career----Millennium-Space-Systems_JR2026527322-1",
    "posted": "2026-11-30T00:00:00Z",
-   "posted_date_only": true,
    "tags": [
     "New grad",
     "ME degree"
@@ -290,7 +336,6 @@
    ],
    "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Round-Lake-Illinois/Mechanical-Engineer_JR-213420-1",
    "posted": "2026-11-23T00:00:00Z",
-   "posted_date_only": true,
    "tags": [
     "ME degree"
    ],
@@ -452,7 +497,6 @@
    ],
    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Massachusetts---Burlington/Test-Systems-Development-Engineer-I_31166246-1",
    "posted": "2026-11-05T00:00:00Z",
-   "posted_date_only": true,
    "tags": [
     "New grad",
     "ME degree"
@@ -507,23 +551,6 @@
     "ME degree"
    ],
    "source": "Anduril",
-   "first_seen": "2026-12-07T16:22:18Z"
-  },
-  {
-   "id": "wd:abbott:31157272-1",
-   "company": "Abbott",
-   "title": "Mechanical Engineer I",
-   "location": "United States - California - Sylmar",
-   "metros": [
-    "Los Angeles"
-   ],
-   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---California---Sylmar/Mechanical-Engineer-II_31157272-1",
-   "posted": "2026-10-22T00:00:00Z",
-   "posted_date_only": true,
-   "tags": [
-    "New grad"
-   ],
-   "source": "Abbott",
    "first_seen": "2026-12-07T16:22:18Z"
   },
   {
