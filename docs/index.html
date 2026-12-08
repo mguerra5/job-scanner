@@ -29,6 +29,7 @@
   label { font-size: 13px; color: var(--muted); display: flex; gap: 5px; align-items: center; }
   .job { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin-bottom: 8px; }
   .job.fresh { border-left: 3px solid var(--new); }
+  .job.visited { opacity: .55; }
   .job a { color: var(--text); font-weight: 600; text-decoration: none; }
   .job a:hover { color: var(--accent); }
   .sub { color: var(--muted); font-size: 13px; margin-top: 2px; }
@@ -47,6 +48,7 @@
   <div class="controls">
     <div class="chips" id="chips"></div>
     <input type="search" id="q" placeholder="Search title, company…">
+    <label><input type="checkbox" id="hideVisited"> Hide visited</label>
   </div>
   <div id="list"></div>
   <details><summary>Sources</summary><div id="sources"></div></details>
@@ -59,6 +61,8 @@ const store = {
 const lastVisit = store.get("lastVisit");
 store.set("lastVisit", new Date().toISOString());
 let jobs = [], metro = store.get("metro") || "";
+let visited;
+try { visited = new Set(JSON.parse(store.get("visited")) || []); } catch { visited = new Set(); }
 
 function ago(iso) {
   if (!iso) return "";
@@ -81,17 +85,19 @@ const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "
 
 function render() {
   const q = document.getElementById("q").value.toLowerCase();
+  const hide = document.getElementById("hideVisited").checked;
   document.querySelectorAll(".chip").forEach(b => b.setAttribute("aria-pressed", b.dataset.metro === metro));
   const shown = jobs.filter(j =>
     (!metro || j.metros.includes(metro)) &&
+    (!hide || !visited.has(j.id)) &&
     (!q || `${j.title} ${j.company} ${j.location}`.toLowerCase().includes(q)));
   document.getElementById("list").innerHTML = shown.length ? shown.map(j => {
-    const fresh = lastVisit && j.first_seen > lastVisit;
-    return `<div class="job${fresh ? " fresh" : ""}">
-      <a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>
+    const seen = visited.has(j.id), fresh = !seen && lastVisit && j.first_seen > lastVisit;
+    return `<div class="job${fresh ? " fresh" : ""}${seen ? " visited" : ""}">
+      <a href="${esc(j.url)}" target="_blank" rel="noopener" data-id="${esc(j.id)}">${esc(j.title)}</a>
       <div class="sub">${esc(j.company)} · ${esc(j.location)}</div>
       <div class="sub">Posted ${posted(j)}</div>
-      <div class="tags">${fresh ? '<span class="tag new">New</span>' : ""}${j.tags.map(t => `<span class="tag">${esc(t)}</span>`).join("")}
+      <div class="tags">${fresh ? '<span class="tag new">New</span>' : ""}${seen ? '<span class="tag">Visited</span>' : ""}${j.tags.map(t => `<span class="tag">${esc(t)}</span>`).join("")}
         </div>
     </div>`;
   }).join("") : '<div class="empty">No matching jobs right now.</div>';
@@ -109,11 +115,29 @@ function buildChips() {
   el.querySelectorAll(".chip").forEach(b => b.onclick = () => { metro = b.dataset.metro; store.set("metro", metro); render(); });
 }
 document.getElementById("q").oninput = render;
+const hideBox = document.getElementById("hideVisited");
+hideBox.checked = store.get("hideVisited") === "1";
+hideBox.onchange = () => { store.set("hideVisited", hideBox.checked ? "1" : ""); render(); };
+
+// left and middle clicks both open the posting
+function markVisited(e) {
+  const a = e.target.closest("a[data-id]");
+  if (!a || e.button > 1) return;
+  visited.add(a.dataset.id);
+  store.set("visited", JSON.stringify([...visited]));
+  setTimeout(render);
+}
+document.getElementById("list").addEventListener("click", markVisited);
+document.getElementById("list").addEventListener("auxclick", markVisited);
 
 Promise.all([
   fetch("jobs.json", { cache: "no-store" }).then(r => r.json()),
   fetch("status.json", { cache: "no-store" }).then(r => r.json()).catch(() => null),
 ]).then(([data, status]) => {
+  // forget jobs that dropped off the list
+  const ids = new Set(data.jobs.map(j => j.id));
+  visited = new Set([...visited].filter(id => ids.has(id)));
+  store.set("visited", JSON.stringify([...visited]));
   jobs = data.jobs.sort((a, b) => (b.posted || "").localeCompare(a.posted || "") || b.first_seen.localeCompare(a.first_seen));
   const fresh = lastVisit ? jobs.filter(j => j.first_seen > lastVisit).length : 0;
   document.getElementById("meta").textContent =
