@@ -60,6 +60,9 @@ var hostRules = []struct {
 }{
 	{"myworkdayjobs.com", 3, 300 * time.Millisecond},
 	{"icims.com", 2, 500 * time.Millisecond},
+	{"boards-api.greenhouse.io", 4, 150 * time.Millisecond},
+	{"apply.workable.com", 2, 400 * time.Millisecond},
+	{"api.smartrecruiters.com", 4, 100 * time.Millisecond},
 	{"ntfy.sh", 1, 500 * time.Millisecond},
 }
 

@@ -49,5 +49,10 @@ Add an entry to `sources.json`:
 | Ashby | `{"name": "X", "ats": "ashby", "slug": "x"}` | `jobs.ashbyhq.com/<slug>` |
 | Workday | `{"name": "X", "ats": "workday", "host": "x.wd5.myworkdayjobs.com", "tenant": "x", "site": "Careers"}` | `<host>/en-US/<site>` |
 | iCIMS | `{"name": "X", "ats": "icims", "host": "careers-x.icims.com"}` | the careers page's job search link |
+| SmartRecruiters | `{"name": "X", "ats": "smartrecruiters", "slug": "X"}` | `jobs.smartrecruiters.com/<slug>` |
+| Workable | `{"name": "X", "ats": "workable", "slug": "x"}` | `apply.workable.com/<slug>` |
+| Recruitee | `{"name": "X", "ats": "recruitee", "slug": "x"}` | `<slug>.recruitee.com` |
+| BambooHR | `{"name": "X", "ats": "bamboohr", "slug": "x"}` | `<slug>.bamboohr.com/careers` |
+| Breezy | `{"name": "X", "ats": "breezy", "slug": "x"}` | `<slug>.breezy.hr` |
 
 Run `go run .` locally to test. Source health is listed at the bottom of the page.

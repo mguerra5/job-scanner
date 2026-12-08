@@ -45,6 +45,16 @@ func fetchSource(ctx context.Context, s Source, fc fetchCtx) ([]raw, error) {
 		return workday(ctx, s, fc)
 	case "icims":
 		return icims(ctx, s, fc)
+	case "smartrecruiters":
+		return smartrecruiters(ctx, s, fc)
+	case "workable":
+		return workable(ctx, s, fc)
+	case "recruitee":
+		return recruitee(ctx, s)
+	case "bamboohr":
+		return bamboohr(ctx, s, fc)
+	case "breezy":
+		return breezy(ctx, s, fc)
 	}
 	return nil, fmt.Errorf("unknown ats %q", s.ATS)
 }

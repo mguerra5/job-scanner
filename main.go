@@ -73,7 +73,7 @@ func main() {
 	}
 	seen := toSet(state.Seen)
 
-	ctx, cancel := context.WithTimeout(context.Background(), 8*time.Minute)
+	ctx, cancel := context.WithTimeout(context.Background(), 20*time.Minute)
 	defer cancel()
 
 	type result struct {
@@ -120,7 +120,8 @@ func main() {
 				tags, ok = classify(j.Title, j.Desc)
 			}
 			if len(m) == 0 || !ok {
-				if strings.HasPrefix(j.ID, "wd:") || strings.HasPrefix(j.ID, "icims:") {
+				// two stage sources remember rejections so their details aren't fetched again
+				if !strings.HasPrefix(j.ID, "gh:") && !strings.HasPrefix(j.ID, "lever:") && !strings.HasPrefix(j.ID, "ashby:") && !strings.HasPrefix(j.ID, "rc:") {
 					rejected[j.ID] = true
 				}
 				continue
@@ -197,7 +198,9 @@ func normalizeDate(s string) (string, bool) {
 	s = strings.TrimSpace(s)
 	for _, layout := range dateLayouts {
 		if t, err := time.Parse(layout, s); err == nil {
-			return t.UTC().Format(time.RFC3339), layout == "2006-01-02"
+			// a timestamp of exactly midnight utc is a day only date in disguise
+			midnight := t.UTC().Equal(t.UTC().Truncate(24 * time.Hour))
+			return t.UTC().Format(time.RFC3339), layout == "2006-01-02" || midnight
 		}
 	}
 	return "", false
