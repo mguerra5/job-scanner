@@ -1,6 +1,22 @@
 {
  "jobs": [
   {
+   "id": "gh:flyzipline:8222814003",
+   "company": "Zipline",
+   "title": "Product Design Engineer, New Products",
+   "location": "South San Francisco, California, USA; South San Francisco, California, United States; Aviary - SSF",
+   "metros": [
+    "Bay Area"
+   ],
+   "url": "https://www.zipline.com/open-roles/8222814003?gh_jid=8222814003",
+   "posted": "2026-12-08T17:55:30Z",
+   "tags": [
+    "Product design"
+   ],
+   "source": "Zipline",
+   "first_seen": "2026-12-08T20:03:35Z"
+  },
+  {
    "id": "gh:andurilindustries:5318932007",
    "company": "Anduril",
    "title": "Mechanical Engineer, Missiles",
@@ -309,22 +325,6 @@
    ],
    "source": "Hadrian",
    "first_seen": "2026-12-07T06:12:34Z"
-  },
-  {
-   "id": "wd:baxter:JR-213420-1",
-   "company": "Baxter",
-   "title": "Mechanical Engineer",
-   "location": "Round Lake, Illinois",
-   "metros": [
-    "Chicago"
-   ],
-   "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Round-Lake-Illinois/Mechanical-Engineer_JR-213420-1",
-   "posted": "2026-11-23T00:00:00Z",
-   "tags": [
-    "ME degree"
-   ],
-   "source": "Baxter",
-   "first_seen": "2026-12-07T05:23:45Z"
   },
   {
    "id": "gh:andurilindustries:5303553007",
