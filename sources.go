@@ -7,6 +7,7 @@ import (
 	"html"
 	"net/url"
 	"regexp"
+	"strconv"
 	"strings"
 	"sync"
 	"time"
@@ -161,40 +162,77 @@ func ashby(ctx context.Context, s Source) ([]raw, error) {
 	return out, nil
 }
 
-// workday lists newest first, so walk back through today and yesterday and filter here
+// workday has no date filter, so read postings from today and yesterday off the listing and filter here
 func workday(ctx context.Context, s Source, fc fetchCtx) ([]raw, error) {
 	base := fmt.Sprintf("https://%s/wday/cxs/%s/%s", s.Host, s.Tenant, s.Site)
-	type posting struct {
-		Title         string `json:"title"`
-		ExternalPath  string `json:"externalPath"`
-		LocationsText string `json:"locationsText"`
-		PostedOn      string `json:"postedOn"`
-	}
 	const pageSize = 20
-	var postings []posting
-	total := 0
-	for off := 0; off == 0 || off < total; off += pageSize {
-		var p struct {
-			Total       int       `json:"total"`
-			JobPostings []posting `json:"jobPostings"`
-		}
-		if err := postJSON(ctx, base+"/jobs", map[string]any{"appliedFacets": map[string]any{}, "limit": pageSize, "offset": off, "searchText": ""}, &p); err != nil {
-			return nil, err
-		}
-		// only the first page reports the total
-		if off == 0 {
-			total = p.Total
-		}
-		older := len(p.JobPostings) == 0
+	type page struct {
+		Total       int         `json:"total"`
+		JobPostings []wdPosting `json:"jobPostings"`
+	}
+	list := func(off int) (page, error) {
+		var p page
+		err := postJSON(ctx, base+"/jobs", map[string]any{"appliedFacets": map[string]any{}, "limit": pageSize, "offset": off, "searchText": ""}, &p)
+		return p, err
+	}
+	var postings []wdPosting
+	// keep recent and undated postings, report whether the page reached older ones
+	collect := func(p page) (older bool) {
 		for _, j := range p.JobPostings {
-			if j.PostedOn == "Posted Today" || j.PostedOn == "Posted Yesterday" {
+			if age := postedAge(j.PostedOn); age <= 1 {
 				postings = append(postings, j)
 			} else {
 				older = true
 			}
 		}
-		if older {
-			break
+		return older || len(p.JobPostings) == 0
+	}
+
+	// only the first page reports the total
+	first, err := list(0)
+	if err != nil {
+		return nil, err
+	}
+	total := first.Total
+	if newestFirst(first.JobPostings) {
+		// newest first, stop at the first page that reaches older postings
+		for off, p := 0, first; !collect(p); {
+			if off += pageSize; off >= total {
+				break
+			}
+			if p, err = list(off); err != nil {
+				return nil, err
+			}
+		}
+	} else {
+		// some tenants list in no date order, so read every page
+		collect(first)
+		var (
+			mu    sync.Mutex
+			wg    sync.WaitGroup
+			pages []page
+			perr  error
+		)
+		for off := pageSize; off < total; off += pageSize {
+			wg.Add(1)
+			go func(off int) {
+				defer wg.Done()
+				p, err := list(off)
+				mu.Lock()
+				defer mu.Unlock()
+				if err != nil {
+					perr = err
+					return
+				}
+				pages = append(pages, p)
+			}(off)
+		}
+		wg.Wait()
+		if perr != nil {
+			return nil, perr
+		}
+		for _, p := range pages {
+			collect(p)
 		}
 	}
 
@@ -265,6 +303,47 @@ func workday(ctx context.Context, s Source, fc fetchCtx) ([]raw, error) {
 	}
 	wg.Wait()
 	return out, nil
+}
+
+var daysAgoRe = regexp.MustCompile(`^Posted (\d+)\+? Days Ago$`)
+
+type wdPosting struct {
+	Title         string `json:"title"`
+	ExternalPath  string `json:"externalPath"`
+	LocationsText string `json:"locationsText"`
+	PostedOn      string `json:"postedOn"`
+}
+
+// postedAge turns workday's "Posted N Days Ago" into days, -1 when there is no date
+func postedAge(on string) int {
+	switch on {
+	case "Posted Today":
+		return 0
+	case "Posted Yesterday":
+		return 1
+	}
+	if m := daysAgoRe.FindStringSubmatch(on); m != nil {
+		n, _ := strconv.Atoi(m[1])
+		return n
+	}
+	return -1
+}
+
+// newestFirst checks a workday page is in date order, allowing today and yesterday to mix since workday labels them in a different time zone than it sorts
+func newestFirst(ps []wdPosting) bool {
+	dated, oldest := 0, 0
+	for _, p := range ps {
+		age := postedAge(p.PostedOn)
+		if age < 0 {
+			continue
+		}
+		dated++
+		if age < oldest-1 {
+			return false
+		}
+		oldest = max(oldest, age)
+	}
+	return dated > 0
 }
 
 var (

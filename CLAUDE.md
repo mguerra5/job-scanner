@@ -34,6 +34,7 @@ When a change alters a design choice, update its note in the same commit.
 | `filter.go` | role rules (`classify`) |
 | `metros.go` | metro and location matching |
 | `filter_test.go` | table tests for roles and locations |
+| `sources_test.go` | Workday sort-order check |
 | `sources.json` | companies to poll |
 | `docs/` | the Pages site (`index.html`, bot-written `jobs.json`); everything here is public |
 | `state/seen.json` | bot-written state |

@@ -38,6 +38,16 @@
   .tag.new { background: var(--new); color: #fff; }
   .empty { color: var(--muted); text-align: center; padding: 40px 0; }
   details { margin-top: 28px; font-size: 13px; color: var(--muted); }
+  summary { cursor: pointer; font-size: 15px; font-weight: 600; color: var(--text); }
+  .co-note { margin: 8px 0; }
+  #coq { width: 100%; margin-bottom: 10px; }
+  .co-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 6px; }
+  .co { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px;
+    display: flex; justify-content: space-between; align-items: baseline; gap: 8px; min-width: 0; }
+  .co-name { color: var(--text); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .co-ats { font-size: 11px; color: var(--muted); }
+  .co-n { font-weight: 600; color: var(--accent); }
+  .co.err { border-color: var(--warn); }
   .bad { color: var(--warn); }
 </style>
 </head>
@@ -51,7 +61,11 @@
     <label><input type="checkbox" id="hideVisited"> Hide visited</label>
   </div>
   <div id="list"></div>
-  <details><summary>Sources</summary><div id="sources"></div></details>
+  <details id="companies"><summary>Companies we scan</summary>
+    <div class="co-note">Every company whose job board is checked each run. The number is its current matches; a red border means its board failed last run, hover for the error.</div>
+    <input type="search" id="coq" placeholder="Filter companies…">
+    <div class="co-grid" id="sources"></div>
+  </details>
 </main>
 <script>
 const store = {
@@ -114,6 +128,24 @@ function buildChips() {
     .map(([m, label]) => `<button class="chip" data-metro="${esc(m)}" aria-pressed="false">${esc(label)}</button>`).join("");
   el.querySelectorAll(".chip").forEach(b => b.onclick = () => { metro = b.dataset.metro; store.set("metro", metro); render(); });
 }
+const ATS = { greenhouse: "Greenhouse", lever: "Lever", ashby: "Ashby", workday: "Workday", icims: "iCIMS",
+  smartrecruiters: "SmartRecruiters", workable: "Workable", recruitee: "Recruitee", bamboohr: "BambooHR", breezy: "Breezy" };
+function buildCompanies(sources) {
+  const list = Object.entries(sources).sort(([a], [b]) => a.localeCompare(b, undefined, { sensitivity: "base" }));
+  const fails = list.filter(([, s]) => !s.ok).length;
+  document.querySelector("#companies summary").textContent =
+    `Companies we scan · ${list.length}` + (fails ? ` · ${fails} failing` : "");
+  const draw = () => {
+    const q = document.getElementById("coq").value.toLowerCase();
+    document.getElementById("sources").innerHTML = list.filter(([n]) => n.toLowerCase().includes(q)).map(([n, s]) =>
+      `<div class="co${s.ok ? "" : " err"}"${s.ok ? "" : ` title="${esc(s.error)}"`}>
+        <span class="co-name">${esc(n)} <span class="co-ats">${esc(ATS[s.ats] || s.ats || "")}</span></span>
+        ${s.ok ? (s.matches ? `<span class="co-n">${s.matches}</span>` : "") : '<span class="bad">error</span>'}
+      </div>`).join("");
+  };
+  document.getElementById("coq").oninput = draw;
+  draw();
+}
 document.getElementById("q").oninput = render;
 const hideBox = document.getElementById("hideVisited");
 hideBox.checked = store.get("hideVisited") === "1";
@@ -144,9 +176,7 @@ Promise.all([
     `${jobs.length} jobs` + (fresh ? ` · ${fresh} new since your last visit` : "") +
     (status ? ` · checked ${ago(status.checked)}` : "");
   buildChips();
-  if (status) document.getElementById("sources").innerHTML = Object.entries(status.sources)
-    .sort(([a], [b]) => a.localeCompare(b))
-    .map(([n, s]) => s.ok ? `${esc(n)}: ${s.matches}` : `<span class="bad">${esc(n)}: ${esc(s.error)}</span>`).join("<br>");
+  if (status) buildCompanies(status.sources);
   render();
 }).catch(() => { document.getElementById("meta").textContent = "Couldn't load jobs."; });
 </script>

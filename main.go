@@ -43,6 +43,7 @@ type State struct {
 }
 
 type SourceStatus struct {
+	ATS     string `json:"ats"`
 	OK      bool   `json:"ok"`
 	Matches int    `json:"matches"`
 	Error   string `json:"error,omitempty"`
@@ -108,7 +109,7 @@ func main() {
 		if r.err != nil {
 			// keep last known jobs so a flaky source doesn't drop listings
 			keepOld(name)
-			status[name] = SourceStatus{Error: r.err.Error()}
+			status[name] = SourceStatus{ATS: r.src.ATS, Error: r.err.Error()}
 			log.Printf("[warn] %s: %v", name, r.err)
 			continue
 		}
@@ -132,7 +133,7 @@ func main() {
 				Tags: tags, Source: name})
 			n++
 		}
-		status[name] = SourceStatus{OK: true, Matches: n}
+		status[name] = SourceStatus{ATS: r.src.ATS, OK: true, Matches: n}
 	}
 	jobs = dedupe(jobs)
 	var fresh []Job

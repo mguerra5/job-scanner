@@ -11,6 +11,10 @@ The current `sources.json` came from a one-off discovery scan, December 2026:
 
 Workday is not in those lists. Workday sites were found by web searches like `site:myworkdayjobs.com "mechanical engineer" "early career" Seattle`, then verified one at a time with 2.5 seconds between requests.
 
+## Workday additions, December 2026
+
+After the Workday fetcher moved to reading recent postings, 23 large hardware employers were added: Northrop Grumman, RTX, Johnson & Johnson, Medtronic, NVIDIA, BD, Dexcom, Leidos, Blue Origin, KLA, Edwards Lifesciences, Sierra Space, GE Aerospace, Illumina, ResMed and Boston Dynamics, plus audio companies (audio is a strong plus for the user): Bose, Sony, Sonos, Logitech, Cochlear, GN Hearing and PlayStation (Greenhouse). Sites were found by web search and verified one at a time, 3 to 4 seconds apart, through the scanner's own client; plain curl and Python get 429 bot pages from Workday.
+
 ## Design choices
 
 - **Count mechanical roles at any level** when discovering, so a company that hires seniors now and new grads later is still found.
@@ -27,5 +31,5 @@ Workday is not in those lists. Workday sites were found by web searches like `si
 ## Not finished
 
 - The full Greenhouse rescan and the Workable scan.
-- Workday companies outside the Bay Area and Chicago (Blue Origin, RTX, Northrop Grumman, Boston Dynamics, Applied Materials, KLA and others were verified but not added).
+- Applied Materials and Intel (Workday, but their listings aren't date ordered; see [sources.md](sources.md)). Harman (site returned no postings), Dolby, Knowles, Meyer Sound and Sonova/Advanced Bionics (not on a supported system or not found).
 - The discovery tool lived in a scratch folder and is not in the repo. To redo it, rebuild it from this description: reuse `fetch.go`, `filter.go` and `metros.go`, add one list fetcher per ATS, and write hits incrementally.

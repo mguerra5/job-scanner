@@ -7,7 +7,7 @@ Every HTTP call runs in its own goroutine, and every call goes through `do()` in
 Three layers:
 
 1. `main.go` starts one goroutine per source and collects results on a channel. Filtering, dedupe and writing happen on the main goroutine, so they need no locks.
-2. Inside a fetcher, each extra call gets its own goroutine: detail fetches and iCIMS pages. Workday list pages are fetched one after another, since each page decides whether to read the next. Shared results are guarded by a mutex.
+2. Inside a fetcher, each extra call gets its own goroutine: detail fetches and iCIMS pages. Workday list pages of date-sorted tenants are fetched one after another, since each page decides whether to read the next; unsorted tenants fetch all pages in parallel. Shared results are guarded by a mutex.
 3. `limiter` caps in-flight requests per host (a buffered channel used as a semaphore) and spaces out request starts by reserving the next start time under a mutex.
 
 ## Limits
@@ -31,7 +31,7 @@ On a network error, 429 or 5xx, `do()` releases its slot, sleeps (`Retry-After` 
 ## Timeouts
 
 - 30 seconds per request (`http.Client`).
-- 20 minutes per run (`context.WithTimeout` in `main.go`), raised from 8 because a first run after adding many companies fetches every new job's details once. Steady-state runs take about 2 minutes.
+- 20 minutes per run (`context.WithTimeout` in `main.go`), raised from 8 because a first run after adding many companies fetches every new job's details once. Steady-state runs take about 2 minutes, mostly reading every page of the unsorted Workday tenants.
 
 ## Lesson
 
