@@ -1,6 +1,22 @@
 {
  "jobs": [
   {
+   "id": "gh:formlabs:8456705",
+   "company": "Formlabs",
+   "title": "Mechanical Engineer - Entry Level",
+   "location": "Somerville, MA; Somerville, MA, United States; Somerville, Massachusetts",
+   "metros": [
+    "Boston"
+   ],
+   "url": "https://careers.formlabs.com/job/8456705/apply/?gh_jid=8456705",
+   "posted": "2026-12-09T17:20:06Z",
+   "tags": [
+    "New grad"
+   ],
+   "source": "Formlabs",
+   "first_seen": "2026-12-09T17:30:39Z"
+  },
+  {
    "id": "gh:flyzipline:8222814003",
    "company": "Zipline",
    "title": "Product Design Engineer, New Products",
@@ -1019,7 +1035,7 @@
    "first_seen": "2026-12-08T20:17:00Z"
   },
   {
-   "id": "ashby:Fuse:88e71da9-ed7c-4f12-853d-c5ea899e6e5c",
+   "id": "ashby:fuse:88e71da9-ed7c-4f12-853d-c5ea899e6e5c",
    "company": "Fuse",
    "title": "Robotics \u0026 Automation Engineer",
    "location": "San Leandro, California",
@@ -1035,7 +1051,7 @@
    "first_seen": "2026-12-08T20:17:00Z"
   },
   {
-   "id": "ashby:fuse:88e71da9-ed7c-4f12-853d-c5ea899e6e5c",
+   "id": "ashby:Fuse:88e71da9-ed7c-4f12-853d-c5ea899e6e5c",
    "company": "Fuse",
    "title": "Robotics \u0026 Automation Engineer",
    "location": "San Leandro, California",
@@ -1189,22 +1205,6 @@
     "ME degree"
    ],
    "source": "Anduril",
-   "first_seen": "2026-12-07T16:22:18Z"
-  },
-  {
-   "id": "gh:formlabs:8241493",
-   "company": "Formlabs",
-   "title": "Mechanical Engineer - Entry Level",
-   "location": "Boston, MA; Somerville, MA, United States; Somerville, Massachusetts",
-   "metros": [
-    "Boston"
-   ],
-   "url": "https://careers.formlabs.com/job/8241493/apply/?gh_jid=8241493",
-   "posted": "2026-09-29T21:48:01Z",
-   "tags": [
-    "New grad"
-   ],
-   "source": "Formlabs",
    "first_seen": "2026-12-07T16:22:18Z"
   },
   {
