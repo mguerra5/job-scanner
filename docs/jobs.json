@@ -33,23 +33,6 @@
    "first_seen": "2026-12-08T20:03:35Z"
   },
   {
-   "id": "wd:ngc:R10257593",
-   "company": "Northrop Grumman",
-   "title": "2027 Associate Mechanical Engineer - Baltimore MD",
-   "location": "United States-Maryland-Baltimore",
-   "metros": [
-    "Washington DC"
-   ],
-   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Baltimore/XMLNAME-2027-Associate-Mechanical-Engineer---Baltimore-MD_R10257593",
-   "posted": "2026-12-08T00:00:00Z",
-   "posted_date_only": true,
-   "tags": [
-    "New grad"
-   ],
-   "source": "Northrop Grumman",
-   "first_seen": "2026-12-09T18:58:06Z"
-  },
-  {
    "id": "wd:ngc:R10257575",
    "company": "Northrop Grumman",
    "title": "2027 Associate Systems Engineer - Baltimore MD",
@@ -63,6 +46,23 @@
    "tags": [
     "New grad",
     "ME degree"
+   ],
+   "source": "Northrop Grumman",
+   "first_seen": "2026-12-09T18:58:06Z"
+  },
+  {
+   "id": "wd:ngc:R10257593",
+   "company": "Northrop Grumman",
+   "title": "2027 Associate Mechanical Engineer - Baltimore MD",
+   "location": "United States-Maryland-Baltimore",
+   "metros": [
+    "Washington DC"
+   ],
+   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Baltimore/XMLNAME-2027-Associate-Mechanical-Engineer---Baltimore-MD_R10257593",
+   "posted": "2026-12-08T00:00:00Z",
+   "posted_date_only": true,
+   "tags": [
+    "New grad"
    ],
    "source": "Northrop Grumman",
    "first_seen": "2026-12-09T18:58:06Z"
@@ -1774,22 +1774,6 @@
    ],
    "source": "Zipline",
    "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
-   "id": "gh:volantissemiconductorinc:4331551009",
-   "company": "Volantis Semiconductor, Inc.",
-   "title": "Mechanical Design Engineer",
-   "location": "Hybrid Remote/SF Bay Area/Austin/Boston; Remote",
-   "metros": [
-    "Bay Area",
-    "Boston",
-    "Austin"
-   ],
-   "url": "https://job-boards.greenhouse.io/volantissemiconductorinc/jobs/4331551009",
-   "posted": "2026-07-25T15:50:44Z",
-   "tags": [],
-   "source": "Volantis Semiconductor, Inc.",
-   "first_seen": "2026-12-08T20:17:00Z"
   },
   {
    "id": "gh:doordashusa:8082005",
