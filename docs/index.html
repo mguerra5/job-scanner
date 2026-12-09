@@ -72,8 +72,8 @@ const store = {
   get(k) { try { return localStorage.getItem(k); } catch { return null; } },
   set(k, v) { try { localStorage.setItem(k, v); } catch {} },
 };
-const lastVisit = store.get("lastVisit");
-store.set("lastVisit", new Date().toISOString());
+// new means found in the last 24 hours and not opened yet
+const isNew = j => !visited.has(j.id) && Date.now() - new Date(j.first_seen) < 86400000;
 let jobs = [], metro = store.get("metro") || "";
 let visited;
 try { visited = new Set(JSON.parse(store.get("visited")) || []); } catch { visited = new Set(); }
@@ -106,7 +106,7 @@ function render() {
     (!hide || !visited.has(j.id)) &&
     (!q || `${j.title} ${j.company} ${j.location}`.toLowerCase().includes(q)));
   document.getElementById("list").innerHTML = shown.length ? shown.map(j => {
-    const seen = visited.has(j.id), fresh = !seen && lastVisit && j.first_seen > lastVisit;
+    const seen = visited.has(j.id), fresh = isNew(j);
     return `<div class="job${fresh ? " fresh" : ""}${seen ? " visited" : ""}">
       <a href="${esc(j.url)}" target="_blank" rel="noopener" data-id="${esc(j.id)}">${esc(j.title)}</a>
       <div class="sub">${esc(j.company)} · ${esc(j.location)}</div>
@@ -171,9 +171,9 @@ Promise.all([
   visited = new Set([...visited].filter(id => ids.has(id)));
   store.set("visited", JSON.stringify([...visited]));
   jobs = data.jobs.sort((a, b) => (b.posted || "").localeCompare(a.posted || "") || b.first_seen.localeCompare(a.first_seen));
-  const fresh = lastVisit ? jobs.filter(j => j.first_seen > lastVisit).length : 0;
+  const fresh = jobs.filter(isNew).length;
   document.getElementById("meta").textContent =
-    `${jobs.length} jobs` + (fresh ? ` · ${fresh} new since your last visit` : "") +
+    `${jobs.length} jobs` + (fresh ? ` · ${fresh} new` : "") +
     (status ? ` · checked ${ago(status.checked)}` : "");
   buildChips();
   if (status) buildCompanies(status.sources);
