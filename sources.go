@@ -2,6 +2,7 @@ package main
 
 import (
 	"context"
+	"errors"
 	"fmt"
 	"html"
 	"net/url"
@@ -28,8 +29,10 @@ type raw struct {
 	Cached                       bool
 }
 
+// known is reusable classified jobs, prev is every job on the page last run
 type fetchCtx struct {
 	known    map[string]Job
+	prev     map[string]Job
 	rejected map[string]bool
 }
 
@@ -158,79 +161,74 @@ func ashby(ctx context.Context, s Source) ([]raw, error) {
 	return out, nil
 }
 
-// workday searches server side, then fetches details only for unseen candidates
+// workday lists newest first, so walk back through today and yesterday and filter here
 func workday(ctx context.Context, s Source, fc fetchCtx) ([]raw, error) {
 	base := fmt.Sprintf("https://%s/wday/cxs/%s/%s", s.Host, s.Tenant, s.Site)
 	type posting struct {
 		Title         string `json:"title"`
 		ExternalPath  string `json:"externalPath"`
 		LocationsText string `json:"locationsText"`
+		PostedOn      string `json:"postedOn"`
 	}
-	type page struct {
-		Total       int       `json:"total"`
-		JobPostings []posting `json:"jobPostings"`
-	}
-	const pageSize, maxPages = 20, 5
-	var (
-		mu       sync.Mutex
-		postings = map[string]posting{}
-		firstErr error
-		wg       sync.WaitGroup
-	)
-	search := func(q string, offset int) (page, error) {
-		var p page
-		err := postJSON(ctx, base+"/jobs", map[string]any{"appliedFacets": map[string]any{}, "limit": pageSize, "offset": offset, "searchText": q}, &p)
-		return p, err
-	}
-	collect := func(p page, err error) {
-		mu.Lock()
-		defer mu.Unlock()
-		if err != nil {
-			if firstErr == nil {
-				firstErr = err
-			}
-			return
+	const pageSize = 20
+	var postings []posting
+	total := 0
+	for off := 0; off == 0 || off < total; off += pageSize {
+		var p struct {
+			Total       int       `json:"total"`
+			JobPostings []posting `json:"jobPostings"`
 		}
+		if err := postJSON(ctx, base+"/jobs", map[string]any{"appliedFacets": map[string]any{}, "limit": pageSize, "offset": off, "searchText": ""}, &p); err != nil {
+			return nil, err
+		}
+		// only the first page reports the total
+		if off == 0 {
+			total = p.Total
+		}
+		older := len(p.JobPostings) == 0
 		for _, j := range p.JobPostings {
-			postings[j.ExternalPath] = j
+			if j.PostedOn == "Posted Today" || j.PostedOn == "Posted Yesterday" {
+				postings = append(postings, j)
+			} else {
+				older = true
+			}
 		}
-	}
-	for _, q := range []string{"mechanical engineer", "product design engineer", "design engineer"} {
-		wg.Add(1)
-		go func(q string) {
-			defer wg.Done()
-			first, err := search(q, 0)
-			collect(first, err)
-			if err != nil {
-				return
-			}
-			var pw sync.WaitGroup
-			for off := pageSize; off < first.Total && off < pageSize*maxPages; off += pageSize {
-				pw.Add(1)
-				go func(off int) {
-					defer pw.Done()
-					collect(search(q, off))
-				}(off)
-			}
-			pw.Wait()
-		}(q)
-	}
-	wg.Wait()
-	if len(postings) == 0 && firstErr != nil {
-		return nil, firstErr
+		if older {
+			break
+		}
 	}
 
-	var out []raw
-	for path, p := range postings {
-		id := fmt.Sprintf("wd:%s:%s", s.Tenant, path[strings.LastIndex(path, "_")+1:])
+	// candidate id -> detail path, new postings that pass the prefilter plus every job already on the page
+	paths := map[string]string{}
+	listed := map[string]bool{}
+	for _, p := range postings {
+		id := fmt.Sprintf("wd:%s:%s", s.Tenant, p.ExternalPath[strings.LastIndex(p.ExternalPath, "_")+1:])
+		listed[id] = true
 		loc := p.LocationsText
 		if fc.rejected[id] || titleExcluded(p.Title) || (!strings.Contains(loc, "Locations") && len(metros([]string{loc})) == 0) {
 			continue
 		}
-		if k, ok := fc.known[id]; ok {
-			mu.Lock()
-			out = append(out, raw{ID: id, Title: k.Title, Locations: strings.Split(k.Location, "; "), URL: k.URL, Posted: k.Posted, Tags: k.Tags, Cached: true})
-			mu.Unlock()
+		paths[id] = p.ExternalPath
+	}
+	prefix := "wd:" + s.Tenant + ":"
+	for id, k := range fc.prev {
+		if i := strings.Index(k.URL, "/job/"); strings.HasPrefix(id, prefix) && i >= 0 {
+			paths[id] = k.URL[i:]
+		}
+	}
+
+	var (
+		mu  sync.Mutex
+		wg  sync.WaitGroup
+		out []raw
+	)
+	cached := func(k Job) raw {
+		return raw{ID: k.ID, Title: k.Title, Locations: strings.Split(k.Location, "; "), URL: k.URL, Posted: k.Posted, Tags: k.Tags, Cached: true}
+	}
+	for id, path := range paths {
+		// listed and already classified, no detail call needed
+		if k, ok := fc.known[id]; ok && listed[id] {
+			out = append(out, cached(k))
 			continue
 		}
 		wg.Add(1)
@@ -246,17 +244,23 @@ func workday(ctx context.Context, s Source, fc fetchCtx) ([]raw, error) {
 					ExternalURL         string   `json:"externalUrl"`
 				} `json:"jobPostingInfo"`
 			}
-			if err := getJSON(ctx, base+path, &d); err != nil {
+			err := getJSON(ctx, base+path, &d)
+			mu.Lock()
+			defer mu.Unlock()
+			if err != nil || d.Info.Title == "" {
+				// keep a page job unless workday says it's gone
+				var he httpError
+				if k, ok := fc.prev[id]; ok && err != nil && !(errors.As(err, &he) && (he.code == 404 || he.code == 410)) {
+					out = append(out, cached(k))
+				}
 				return
 			}
 			u := d.Info.ExternalURL
 			if u == "" {
 				u = fmt.Sprintf("https://%s/en-US/%s%s", s.Host, s.Site, path)
 			}
-			mu.Lock()
 			out = append(out, raw{ID: id, Title: d.Info.Title, Locations: append([]string{d.Info.Location}, d.Info.AdditionalLocations...),
 				URL: u, Posted: d.Info.StartDate, Desc: plain(d.Info.JobDescription)})
-			mu.Unlock()
 		}(id, path)
 	}
 	wg.Wait()

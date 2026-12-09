@@ -7,7 +7,7 @@ Every HTTP call runs in its own goroutine, and every call goes through `do()` in
 Three layers:
 
 1. `main.go` starts one goroutine per source and collects results on a channel. Filtering, dedupe and writing happen on the main goroutine, so they need no locks.
-2. Inside a fetcher, each extra call gets its own goroutine: Workday search pages (page 0 first because it reports the total, then the rest in parallel), detail fetches, iCIMS pages. Shared results are guarded by a mutex.
+2. Inside a fetcher, each extra call gets its own goroutine: detail fetches and iCIMS pages. Workday list pages are fetched one after another, since each page decides whether to read the next. Shared results are guarded by a mutex.
 3. `limiter` caps in-flight requests per host (a buffered channel used as a semaphore) and spaces out request starts by reserving the next start time under a mutex.
 
 ## Limits

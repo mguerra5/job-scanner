@@ -83,7 +83,7 @@ func main() {
 	}
 	results := make(chan result)
 	var wg sync.WaitGroup
-	fc := fetchCtx{known: cached, rejected: rejected}
+	fc := fetchCtx{known: cached, prev: known, rejected: rejected}
 	for _, s := range sources {
 		wg.Add(1)
 		go func(s Source) {
