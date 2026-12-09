@@ -406,22 +406,6 @@
    "first_seen": "2026-12-08T20:17:00Z"
   },
   {
-   "id": "sr:CityAndCountyOfSanFrancisco1:3743990017080046",
-   "company": "City and County of San Francisco",
-   "title": "Junior Engineer (Mechanical) [5201] - Citywide (Eligible List ID # C00499)",
-   "location": "San Francisco, CA; San Francisco, CA, United States",
-   "metros": [
-    "Bay Area"
-   ],
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017080046",
-   "posted": "2026-11-25T02:29:32Z",
-   "tags": [
-    "ME degree"
-   ],
-   "source": "City and County of San Francisco",
-   "first_seen": "2026-12-08T20:17:00Z"
-  },
-  {
    "id": "ashby:skydio:ba62805c-ebe7-4b99-85af-f58c807b4dd1",
    "company": "Skydio",
    "title": "Product Design Engineer (Early Career)",
@@ -1035,7 +1019,7 @@
    "first_seen": "2026-12-08T20:17:00Z"
   },
   {
-   "id": "ashby:Fuse:88e71da9-ed7c-4f12-853d-c5ea899e6e5c",
+   "id": "ashby:fuse:88e71da9-ed7c-4f12-853d-c5ea899e6e5c",
    "company": "Fuse",
    "title": "Robotics \u0026 Automation Engineer",
    "location": "San Leandro, California",
@@ -1051,7 +1035,7 @@
    "first_seen": "2026-12-08T20:17:00Z"
   },
   {
-   "id": "ashby:fuse:88e71da9-ed7c-4f12-853d-c5ea899e6e5c",
+   "id": "ashby:Fuse:88e71da9-ed7c-4f12-853d-c5ea899e6e5c",
    "company": "Fuse",
    "title": "Robotics \u0026 Automation Engineer",
    "location": "San Leandro, California",
