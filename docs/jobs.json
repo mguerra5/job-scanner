@@ -1741,22 +1741,6 @@
    "first_seen": "2026-12-08T20:17:00Z"
   },
   {
-   "id": "ashby:human-computer-lab:9f58816d-e4b0-4208-aef0-fd7b81cc3dda",
-   "company": "Human Computer Lab",
-   "title": "Supply Chain Engineer",
-   "location": "San Francisco",
-   "metros": [
-    "Bay Area"
-   ],
-   "url": "https://jobs.ashbyhq.com/human-computer-lab/9f58816d-e4b0-4208-aef0-fd7b81cc3dda",
-   "posted": "2026-07-31T20:05:57Z",
-   "tags": [
-    "ME degree"
-   ],
-   "source": "Human Computer Lab",
-   "first_seen": "2026-12-08T20:17:00Z"
-  },
-  {
    "id": "gh:psiquantum:7821951003",
    "company": "PsiQuantum",
    "title": "Cryostat Equipment Engineer",
@@ -2031,22 +2015,6 @@
    ],
    "source": "Fictiv",
    "first_seen": "2026-12-07T06:12:34Z"
-  },
-  {
-   "id": "ashby:human-computer-lab:35dc7ad1-91af-4778-849d-66e159717273",
-   "company": "Human Computer Lab",
-   "title": "Controls Engineer",
-   "location": "San Francisco; Toronto",
-   "metros": [
-    "Bay Area"
-   ],
-   "url": "https://jobs.ashbyhq.com/human-computer-lab/35dc7ad1-91af-4778-849d-66e159717273",
-   "posted": "2026-04-24T20:52:58Z",
-   "tags": [
-    "ME degree"
-   ],
-   "source": "Human Computer Lab",
-   "first_seen": "2026-12-08T20:17:00Z"
   },
   {
    "id": "ashby:medraai:171c1758-4a70-471c-8372-b27dbae52f4a",
