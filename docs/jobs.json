@@ -1,6 +1,36 @@
 {
  "jobs": [
   {
+   "id": "wd:ngc:R10263604",
+   "company": "Northrop Grumman",
+   "title": "Precision Electromechanical Assembler 1",
+   "location": "United States-Illinois-Rolling Meadows",
+   "metros": [
+    "Chicago"
+   ],
+   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/Precision-Electromechanical-Assembler-1_R10263604",
+   "posted": "2026-12-10T21:00:37Z",
+   "posted_date_only": true,
+   "tags": [],
+   "source": "Northrop Grumman",
+   "first_seen": "2026-12-10T21:00:37Z"
+  },
+  {
+   "id": "wd:globalhr:01894322",
+   "company": "RTX",
+   "title": "Mechanical Assembler I - 1st Shift",
+   "location": "US-OR-WILSONVILLE-594 ~ 27300 SW Parkway Ave ~ BLDG 594",
+   "metros": [
+    "Portland"
+   ],
+   "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-OR-WILSONVILLE-594--27300-SW-Parkway-Ave--BLDG-594/Mechanical-Assembler-I---1st-Shift_01894322",
+   "posted": "2026-12-10T21:00:37Z",
+   "posted_date_only": true,
+   "tags": [],
+   "source": "RTX",
+   "first_seen": "2026-12-10T21:00:37Z"
+  },
+  {
    "id": "sr:CityAndCountyOfSanFrancisco1:3743990017357336",
    "company": "City and County of San Francisco",
    "title": "Junior Engineer (Mechanical) [5201] - Citywide (Eligible List ID # C00499)",
