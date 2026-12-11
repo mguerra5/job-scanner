@@ -1,20 +1,6 @@
 {
  "jobs": [
   {
-   "id": "wd:globalhr:01894322",
-   "company": "RTX",
-   "title": "Mechanical Assembler I - 1st Shift",
-   "location": "US-OR-WILSONVILLE-594 ~ 27300 SW Parkway Ave ~ BLDG 594",
-   "metros": [
-    "Portland"
-   ],
-   "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-OR-WILSONVILLE-594--27300-SW-Parkway-Ave--BLDG-594/Mechanical-Assembler-I---1st-Shift_01894322",
-   "posted": "2026-12-10T21:00:37Z",
-   "tags": [],
-   "source": "RTX",
-   "first_seen": "2026-12-10T21:00:37Z"
-  },
-  {
    "id": "wd:ngc:R10263604",
    "company": "Northrop Grumman",
    "title": "Precision Electromechanical Assembler 1",
@@ -26,6 +12,20 @@
    "posted": "2026-12-10T21:00:37Z",
    "tags": [],
    "source": "Northrop Grumman",
+   "first_seen": "2026-12-10T21:00:37Z"
+  },
+  {
+   "id": "wd:globalhr:01894322",
+   "company": "RTX",
+   "title": "Mechanical Assembler I - 1st Shift",
+   "location": "US-OR-WILSONVILLE-594 ~ 27300 SW Parkway Ave ~ BLDG 594",
+   "metros": [
+    "Portland"
+   ],
+   "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-OR-WILSONVILLE-594--27300-SW-Parkway-Ave--BLDG-594/Mechanical-Assembler-I---1st-Shift_01894322",
+   "posted": "2026-12-10T21:00:37Z",
+   "tags": [],
+   "source": "RTX",
    "first_seen": "2026-12-10T21:00:37Z"
   },
   {
@@ -64,7 +64,7 @@
    "id": "wd:globalhr:01889283",
    "company": "RTX",
    "title": "Hardware Engineer I",
-   "location": "US-RI-MIDDLETOWN-201 ~ 127 John Clarke Rd ~ BBN MIDDLETOWN, Ste 3; US-MA-CAMBRIDGE-BBN01 ~ 10 \u0026 50 Moulton St ~ MOULTON",
+   "location": "US-RI-MIDDLETOWN-201 ~ 127 John Clarke Rd ~ BBN MIDDLETOWN, Ste 3; US-MA-CAMBRIDGE-BBN01 ~ 10 \u0026 50 Moulton St ~ MOULTON ",
    "metros": [
     "Boston"
    ],
