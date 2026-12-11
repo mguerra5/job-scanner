@@ -1,20 +1,6 @@
 {
  "jobs": [
   {
-   "id": "wd:ngc:R10263604",
-   "company": "Northrop Grumman",
-   "title": "Precision Electromechanical Assembler 1",
-   "location": "United States-Illinois-Rolling Meadows",
-   "metros": [
-    "Chicago"
-   ],
-   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/Precision-Electromechanical-Assembler-1_R10263604",
-   "posted": "2026-12-10T21:00:37Z",
-   "tags": [],
-   "source": "Northrop Grumman",
-   "first_seen": "2026-12-10T21:00:37Z"
-  },
-  {
    "id": "wd:globalhr:01894322",
    "company": "RTX",
    "title": "Mechanical Assembler I - 1st Shift",
@@ -26,6 +12,20 @@
    "posted": "2026-12-10T21:00:37Z",
    "tags": [],
    "source": "RTX",
+   "first_seen": "2026-12-10T21:00:37Z"
+  },
+  {
+   "id": "wd:ngc:R10263604",
+   "company": "Northrop Grumman",
+   "title": "Precision Electromechanical Assembler 1",
+   "location": "United States-Illinois-Rolling Meadows",
+   "metros": [
+    "Chicago"
+   ],
+   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/Precision-Electromechanical-Assembler-1_R10263604",
+   "posted": "2026-12-10T21:00:37Z",
+   "tags": [],
+   "source": "Northrop Grumman",
    "first_seen": "2026-12-10T21:00:37Z"
   },
   {
@@ -1189,23 +1189,6 @@
    "posted": "2026-10-08T16:22:49Z",
    "tags": [],
    "source": "Queueinc",
-   "first_seen": "2026-12-08T20:17:00Z"
-  },
-  {
-   "id": "gh:altentechnologyusa:5252654007",
-   "company": "ALTEN Technology USA",
-   "title": "ECU MCAD Engineer",
-   "location": "Palo Alto, California; Irvine, California, United States; Irvine, CA",
-   "metros": [
-    "Bay Area",
-    "Los Angeles"
-   ],
-   "url": "https://job-boards.greenhouse.io/altentechnologyusa/jobs/5252654007",
-   "posted": "2026-10-07T18:59:33Z",
-   "tags": [
-    "ME degree"
-   ],
-   "source": "ALTEN Technology USA",
    "first_seen": "2026-12-08T20:17:00Z"
   },
   {
