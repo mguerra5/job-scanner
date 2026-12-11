@@ -1,6 +1,40 @@
 {
  "jobs": [
   {
+   "id": "gh:cssmerge:8980511002",
+   "company": "ATOMS Careers page",
+   "title": "Mechanical Engineer - New Grad",
+   "location": "San Francisco, CA; San Francisco, California, United States; San Francisco",
+   "metros": [
+    "Bay Area"
+   ],
+   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980511002",
+   "posted": "2026-12-11T18:57:57Z",
+   "tags": [
+    "New grad",
+    "ME degree"
+   ],
+   "source": "ATOMS Careers page",
+   "first_seen": "2026-12-11T19:00:38Z"
+  },
+  {
+   "id": "gh:atoms:8980510002",
+   "company": "Atoms",
+   "title": "Mechanical Engineer - New Grad",
+   "location": "San Francisco, CA; San Francisco, California, United States; San Francisco",
+   "metros": [
+    "Bay Area"
+   ],
+   "url": "https://job-boards.greenhouse.io/atoms/jobs/8980510002",
+   "posted": "2026-12-11T18:57:55Z",
+   "tags": [
+    "New grad",
+    "ME degree"
+   ],
+   "source": "Atoms",
+   "first_seen": "2026-12-11T19:00:38Z"
+  },
+  {
    "id": "gh:andurilindustries:5324370007",
    "company": "Anduril",
    "title": "Mechanical Engineer, Roadrunner",
