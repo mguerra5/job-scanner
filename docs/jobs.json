@@ -1,6 +1,22 @@
 {
  "jobs": [
   {
+   "id": "gh:andurilindustries:5324370007",
+   "company": "Anduril",
+   "title": "Mechanical Engineer, Roadrunner",
+   "location": "Costa Mesa, California, United States; Costa Mesa, CA (OC-00)",
+   "metros": [
+    "Los Angeles"
+   ],
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5324370007?gh_jid=5324370007",
+   "posted": "2026-12-11T14:19:46Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Anduril",
+   "first_seen": "2026-12-11T14:30:36Z"
+  },
+  {
    "id": "wd:ngc:R10263604",
    "company": "Northrop Grumman",
    "title": "Precision Electromechanical Assembler 1",
