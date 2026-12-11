@@ -17,20 +17,6 @@
    "first_seen": "2026-12-11T14:30:36Z"
   },
   {
-   "id": "wd:globalhr:01894322",
-   "company": "RTX",
-   "title": "Mechanical Assembler I - 1st Shift",
-   "location": "US-OR-WILSONVILLE-594 ~ 27300 SW Parkway Ave ~ BLDG 594",
-   "metros": [
-    "Portland"
-   ],
-   "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-OR-WILSONVILLE-594--27300-SW-Parkway-Ave--BLDG-594/Mechanical-Assembler-I---1st-Shift_01894322",
-   "posted": "2026-12-10T21:00:37Z",
-   "tags": [],
-   "source": "RTX",
-   "first_seen": "2026-12-10T21:00:37Z"
-  },
-  {
    "id": "wd:ngc:R10263604",
    "company": "Northrop Grumman",
    "title": "Precision Electromechanical Assembler 1",
@@ -42,6 +28,20 @@
    "posted": "2026-12-10T21:00:37Z",
    "tags": [],
    "source": "Northrop Grumman",
+   "first_seen": "2026-12-10T21:00:37Z"
+  },
+  {
+   "id": "wd:globalhr:01894322",
+   "company": "RTX",
+   "title": "Mechanical Assembler I - 1st Shift",
+   "location": "US-OR-WILSONVILLE-594 ~ 27300 SW Parkway Ave ~ BLDG 594",
+   "metros": [
+    "Portland"
+   ],
+   "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-OR-WILSONVILLE-594--27300-SW-Parkway-Ave--BLDG-594/Mechanical-Assembler-I---1st-Shift_01894322",
+   "posted": "2026-12-10T21:00:37Z",
+   "tags": [],
+   "source": "RTX",
    "first_seen": "2026-12-10T21:00:37Z"
   },
   {
@@ -176,22 +176,6 @@
    ],
    "source": "Anduril",
    "first_seen": "2026-12-08T04:39:52Z"
-  },
-  {
-   "id": "sr:Intuitive:744000165808463",
-   "company": "Intuitive",
-   "title": "Mechanical Engineer",
-   "location": "Sunnyvale, CA; Sunnyvale, CA, United States",
-   "metros": [
-    "Bay Area"
-   ],
-   "url": "https://jobs.smartrecruiters.com/Intuitive/744000165808463",
-   "posted": "2026-12-07T17:30:32Z",
-   "tags": [
-    "ME degree"
-   ],
-   "source": "Intuitive",
-   "first_seen": "2026-12-08T20:17:00Z"
   },
   {
    "id": "ashby:astro-mechanica:ae3bd675-ad9d-4980-a1f5-56c3f1a6448a",
