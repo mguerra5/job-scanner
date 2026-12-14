@@ -1386,22 +1386,6 @@
    "first_seen": "2026-12-07T06:12:34Z"
   },
   {
-   "id": "ashby:applied:932de549-2882-4c0d-aeca-b4a8ef5f1f41",
-   "company": "Applied",
-   "title": "Robot Infrastructure Engineer - Collection Tooling",
-   "location": "Sunnyvale",
-   "metros": [
-    "Bay Area"
-   ],
-   "url": "https://jobs.ashbyhq.com/applied/932de549-2882-4c0d-aeca-b4a8ef5f1f41",
-   "posted": "2026-09-21T15:19:59Z",
-   "tags": [
-    "ME degree"
-   ],
-   "source": "Applied",
-   "first_seen": "2026-12-08T20:17:00Z"
-  },
-  {
    "id": "ashby:cerebras:04ce4198-d9b6-4aae-ad11-97708033f94a",
    "company": "Cerebras",
    "title": "Supplier Quality Engineer - New Grad",
