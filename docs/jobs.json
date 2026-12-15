@@ -1,6 +1,22 @@
 {
  "jobs": [
   {
+   "id": "gh:altentechnologyusa:5327839007",
+   "company": "ALTEN Technology USA",
+   "title": "Project Engineer",
+   "location": "Mandeville, Louisiana, United States; Westminster, Colorado, United States; Westminster, CO",
+   "metros": [
+    "Denver"
+   ],
+   "url": "https://job-boards.greenhouse.io/altentechnologyusa/jobs/5327839007",
+   "posted": "2026-12-15T21:26:43Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "ALTEN Technology USA",
+   "first_seen": "2026-12-15T21:30:37Z"
+  },
+  {
    "id": "sr:LLNL:3743990017466746",
    "company": "LLNL",
    "title": "Mechanical - Structural Analyst",
