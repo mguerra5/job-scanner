@@ -1,6 +1,20 @@
 {
  "jobs": [
   {
+   "id": "sr:AristaNetworks:744000167526259",
+   "company": "Arista Networks",
+   "title": "Mechanical NPI Engineer",
+   "location": "Santa Clara, CA; Santa Clara, CA, United States",
+   "metros": [
+    "Bay Area"
+   ],
+   "url": "https://jobs.smartrecruiters.com/AristaNetworks/744000167526259",
+   "posted": "2026-12-16T21:36:22Z",
+   "tags": [],
+   "source": "Arista Networks",
+   "first_seen": "2026-12-16T21:45:32Z"
+  },
+  {
    "id": "wd:boeing:JR2026531340-1",
    "company": "Boeing",
    "title": "Mission Operations Engineer (Entry-Level or Associate) - Millennium Space Systems",
@@ -1493,20 +1507,6 @@
     "ME degree"
    ],
    "source": "Cerebras",
-   "first_seen": "2026-12-08T20:17:00Z"
-  },
-  {
-   "id": "sr:AristaNetworks:744000149449190",
-   "company": "Arista Networks",
-   "title": "Mechanical NPI Engineer",
-   "location": "Santa Clara, CA; Santa Clara, CA, United States",
-   "metros": [
-    "Bay Area"
-   ],
-   "url": "https://jobs.smartrecruiters.com/AristaNetworks/744000149449190",
-   "posted": "2026-09-14T21:41:51Z",
-   "tags": [],
-   "source": "Arista Networks",
    "first_seen": "2026-12-08T20:17:00Z"
   },
   {
