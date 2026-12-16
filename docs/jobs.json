@@ -10,7 +10,6 @@
    ],
    "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---El-Segundo-CA/Mission-Operations-Engineer--Entry-Level-or-Associate----Millennium-Space-Systems_JR2026531340-1",
    "posted": "2026-12-16T18:30:37Z",
-   "posted_date_only": true,
    "tags": [
     "New grad",
     "ME degree"
@@ -163,20 +162,6 @@
    "first_seen": "2026-12-11T14:30:36Z"
   },
   {
-   "id": "wd:ngc:R10263604",
-   "company": "Northrop Grumman",
-   "title": "Precision Electromechanical Assembler 1",
-   "location": "United States-Illinois-Rolling Meadows",
-   "metros": [
-    "Chicago"
-   ],
-   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/Precision-Electromechanical-Assembler-1_R10263604",
-   "posted": "2026-12-10T21:00:37Z",
-   "tags": [],
-   "source": "Northrop Grumman",
-   "first_seen": "2026-12-10T21:00:37Z"
-  },
-  {
    "id": "wd:globalhr:01894322",
    "company": "RTX",
    "title": "Mechanical Assembler I - 1st Shift",
@@ -189,6 +174,20 @@
    "posted_date_only": true,
    "tags": [],
    "source": "RTX",
+   "first_seen": "2026-12-10T21:00:37Z"
+  },
+  {
+   "id": "wd:ngc:R10263604",
+   "company": "Northrop Grumman",
+   "title": "Precision Electromechanical Assembler 1",
+   "location": "United States-Illinois-Rolling Meadows",
+   "metros": [
+    "Chicago"
+   ],
+   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/Precision-Electromechanical-Assembler-1_R10263604",
+   "posted": "2026-12-10T21:00:37Z",
+   "tags": [],
+   "source": "Northrop Grumman",
    "first_seen": "2026-12-10T21:00:37Z"
   },
   {
