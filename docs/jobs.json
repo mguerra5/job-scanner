@@ -176,6 +176,20 @@
    "first_seen": "2026-12-11T14:30:36Z"
   },
   {
+   "id": "wd:ngc:R10263604",
+   "company": "Northrop Grumman",
+   "title": "Precision Electromechanical Assembler 1",
+   "location": "United States-Illinois-Rolling Meadows",
+   "metros": [
+    "Chicago"
+   ],
+   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/Precision-Electromechanical-Assembler-1_R10263604",
+   "posted": "2026-12-10T21:00:37Z",
+   "tags": [],
+   "source": "Northrop Grumman",
+   "first_seen": "2026-12-10T21:00:37Z"
+  },
+  {
    "id": "wd:globalhr:01894322",
    "company": "RTX",
    "title": "Mechanical Assembler I - 1st Shift",
@@ -188,20 +202,6 @@
    "posted_date_only": true,
    "tags": [],
    "source": "RTX",
-   "first_seen": "2026-12-10T21:00:37Z"
-  },
-  {
-   "id": "wd:ngc:R10263604",
-   "company": "Northrop Grumman",
-   "title": "Precision Electromechanical Assembler 1",
-   "location": "United States-Illinois-Rolling Meadows",
-   "metros": [
-    "Chicago"
-   ],
-   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/Precision-Electromechanical-Assembler-1_R10263604",
-   "posted": "2026-12-10T21:00:37Z",
-   "tags": [],
-   "source": "Northrop Grumman",
    "first_seen": "2026-12-10T21:00:37Z"
   },
   {
@@ -2099,36 +2099,6 @@
     "ME degree"
    ],
    "source": "Medraai",
-   "first_seen": "2026-12-08T20:17:00Z"
-  },
-  {
-   "id": "ashby:Ridealso:8e7c4671-6858-4666-9e93-1fb74de8c4e0",
-   "company": "Ridealso",
-   "title": "Mechanical Engineer, Structures",
-   "location": "Palo Alto",
-   "metros": [
-    "Bay Area"
-   ],
-   "url": "https://jobs.ashbyhq.com/Ridealso/8e7c4671-6858-4666-9e93-1fb74de8c4e0",
-   "posted": "2026-02-25T01:22:11Z",
-   "tags": [],
-   "source": "Ridealso",
-   "first_seen": "2026-12-08T20:17:00Z"
-  },
-  {
-   "id": "ashby:Ridealso:b02e48bb-6e60-42b6-8ca2-c8ead774e1a8",
-   "company": "Ridealso",
-   "title": "Hardware Test and Validation Engineer - Battery",
-   "location": "Palo Alto",
-   "metros": [
-    "Bay Area"
-   ],
-   "url": "https://jobs.ashbyhq.com/Ridealso/b02e48bb-6e60-42b6-8ca2-c8ead774e1a8",
-   "posted": "2026-02-13T18:27:08Z",
-   "tags": [
-    "ME degree"
-   ],
-   "source": "Ridealso",
    "first_seen": "2026-12-08T20:17:00Z"
   },
   {
