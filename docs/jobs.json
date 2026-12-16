@@ -1,6 +1,22 @@
 {
  "jobs": [
   {
+   "id": "sr:WesternDigital:744000167473678",
+   "company": "Western Digital",
+   "title": "Photo Equipment Engineering",
+   "location": "San Jose, CA; San Jose, CA, United States",
+   "metros": [
+    "Bay Area"
+   ],
+   "url": "https://jobs.smartrecruiters.com/WesternDigital/744000167473678",
+   "posted": "2026-12-16T16:33:47Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Western Digital",
+   "first_seen": "2026-12-16T16:45:35Z"
+  },
+  {
    "id": "gh:andurilindustries:5322099007",
    "company": "Anduril",
    "title": "Integration \u0026 Test Engineer, Mechanical",
@@ -1915,22 +1931,6 @@
    ],
    "source": "Zipline",
    "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
-   "id": "sr:WesternDigital:744000138197979",
-   "company": "Western Digital",
-   "title": "Photo Equipment Engineering",
-   "location": "San Jose, CA; San Jose, CA, United States",
-   "metros": [
-    "Bay Area"
-   ],
-   "url": "https://jobs.smartrecruiters.com/WesternDigital/744000138197979",
-   "posted": "2026-07-16T21:14:15Z",
-   "tags": [
-    "ME degree"
-   ],
-   "source": "Western Digital",
-   "first_seen": "2026-12-08T20:17:00Z"
   },
   {
    "id": "sr:AristaNetworks:744000136188839",
