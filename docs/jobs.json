@@ -1,6 +1,24 @@
 {
  "jobs": [
   {
+   "id": "wd:boeing:JR2026531340-1",
+   "company": "Boeing",
+   "title": "Mission Operations Engineer (Entry-Level or Associate) - Millennium Space Systems",
+   "location": "USA - El Segundo, CA",
+   "metros": [
+    "Los Angeles"
+   ],
+   "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---El-Segundo-CA/Mission-Operations-Engineer--Entry-Level-or-Associate----Millennium-Space-Systems_JR2026531340-1",
+   "posted": "2026-12-16T18:30:37Z",
+   "posted_date_only": true,
+   "tags": [
+    "New grad",
+    "ME degree"
+   ],
+   "source": "Boeing",
+   "first_seen": "2026-12-16T18:30:37Z"
+  },
+  {
    "id": "sr:WesternDigital:744000167473678",
    "company": "Western Digital",
    "title": "Photo Equipment Engineering",
