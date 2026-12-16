@@ -1727,6 +1727,7 @@
   "wd:ngc:R10264270",
   "wd:ngc:R10264351",
   "wd:ngc:R10264418",
+  "wd:ngc:R10264463-1",
   "wd:nvidia:JR2014178",
   "wd:nvidia:JR2015211",
   "wd:nvidia:JR2015363",
@@ -1764,7 +1765,8 @@
   "wd:stryker:R579123-1",
   "wd:stryker:R579483",
   "wd:stryker:R579587",
-  "wd:stryker:R579746"
+  "wd:stryker:R579746",
+  "wd:stryker:R579770"
  ],
  "filter_version": 7
 }
