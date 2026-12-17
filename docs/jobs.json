@@ -1,6 +1,24 @@
 {
  "jobs": [
   {
+   "id": "wd:dexcom:JR122374-2",
+   "company": "Dexcom",
+   "title": "Process Development Engineer 1",
+   "location": "San Diego, California",
+   "metros": [
+    "San Diego"
+   ],
+   "url": "https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/San-Diego-California/Process-Development-Engineer-1_JR122374-2",
+   "posted": "2026-12-17T21:15:29Z",
+   "posted_date_only": true,
+   "tags": [
+    "New grad",
+    "ME degree"
+   ],
+   "source": "Dexcom",
+   "first_seen": "2026-12-17T21:15:29Z"
+  },
+  {
    "id": "gh:altentechnologyusa:5329518007",
    "company": "ALTEN Technology USA",
    "title": "Chassis Engineer, Actuators",
