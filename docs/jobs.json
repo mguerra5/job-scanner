@@ -1,6 +1,23 @@
 {
  "jobs": [
   {
+   "id": "gh:altentechnologyusa:5329518007",
+   "company": "ALTEN Technology USA",
+   "title": "Chassis Engineer, Actuators",
+   "location": "Foster City, California, United States; Irvine, California, United States; Irvine, CA",
+   "metros": [
+    "Bay Area",
+    "Los Angeles"
+   ],
+   "url": "https://job-boards.greenhouse.io/altentechnologyusa/jobs/5329518007",
+   "posted": "2026-12-16T23:55:38Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "ALTEN Technology USA",
+   "first_seen": "2026-12-17T00:00:39Z"
+  },
+  {
    "id": "sr:AristaNetworks:744000167526259",
    "company": "Arista Networks",
    "title": "Mechanical NPI Engineer",
