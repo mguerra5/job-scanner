@@ -1863,7 +1863,8 @@
   "wd:stryker:R579483",
   "wd:stryker:R579587",
   "wd:stryker:R579746",
-  "wd:stryker:R579770"
+  "wd:stryker:R579770",
+  "wd:stryker:R579869"
  ],
  "filter_version": 7
 }
