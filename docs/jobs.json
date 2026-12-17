@@ -193,20 +193,6 @@
    "first_seen": "2026-12-11T14:30:36Z"
   },
   {
-   "id": "wd:ngc:R10263604",
-   "company": "Northrop Grumman",
-   "title": "Precision Electromechanical Assembler 1",
-   "location": "United States-Illinois-Rolling Meadows",
-   "metros": [
-    "Chicago"
-   ],
-   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/Precision-Electromechanical-Assembler-1_R10263604",
-   "posted": "2026-12-10T21:00:37Z",
-   "tags": [],
-   "source": "Northrop Grumman",
-   "first_seen": "2026-12-10T21:00:37Z"
-  },
-  {
    "id": "wd:globalhr:01894322",
    "company": "RTX",
    "title": "Mechanical Assembler I - 1st Shift",
@@ -219,6 +205,20 @@
    "posted_date_only": true,
    "tags": [],
    "source": "RTX",
+   "first_seen": "2026-12-10T21:00:37Z"
+  },
+  {
+   "id": "wd:ngc:R10263604",
+   "company": "Northrop Grumman",
+   "title": "Precision Electromechanical Assembler 1",
+   "location": "United States-Illinois-Rolling Meadows",
+   "metros": [
+    "Chicago"
+   ],
+   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/Precision-Electromechanical-Assembler-1_R10263604",
+   "posted": "2026-12-10T21:00:37Z",
+   "tags": [],
+   "source": "Northrop Grumman",
    "first_seen": "2026-12-10T21:00:37Z"
   },
   {
@@ -897,7 +897,7 @@
    "metros": [
     "Bay Area"
    ],
-   "url": "https://www.psiquantum.com/apply?gh_jid=8200573003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=8200573003",
    "posted": "2026-11-10T17:35:49Z",
    "tags": [],
    "source": "PsiQuantum",
@@ -1799,7 +1799,7 @@
    "metros": [
     "Bay Area"
    ],
-   "url": "https://www.psiquantum.com/apply?gh_jid=7821951003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7821951003",
    "posted": "2026-07-30T16:22:13Z",
    "tags": [
     "ME degree"
@@ -2043,7 +2043,7 @@
    "metros": [
     "Bay Area"
    ],
-   "url": "https://www.psiquantum.com/apply?gh_jid=7603137003",
+   "url": "https://www.psiquantum.com/open-roles?gh_jid=7603137003",
    "posted": "2026-01-26T17:14:28Z",
    "tags": [
     "ME degree"
