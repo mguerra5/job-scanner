@@ -1562,22 +1562,6 @@
    "first_seen": "2026-12-08T20:17:00Z"
   },
   {
-   "id": "ashby:1x:1932c050-c00f-434a-85a4-3076ec613ac4",
-   "company": "1X",
-   "title": "Test Engineer",
-   "location": "San Carlos, CA",
-   "metros": [
-    "Bay Area"
-   ],
-   "url": "https://jobs.ashbyhq.com/1x/1932c050-c00f-434a-85a4-3076ec613ac4",
-   "posted": "2026-09-02T21:47:14Z",
-   "tags": [
-    "ME degree"
-   ],
-   "source": "1X",
-   "first_seen": "2026-12-07T05:23:45Z"
-  },
-  {
    "id": "ashby:unlimitedindustries:f9a8d2e3-79a8-464b-9e1d-77aa649c38bd",
    "company": "Unlimitedindustries",
    "title": "Hardware Engineer (Mechanical, Electrical, Mechatronics, Robotics, Aerospace, or similar)",
