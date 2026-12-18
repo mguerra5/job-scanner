@@ -1448,23 +1448,6 @@
    "first_seen": "2026-12-07T06:12:34Z"
   },
   {
-   "id": "ashby:cerebras:04ce4198-d9b6-4aae-ad11-97708033f94a",
-   "company": "Cerebras",
-   "title": "Supplier Quality Engineer - New Grad",
-   "location": "Sunnyvale, CA",
-   "metros": [
-    "Bay Area"
-   ],
-   "url": "https://jobs.ashbyhq.com/cerebras/04ce4198-d9b6-4aae-ad11-97708033f94a",
-   "posted": "2026-09-18T16:27:48Z",
-   "tags": [
-    "New grad",
-    "ME degree"
-   ],
-   "source": "Cerebras",
-   "first_seen": "2026-12-08T20:17:00Z"
-  },
-  {
    "id": "ashby:openai:2b87bb06-ba33-4cab-b950-0df12ca85dcf",
    "company": "Openai",
    "title": "Mechanical Engineer, Dynamometer and Actuator Testing Infrastructure",
