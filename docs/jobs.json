@@ -1,6 +1,23 @@
 {
  "jobs": [
   {
+   "id": "gh:oklo:6239711004",
+   "company": "Oklo",
+   "title": "Fuel Fabrication Structural Engineer I",
+   "location": "Santa Clara, CA or Remote; Any location",
+   "metros": [
+    "Bay Area"
+   ],
+   "url": "https://job-boards.greenhouse.io/oklo/jobs/6239711004",
+   "posted": "2026-12-18T18:15:12Z",
+   "tags": [
+    "New grad",
+    "ME degree"
+   ],
+   "source": "Oklo",
+   "first_seen": "2026-12-18T18:15:42Z"
+  },
+  {
    "id": "gh:formlabs:8500801",
    "company": "Formlabs",
    "title": "Manufacturing Engineer",
