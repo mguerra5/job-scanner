@@ -1,6 +1,22 @@
 {
  "jobs": [
   {
+   "id": "gh:formlabs:8500801",
+   "company": "Formlabs",
+   "title": "Manufacturing Engineer",
+   "location": "Somerville, MA; Somerville, MA, United States; Somerville, Massachusetts",
+   "metros": [
+    "Boston"
+   ],
+   "url": "https://careers.formlabs.com/job/8500801/apply/?gh_jid=8500801",
+   "posted": "2026-12-18T14:57:09Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Formlabs",
+   "first_seen": "2026-12-18T15:00:48Z"
+  },
+  {
    "id": "wd:dexcom:JR122374-2",
    "company": "Dexcom",
    "title": "Process Development Engineer 1",
@@ -1304,22 +1320,6 @@
    "tags": [],
    "source": "Queueinc",
    "first_seen": "2026-12-08T20:17:00Z"
-  },
-  {
-   "id": "gh:formlabs:8249899",
-   "company": "Formlabs",
-   "title": "Manufacturing Engineer",
-   "location": "Somerville, MA; Somerville, MA, United States; Somerville, Massachusetts",
-   "metros": [
-    "Boston"
-   ],
-   "url": "https://careers.formlabs.com/job/8249899/apply/?gh_jid=8249899",
-   "posted": "2026-10-02T22:09:11Z",
-   "tags": [
-    "ME degree"
-   ],
-   "source": "Formlabs",
-   "first_seen": "2026-12-07T16:22:18Z"
   },
   {
    "id": "ashby:Relling:5f0c9337-ea45-45e2-9608-c53530d4d422",
