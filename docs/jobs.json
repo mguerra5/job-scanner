@@ -1,6 +1,22 @@
 {
  "jobs": [
   {
+   "id": "sr:Intuitive:744000167951624",
+   "company": "Intuitive",
+   "title": "NPI Manufacturing Engineer",
+   "location": "Sunnyvale, CA; Sunnyvale, CA, United States",
+   "metros": [
+    "Bay Area"
+   ],
+   "url": "https://jobs.smartrecruiters.com/Intuitive/744000167951624",
+   "posted": "2026-12-18T19:23:52Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "Intuitive",
+   "first_seen": "2026-12-18T19:31:10Z"
+  },
+  {
    "id": "gh:oklo:6239711004",
    "company": "Oklo",
    "title": "Fuel Fabrication Structural Engineer I",
