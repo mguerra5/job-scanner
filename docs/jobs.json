@@ -1,6 +1,22 @@
 {
  "jobs": [
   {
+   "id": "ashby:1x:d809e53f-1687-4fa3-9b43-f5afddd64ff3",
+   "company": "1X",
+   "title": "Mechanical Research Engineer",
+   "location": "San Carlos, CA",
+   "metros": [
+    "Bay Area"
+   ],
+   "url": "https://jobs.ashbyhq.com/1x/d809e53f-1687-4fa3-9b43-f5afddd64ff3",
+   "posted": "2026-12-19T00:58:35Z",
+   "tags": [
+    "ME degree"
+   ],
+   "source": "1X",
+   "first_seen": "2026-12-19T01:00:42Z"
+  },
+  {
    "id": "sr:Intuitive:744000167951624",
    "company": "Intuitive",
    "title": "NPI Manufacturing Engineer",
